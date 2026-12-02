@@ -90,7 +90,9 @@ def extract_json(text: str):
     candidates = fenced[::-1] + [text]
     for cand in candidates:
         cand = cand.strip()
-        for opener, closer in (("[", "]"), ("{", "}")):
+        # 먼저 나오는 괄호가 바깥쪽이다. (객체 안에 배열이 하나만 있을 때 배열만 꺼내는 일을 막는다.)
+        pairs = sorted((("[", "]"), ("{", "}")), key=lambda p: (cand.find(p[0]) == -1, cand.find(p[0])))
+        for opener, closer in pairs:
             start, end = cand.find(opener), cand.rfind(closer)
             if start != -1 and end > start:
                 try:

@@ -15,13 +15,14 @@ import os
 import re
 import sys
 from datetime import datetime, timedelta
+from difflib import SequenceMatcher
 from pathlib import Path
 
 import requests
 import yaml
 
 from . import claude, official
-from .util import days_until, normalize_title, normalize_url, now_kst, today_kst
+from .util import days_until, make_id, normalize_title, normalize_url, now_kst, today_kst
 
 ROOT = Path(__file__).resolve().parent.parent
 SETTINGS = ROOT / "config" / "settings.yaml"
@@ -136,13 +137,172 @@ def heuristic_assessment(item: dict, cfg: dict) -> dict:
     }
 
 
+BUNDLE_RE = re.compile(r"통합\s*공고|통합\s*시행\s*계획|시행\s*계획\s*공고|통합\s*안내")
+_VARIANT_WORDS = ("재공고", "수정", "연장", "변경", "추가", "정정")
+PERIOD_VARIES = "세부 사업별 상이"
+
+
+def looks_like_bundle(title: str | None) -> bool:
+    """제목만 보고 여러 세부 사업을 묶은 통합 공고로 보이는가."""
+    return bool(BUNDLE_RE.search(title or ""))
+
+
+def _signature(title: str) -> tuple:
+    """제목에서 '다른 공고'임을 가르는 표지: 숫자(연도·차수)와 재공고·수정 같은 말."""
+    return tuple(re.findall(r"\d+", title)), tuple(w for w in _VARIANT_WORDS if w in title)
+
+
+def same_announcement(a: str | None, b: str | None) -> bool:
+    """두 제목이 같은 공고를 가리키는가. 차수·연도·재공고 여부가 다르면 다른 공고로 본다."""
+    na, nb = normalize_title(a), normalize_title(b)
+    if not na or not nb:
+        return False
+    if na == nb:
+        return True
+    if _signature(a or "") != _signature(b or ""):
+        return False
+    short, long_ = sorted((na, nb), key=len)
+    if len(short) < 12:
+        return False
+    return short in long_ or SequenceMatcher(None, na, nb).ratio() >= 0.94
+
+
+def _valid_date(value) -> str | None:
+    return value if isinstance(value, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", value) else None
+
+
+def _fill_missing(keep: dict, other: dict) -> None:
+    """같은 공고가 두 경로로 들어왔을 때, 남기는 쪽에 빠진 날짜·주소를 다른 쪽에서 채운다."""
+    for key in ("apply_start", "apply_end", "posted_at"):
+        if not keep.get(key) and other.get(key):
+            keep[key] = other[key]
+    if keep.get("list_only") and not other.get("list_only") and str(other.get("url", "")).startswith("http"):
+        keep["url"], keep["list_only"] = other["url"], False
+
+
 def expired(item: dict, keep_days: int) -> bool:
-    left = days_until(item.get("apply_end"))
+    left = days_until(item.get("apply_end") or item.get("bundle_until"))
     if left is not None:
         return left < -keep_days
     # 마감일을 모르는 공고는 처음 본 날로부터 60일 뒤 정리
     first = days_until(item.get("first_seen"))
     return first is not None and first < -60
+
+
+def match_watch(item: dict, watch: dict) -> str | None:
+    """새 공고가 통합 공고에서 예고된 세부 사업의 개별 공고인지 본다. 맞으면 watch의 키."""
+    if item.get("parent_id") or looks_like_bundle(item.get("title")):
+        return None
+    raw = item.get("title") or ""
+    title = normalize_title(raw)
+    best = None
+    for key, entry in watch.items():
+        if len(key) < 5 or key not in title or item.get("id") == entry.get("parent_id"):
+            continue
+        if not all(year in raw for year in entry.get("years") or []):
+            continue  # 통합 공고와 사업 연도가 다르면 다른 해의 공고다
+        if best is None or len(key) > len(best):
+            best = key
+    return best
+
+
+def apply_review(item: dict, r: dict) -> None:
+    """상세 검토 결과를 공고에 반영한다."""
+    ai = item["ai"]
+    if isinstance(r.get("score"), (int, float)):
+        ai["score"] = max(0, min(100, int(r["score"])))
+        ai["grade"] = grade_of(ai["score"])
+    for key in ("reason", "eligibility", "consortium", "budget", "caution", "company_can_apply"):
+        if r.get(key):
+            ai[key] = r[key]
+    for key in ("matched_assets", "prep"):
+        if isinstance(r.get(key), list) and r[key]:
+            ai[key] = [str(x) for x in r[key]][:6]
+    verified = r.get("verified_by")
+    if verified not in ("fetch", "search", "none"):
+        verified = "fetch" if r.get("fetched") else "none"
+    ai["verified_by"] = verified          # fetch: 공고문 읽음 / search: 검색으로 확인 / none
+    ai["reviewed"] = verified == "fetch"
+    for key in ("apply_start", "apply_end"):
+        if _valid_date(r.get(key)):
+            item[key] = r[key]
+    item["bundle_checked"] = True
+
+
+def split_bundle(parent: dict, r: dict, today: str, show_min: int) -> list[dict]:
+    """통합 공고를 세부 사업별 줄로 쪼갠다. 페이지에 보일(show_min 이상) 세부 사업만 돌려준다.
+
+    쪼갤 수 없으면 통합 공고 한 줄만 남기고 접수 기간을 '세부 사업별 상이'로 둔다.
+    """
+    rows = [sp for sp in (r.get("sub_programs") or []) if isinstance(sp, dict)][:15]
+    if not (r.get("bundle") or rows):
+        return []
+    pai = parent["ai"]
+    real_urls = set(r.get("_urls") or [])   # 검토 중 검색 결과·열어 본 페이지에 실제로 있던 주소
+    subs, periods = [], set()
+    for sp in rows:
+        name = str(sp.get("name") or "").strip()
+        if len(normalize_title(name)) < 2:
+            continue
+        try:
+            score = max(0, min(100, int(sp.get("score") or 0)))
+        except (TypeError, ValueError):
+            score = 0
+        start, end = _valid_date(sp.get("apply_start")), _valid_date(sp.get("apply_end"))
+        periods.add((start, end))
+        can = sp.get("company_can_apply")
+        notice = str(sp.get("notice_url") or "").strip()
+        notice = notice if notice in real_urls and notice != parent.get("url") else ""
+        subs.append({
+            "id": make_id("sub", parent["id"] + "|" + normalize_title(name)),
+            "source": parent.get("source"),
+            "theme": parent.get("theme"),
+            "title": name,
+            "parent_id": parent["id"],
+            "parent_title": parent["title"],
+            "url": notice or parent.get("url"),
+            "list_only": False if notice else parent.get("list_only", False),
+            "notice_found": bool(notice),   # 이미 나온 개별 공고로 연결됨
+            "agency": parent.get("agency") or "",
+            "executor": parent.get("executor") or "",
+            "apply_start": start,
+            "apply_end": end,
+            "summary": "", "target": "", "support": "", "regions": [],
+            "first_seen": today,
+            "ai": {
+                "score": score,
+                "grade": grade_of(score),
+                "track": pai.get("track") or "기타",
+                "kind": "세부 사업",
+                "reason": str(sp.get("reason") or ""),
+                "matched_assets": [],
+                "company_can_apply": can if can in ("yes", "no", "unknown") else "unknown",
+                "eligibility": str(sp.get("eligibility") or ""),
+                "budget": str(sp.get("budget") or ""),
+                "reviewed": pai.get("reviewed", False),
+                "verified_by": pai.get("verified_by", "none"),
+            },
+        })
+    shown = [s for s in subs if s["ai"]["score"] >= show_min]
+    parent["bundle"] = True
+    parent["has_subs"] = bool(shown)          # 세부 사업 줄이 있으면 페이지에서는 통합 공고 줄을 숨긴다
+    parent["sub_count"] = len(subs)
+    common = next(iter(periods)) if len(periods) == 1 else (None, None)
+    if common[1]:                             # 세부 사업의 접수 기간이 모두 같으면 그대로 쓴다
+        parent["apply_start"], parent["apply_end"] = common
+        parent.pop("period_note", None)
+    else:
+        parent["apply_start"] = parent["apply_end"] = None
+        parent["period_note"] = PERIOD_VARIES
+    ends = [s["apply_end"] for s in subs if s["apply_end"]]
+    parent["bundle_until"] = max(ends) if ends else None
+    return shown
+
+
+def display_title(item: dict) -> str:
+    if item.get("parent_title"):
+        return f"{item['title']} ‹{item['parent_title']}›"
+    return item.get("title") or ""
 
 
 def notify_slack(new_items: list[dict], min_score: int) -> None:
@@ -154,7 +314,7 @@ def notify_slack(new_items: list[dict], min_score: int) -> None:
     for it in picks[:10]:
         ai = it["ai"]
         deadline = f" · 마감 {it['apply_end']}" if it.get("apply_end") else ""
-        lines.append(f"• [{ai['score']}점] <{it['url']}|{it['title']}>{deadline}\n   {ai.get('reason', '')}")
+        lines.append(f"• [{ai['score']}점] <{it['url']}|{display_title(it)}>{deadline}\n   {ai.get('reason', '')}")
     try:
         requests.post(hook, json={"text": "\n".join(lines)}, timeout=15)
     except Exception as exc:
@@ -173,27 +333,34 @@ def write_step_summary(output: dict, new_ids: set) -> None:
     stats, usage = output["stats"], output["usage"]
     grades = stats["by_grade"]
     lines = [
-        "## 정부사업 레이더 실행 결과",
+        "## 정부사업 공고 모음 실행 결과",
         f"- 오늘 새로 잡힌 공고 **{stats['new_today']}건**, 페이지 노출 {stats['total']}건 "
         f"(강력추천 {grades['강력추천']} / 검토 {grades['검토']} / 참고 {grades['참고']})",
         "- 수집: " + (", ".join(f"{k} {v}건" for k, v in stats["collected"].items()) or "없음"),
-        f"- Claude 호출 {usage['calls']}회, 웹 검색 {usage['web_searches']}회, 추정 비용 ${usage['est_cost_usd']}",
+        f"- Claude 호출 {usage['calls']}회, 웹 검색 {usage['web_searches']}회, 추정 비용 ${usage['est_cost_usd']}"
+        + (f" (프롬프트가 길어 비싼 단가가 붙은 요청 {usage['long_prompts']}회)" if usage.get("long_prompts") else ""),
     ]
     if output["mode"] != "claude":
         lines.append("- **주의: Claude 판정 없이 키워드 점수만으로 실행됐습니다.**")
+    if output.get("boards"):
+        lines += ["", "### 게시판 직접 확인", "| 게시판 | 방법 | 새 글 | 비고 |", "|---|---|---|---|"]
+        lines += [f"| {cell(b.get('name'))} | {cell(b.get('via'))} | {b.get('count', 0)} | {cell(b.get('note'))[:200]} |"
+                  for b in output["boards"]]
     if output["errors"]:
         lines += ["", "### 오류"] + [f"- {cell(e)[:300]}" for e in output["errors"]]
-    if output["items"]:
+    shown = [it for it in output["items"] if not it.get("has_subs")]
+    if shown:
         verified = {"fetch": "공고문", "search": "검색", "none": "-"}
-        lines += ["", "### 상위 공고 (최대 20건)", "| 점수 | 등급 | 공고 | 마감 | 확인 | 이유 |",
+        lines += ["", "### 상위 공고 (최대 25건)", "| 점수 | 등급 | 공고 | 마감 | 확인 | 이유 |",
                   "|---|---|---|---|---|---|"]
-        for it in output["items"][:20]:
+        for it in shown[:25]:
             ai = it["ai"]
-            title = ("NEW " if it["id"] in new_ids else "") + cell(it["title"])
+            title = ("NEW " if it["id"] in new_ids else "") + cell(display_title(it))
             if str(it.get("url", "")).startswith("http"):
                 title = f"[{title}]({it['url'].replace(' ', '%20').replace(')', '%29')})"
             lines.append(
-                f"| {ai['score']} | {ai['grade']} | {title} | {it.get('apply_end') or '미확인'} "
+                f"| {ai['score']} | {ai['grade']} | {title} "
+                f"| {it.get('apply_end') or it.get('period_note') or '미확인'} "
                 f"| {verified.get(ai.get('verified_by'), '-')} | {cell(ai.get('reason'))[:160]} |"
             )
     try:
@@ -209,12 +376,15 @@ def run(args) -> int:
     terms = redact_terms()
     models = cfg["models"]
     scoring = cfg.get("scoring") or {}
+    show_min = scoring.get("show_min_score", 40)
+    keep_days = scoring.get("keep_days_after_deadline", 7)
     use_claude = not args.no_claude and bool(os.environ.get("ANTHROPIC_API_KEY"))
     if not args.no_claude and not use_claude:
         log.warning("ANTHROPIC_API_KEY가 없어 Claude 없이(키워드 점수만) 실행합니다.")
 
     usage = claude.Usage(cfg.get("pricing"), cfg.get("daily_budget_usd", 0))
     errors: list[str] = []
+    board_report: list[dict] = []
     today = today_kst()
 
     previous = load_json(OUTPUT, {"items": []})
@@ -222,6 +392,7 @@ def run(args) -> int:
     state = load_json(STATE, {"seen": {}, "seen_keys": {}})
     seen_ids: dict = state.setdefault("seen", {})
     seen_keys: dict = state.setdefault("seen_keys", {})  # 정규화한 URL·제목 → 처음 본 날
+    watch: dict = state.setdefault("watch", {})          # 통합 공고에서 예고된 세부 사업 (개별 공고 대기)
 
     # ── 1. 공고 모으기 ──────────────────────────────────────
     counts = {}
@@ -229,32 +400,52 @@ def run(args) -> int:
         collected = json.loads(Path(args.sample).read_text(encoding="utf-8"))
         counts["샘플"] = len(collected)
     else:
-        collected = []
         api_items, errs = official.collect(cfg.get("official_apis") or {})
         errors += errs
         counts["공식 API"] = len(api_items)
         api_items = [it for it in api_items if passes_region(it, cfg) and passes_prefilter(it, cfg)]
         counts["공식 API(필터 후)"] = len(api_items)
 
+        board_items = []
+        if use_claude and (cfg.get("boards") or {}).get("enabled", True):
+            board_items, errs, board_report = claude.scan_boards(cfg, models, usage)
+            errors += errs
+            counts["게시판 직접 확인"] = len(board_items)
+
         search_items = []
         if use_claude and (cfg.get("discovery") or {}).get("enabled", True):
-            known = [it["title"] for it in existing.values()]
-            search_items, errs = claude.discover(cfg, models, profile, known, usage)
+            known = [it["title"] for it in existing.values() if not it.get("parent_id")]
+            waiting = [f"{w.get('name')} (통합 공고: {w.get('parent_title')})" for w in watch.values()]
+            search_items, errs = claude.discover(cfg, models, profile, known, usage, waiting)
             errors += errs
         counts["Claude 검색"] = len(search_items)
-        collected = search_items + api_items  # 검색 결과를 먼저 넣어 중복 시 우선
+        # 개별 주소가 있는 검색 결과를 앞에 둔다. 같은 공고가 겹치면 앞의 것이 남고 날짜만 서로 채운다.
+        collected = search_items + api_items + board_items
 
     # ── 2. 중복·기존·마감 제거 ─────────────────────────────
-    fresh, batch_keys = [], set()
+    shown_now = [it for it in existing.values() if not it.get("parent_id")]
+    fresh, batch_keys = [], {}
     for it in collected:
-        keys = {k for k in (normalize_url(it.get("url")), normalize_title(it.get("title"))) if k}
-        if it["id"] in seen_ids or keys & seen_keys.keys() or keys & batch_keys:
+        keys = {k for k in (normalize_title(it.get("title")),
+                            None if it.get("list_only") else normalize_url(it.get("url"))) if k}
+        if it["id"] in seen_ids or keys & seen_keys.keys():
             continue
-        batch_keys |= keys
+        twin = next((batch_keys[k] for k in keys if k in batch_keys), None) or next(
+            (f for f in fresh if same_announcement(f.get("title"), it.get("title"))), None)
+        if twin is not None:
+            _fill_missing(twin, it)
+            continue
+        old = next((e for e in shown_now if same_announcement(e.get("title"), it.get("title"))), None)
+        if old is not None:
+            _fill_missing(old, it)
+            seen_ids[it["id"]] = today
+            continue
         left = days_until(it.get("apply_end"))
         if left is not None and left < 0:
             seen_ids[it["id"]] = today
             continue
+        for k in keys:
+            batch_keys[k] = it
         fresh.append(it)
     if args.limit:
         fresh = fresh[: args.limit]
@@ -284,15 +475,30 @@ def run(args) -> int:
             "reviewed": False,
         }
         it["first_seen"] = today
+        key = match_watch(it, watch)
+        if key:  # 통합 공고에서 기다리던 세부 사업의 개별 공고
+            it["from_bundle"] = watch[key].get("parent_title") or ""
+            it["_watch"] = watch.pop(key)
         judged.append(it)
 
-    # ── 4. 상위 공고 상세 검토 ─────────────────────────────
+    # ── 4. 상세 검토 (점수 높은 공고 + 통합 공고 + 기다리던 개별 공고) ─────
+    new_subs: list[dict] = []
     if use_claude:
-        top = sorted(
-            (it for it in judged if it["ai"]["score"] >= scoring.get("deep_review_min_score", 70)),
-            key=lambda x: -x["ai"]["score"],
-        )[: scoring.get("deep_review_max_per_day", 12)]
-        for it in top:
+        min_score = scoring.get("deep_review_min_score", 70)
+
+        def wants_review(x: dict) -> bool:
+            s = x["ai"]["score"]
+            return s >= min_score or bool(x.get("_watch")) or (s >= show_min and looks_like_bundle(x["title"]))
+
+        top = sorted((it for it in judged if wants_review(it)),
+                     key=lambda x: (not x.get("_watch"), -x["ai"]["score"]))
+        top = top[: scoring.get("deep_review_max_per_day", 12)]
+        # 전에 잡아 둔 통합 공고 중 아직 쪼개 보지 않은 것도 하루 몇 건씩 다시 본다.
+        backlog = [it for it in existing.values()
+                   if not it.get("parent_id") and not it.get("bundle_checked")
+                   and looks_like_bundle(it.get("title")) and not expired(it, keep_days)]
+        backlog = backlog[: scoring.get("bundle_backfill_per_day", 3)]
+        for it in top + backlog:
             try:
                 r = claude.review(it, models, profile, usage, cfg)
             except claude.BudgetExceeded as exc:
@@ -304,60 +510,84 @@ def run(args) -> int:
                 continue
             if not r:
                 continue
-            ai = it["ai"]
-            if isinstance(r.get("score"), (int, float)):
-                ai["score"] = max(0, min(100, int(r["score"])))
-                ai["grade"] = grade_of(ai["score"])
-            for key in ("reason", "eligibility", "consortium", "budget", "caution", "company_can_apply"):
-                if r.get(key):
-                    ai[key] = r[key]
-            for key in ("matched_assets", "prep"):
-                if isinstance(r.get(key), list) and r[key]:
-                    ai[key] = [str(x) for x in r[key]][:6]
-            verified = r.get("verified_by")
-            if verified not in ("fetch", "search", "none"):
-                verified = "fetch" if r.get("fetched") else "none"
-            ai["verified_by"] = verified          # fetch: 공고문 읽음 / search: 검색으로 확인 / none
-            ai["reviewed"] = verified == "fetch"
-            for key in ("apply_start", "apply_end"):
-                if isinstance(r.get(key), str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", r[key]):
-                    it[key] = r[key]
+            apply_review(it, r)
+            subs = []
+            for sub in split_bundle(it, r, today, show_min):
+                if sub["id"] in existing:
+                    sub["first_seen"] = existing[sub["id"]].get("first_seen") or today
+                # 같은 세부 사업이 다른 공고(예: 통합 공고와 그 뒤의 모집공고)에서도 나왔으면 한 줄만 남긴다.
+                # 접수 기간이 있는 쪽을 남기고, 둘 다 있거나 둘 다 없으면 나중에 본 쪽을 남긴다.
+                prev = watch.get(normalize_title(sub["title"]))
+                if prev and prev.get("parent_id") != it["id"]:
+                    old = existing.get(prev.get("sub_id")) or next(
+                        (s for s in new_subs if s["id"] == prev.get("sub_id")), None)
+                    if old and old.get("apply_end") and not sub.get("apply_end"):
+                        continue
+                    existing.pop(prev.get("sub_id"), None)
+                    new_subs[:] = [s for s in new_subs if s["id"] != prev.get("sub_id")]
+                subs.append(sub)
+                watch[normalize_title(sub["title"])] = {
+                    "name": sub["title"], "parent_title": it["title"], "parent_id": it["id"],
+                    "sub_id": sub["id"], "added": today,
+                    "years": sorted(set(re.findall(r"20\d{2}", it["title"]))),
+                }
+            new_subs += subs
+            if it["id"] in existing:  # 다시 본 기존 공고
+                it["ai"] = scrub(it["ai"], terms)
+
+    # 기다리던 개별 공고가 페이지에 실리면, 통합 공고에서 쪼개 둔 임시 줄은 뺀다.
+    for it in judged:
+        waited = it.pop("_watch", None)
+        if waited and it["ai"]["score"] >= show_min:
+            existing.pop(waited.get("sub_id"), None)
 
     # ── 5. 저장 ────────────────────────────────────────────
     for it in judged:
         it["ai"] = scrub(it["ai"], terms)  # 공개되는 결과에서 회사명 등을 가린다
         seen_ids[it["id"]] = today
-        for k in (normalize_url(it.get("url")), normalize_title(it.get("title"))):
+        for k in (normalize_title(it.get("title")),
+                  None if it.get("list_only") else normalize_url(it.get("url"))):
             if k:
                 seen_keys[k] = today
         existing[it["id"]] = it
+    for sub in new_subs:
+        sub["ai"], sub["title"] = scrub(sub["ai"], terms), scrub(sub["title"], terms)
+        existing[sub["id"]] = sub
 
-    keep_days = scoring.get("keep_days_after_deadline", 7)
-    show_min = scoring.get("show_min_score", 40)
     items = [
         it for it in existing.values()
         if not expired(it, keep_days) and (it.get("ai") or {}).get("score", 0) >= show_min
     ]
     items.sort(key=lambda x: (-x["ai"]["score"], x.get("apply_end") or "9999"))
+    # 세부 사업 줄이 남아 있는 통합 공고는 페이지에서 숨긴다 (세부 사업 줄이 대신 보인다).
+    with_children = {it["parent_id"] for it in items if it.get("parent_id")}
+    for it in items:
+        if it.get("bundle"):
+            it["has_subs"] = it["id"] in with_children
+    shown = [it for it in items if not it.get("has_subs")]
 
-    # 오래된 중복 방지 기록 정리 (180일)
+    # 오래된 기록 정리 (중복 방지 180일, 세부 사업 대기 300일)
     cutoff = (now_kst() - timedelta(days=180)).strftime("%Y-%m-%d")
     state["seen"] = {k: v for k, v in seen_ids.items() if v >= cutoff}
     state["seen_keys"] = {k: v for k, v in seen_keys.items() if v >= cutoff}
+    watch_cutoff = (now_kst() - timedelta(days=300)).strftime("%Y-%m-%d")
+    state["watch"] = {k: v for k, v in watch.items() if (v.get("added") or today) >= watch_cutoff}
 
-    new_shown = [it for it in judged if it["ai"]["score"] >= show_min]
+    new_shown = [it for it in judged if it["ai"]["score"] >= show_min and not it.get("has_subs")]
+    new_shown += [s for s in new_subs if s.get("first_seen") == today]
     output = {
         "updated_at": now_kst().strftime("%Y-%m-%d %H:%M"),
         "mode": "claude" if use_claude else "keyword-only",
         "stats": {
             "collected": counts,
             "new_today": len(new_shown),
-            "total": len(items),
-            "by_grade": {g: sum(1 for it in items if it["ai"]["grade"] == g)
+            "total": len(shown),
+            "by_grade": {g: sum(1 for it in shown if it["ai"]["grade"] == g)
                          for g in ("강력추천", "검토", "참고")},
         },
         "usage": usage.summary(),
-        "errors": errors[:20],
+        "boards": board_report,
+        "errors": errors[:30],
         "items": items,
     }
     save_json(OUTPUT, output)
@@ -366,7 +596,7 @@ def run(args) -> int:
     notify_slack(new_shown, (cfg.get("notify") or {}).get("slack_min_score", 80))
 
     log.info("완료: 신규 %d건 / 페이지 노출 %d건 / 추정 비용 $%s / 오류 %d건",
-             len(new_shown), len(items), usage.cost_usd(), len(errors))
+             len(new_shown), len(shown), usage.cost_usd(), len(errors))
     for e in errors:
         log.warning("오류: %s", e)
     return 0

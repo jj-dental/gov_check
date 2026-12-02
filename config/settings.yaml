@@ -9,8 +9,10 @@ models:
 
 # 비용 추정용 단가 (USD / 백만 토큰). 가격이 바뀌면 여기만 고치세요.
 # 출처: platform.claude.com/docs/en/about-claude/pricing (2026-12 확인)
+# Haiku 5.5는 한 요청의 프롬프트가 10만 토큰을 넘으면 그 요청에 5배 단가가 붙습니다 (long_*).
+# 웹 검색은 결과가 프롬프트에 쌓이므로, 주제당 검색 횟수를 줄여 10만 토큰 아래로 두는 것이 쌉니다.
 pricing:
-  claude-haiku-5-5:  {input: 0.10, output: 0.50}
+  claude-haiku-5-5:  {input: 0.10, output: 0.50, long_prompt_over: 100000, long_input: 0.50, long_output: 2.50}
   claude-sonnet-5-5: {input: 2.00, output: 10.00}
   web_search_per_1000: 10.00
 
@@ -20,7 +22,8 @@ daily_budget_usd: 3.0
 # ── 1) Claude 웹 검색 (메인) ─────────────────────────────
 discovery:
   enabled: true
-  max_searches_per_theme: 6     # 주제 하나당 검색 횟수 상한 (검색 1,000회당 $10)
+  max_searches_per_theme: 4     # 주제 하나당 검색 횟수 상한 (검색 1,000회당 $10).
+                                # 늘리면 검색 결과가 쌓여 요청이 10만 토큰을 넘고 단가가 5배가 됩니다.
   lookback_days: 14             # 최근 며칠 안에 올라온 공고 / 접수 중인 공고
   # 주제마다 API를 한 번씩 호출합니다. 자유롭게 추가·삭제하세요.
   themes:
@@ -73,6 +76,66 @@ discovery:
     - msit.go.kr          # 과학기술정보통신부
     - mss.go.kr           # 중소벤처기업부
     - mohw.go.kr          # 보건복지부
+
+# ── 1-2) 부처·기관 공고 게시판 직접 확인 ─────────────────
+# 검색엔진이나 기업마당을 거치지 않고 원본 게시판의 목록 첫 화면을 매일 직접 읽습니다.
+# - name: 표시 이름 / url: 게시판 "목록" 주소 / agency, executor: 표에 보일 부처·기관
+# - 사이트가 자동 접속을 막아 둔 경우(robots.txt)에는 읽지 않습니다.
+# - 게시판별 성공·실패는 실행 결과(Summary)의 "게시판 직접 확인" 표에 나옵니다.
+# - 글 링크가 자바스크립트 호출인 게시판은 detail_args(정규식)로 글 번호를 뽑아 detail_url의 {1}에 넣습니다.
+#   만든 주소는 한 번 열어 제목이 맞는지 확인하고, 틀리면 게시판 주소로 연결합니다.
+boards:
+  enabled: true
+  lookback_days: 14
+  search_fallback: 2   # 게시판이 열리지 않을 때 그 사이트 안에서만 검색해 최근 글을 찾는 횟수 (0이면 끔)
+  list:
+    - name: 중소벤처기업부 사업공고
+      agency: 중소벤처기업부
+      url: https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+      detail_args: "doBbsFView\\('\\d+',\\s*'(\\d+)'"
+      detail_url: "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx={1}&parentSeq={1}"
+    - name: 과학기술정보통신부 사업공고
+      agency: 과학기술정보통신부
+      url: https://www.msit.go.kr/bbs/list.do?sCode=user&mId=311&mPid=121
+    - name: 산업통상부 사업공고
+      agency: 산업통상부
+      url: https://www.motir.go.kr/kor/article/ATCL2826a2625
+    - name: 한국보건산업진흥원 사업공고
+      agency: 보건복지부
+      executor: 한국보건산업진흥원
+      url: https://www.khidi.or.kr/board?menuId=MENU01108
+    - name: 범부처의료기기연구개발사업단 사업공고
+      agency: 범부처(과기·산업·복지·식약)
+      executor: 범부처의료기기연구개발사업단
+      url: https://www.kmdf.org/official
+    - name: 정보통신산업진흥원 사업공고
+      agency: 과학기술정보통신부
+      executor: 정보통신산업진흥원
+      url: https://www.nipa.kr/home/2-2
+    - name: 정보통신기획평가원 사업공고
+      agency: 과학기술정보통신부
+      executor: 정보통신기획평가원
+      url: https://www.iitp.kr/kr/1/business/businessApiList.it
+    - name: 중소기업 기술개발사업(SMTECH) 사업공고
+      agency: 중소벤처기업부
+      executor: 중소기업기술정보진흥원
+      url: https://www.smtech.go.kr/front/ifg/no/notice02_list.do
+    - name: 서울경제진흥원 접수 중인 사업
+      agency: 서울특별시
+      executor: 서울경제진흥원
+      url: https://www.sba.seoul.kr/Pages/BusinessApply/OngoingList.aspx
+    - name: 서울R&D지원센터 사업공고
+      agency: 서울특별시
+      executor: 서울경제진흥원
+      url: https://seoul.rnbd.kr/client/c030100/c030100_00.jsp
+    - name: 경기기업비서 지원사업
+      agency: 경기도
+      executor: 경기도경제과학진흥원
+      url: https://www.egbiz.or.kr/sp/supportPrjOutsideList.do
+    - name: 성남산업진흥원
+      agency: 성남시
+      executor: 성남산업진흥원
+      url: https://www.snip.or.kr/SNIP/main/index.do
 
 # ── 2) 공식 API 안전망 (선택) ───────────────────────────
 # GitHub Secrets에 키가 있으면 자동으로 켜집니다. 없으면 건너뜁니다.
@@ -136,6 +199,7 @@ home_regions:
 scoring:
   deep_review_min_score: 60   # 이 점수 이상만 공고문을 열어 상세 검토
   deep_review_max_per_day: 12
+  bundle_backfill_per_day: 3  # 전에 잡아 둔 통합 공고를 세부 사업으로 쪼개 보는 건수 (하루)
   review_search_fallback: 2   # 상세 검토에서 공고 페이지가 안 열릴 때 검색으로 대신 확인하는 횟수.
                               #   0이면 끔. 켜 두면 한 달 최대 $20~30 추가 (Sonnet이 검색 결과를 읽는 비용)
   show_min_score: 40          # 페이지에 노출할 최소 점수
