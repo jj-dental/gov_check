@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 KST = timezone(timedelta(hours=9))
 
 _DATE_RE = re.compile(r"(20\d{2})\s*[.\-/년]?\s*(\d{1,2})\s*[.\-/월]?\s*(\d{1,2})")
-_REGION_RE = re.compile(r"^\s*\[([^\]]{1,20})\]")
+_REGION_RE = re.compile(r"^\s*[\[(]([^\])]{1,20})[\])]")
 _REGIONS = [
     "서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원",
     "충북", "충남", "전북", "전남", "경북", "경남", "제주",
@@ -74,7 +74,7 @@ def make_id(source: str, key: str) -> str:
 
 
 def extract_regions(title: str | None) -> list[str]:
-    """제목 맨 앞 [서울], [경기ㆍ인천] 같은 지역 태그를 읽는다. 지역이 아니면 빈 리스트."""
+    """제목 맨 앞 [서울], (경기), [경기ㆍ인천] 같은 지역 태그를 읽는다. 지역이 아니면 빈 리스트."""
     m = _REGION_RE.match(title or "")
     if not m:
         return []

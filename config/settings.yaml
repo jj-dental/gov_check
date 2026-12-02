@@ -45,6 +45,8 @@ discovery:
       query: 경기도, 성남시, 판교 소재 기업 대상 기술개발·사업화·실증·해외진출 지원 공고 (경기도경제과학진흥원 등)
     - name: 사업화·투자연계
       query: 중소기업 기술개발, 민간투자연계(TIPS류), 기술사업화, 혁신제품, 실증·PoC 지원 공고
+    - name: 성장·스케일업
+      query: 신성장분야 혁신기업 육성, 도약(Jump-Up) 프로그램, 스케일업, 혁신바우처, 중소벤처기업진흥공단 모집 안내·참여기업 모집 공고
     - name: 기술수요조사·공모예고
       query: 의료기기, 의료 AI, 피지컬 AI, 제조 AI 분야 기술수요조사 및 R&D 공모예고
   # 이 사이트들 안에서만 검색합니다 (스킴 없이 도메인만).
@@ -76,6 +78,7 @@ discovery:
     - msit.go.kr          # 과학기술정보통신부
     - mss.go.kr           # 중소벤처기업부
     - mohw.go.kr          # 보건복지부
+    - kosmes.or.kr        # 중소벤처기업진흥공단
 
 # ── 1-2) 부처·기관 공고 게시판 직접 확인 ─────────────────
 # 검색엔진이나 기업마당을 거치지 않고 원본 게시판의 목록 첫 화면을 매일 직접 읽습니다.
@@ -120,6 +123,14 @@ boards:
       agency: 중소벤처기업부
       executor: 중소기업기술정보진흥원
       url: https://www.smtech.go.kr/front/ifg/no/notice02_list.do
+    - name: 창업진흥원 사업공고
+      agency: 중소벤처기업부
+      executor: 창업진흥원
+      url: https://www.kised.or.kr/misAnnouncement/index.es?mid=a10302000000
+    - name: K-Startup 사업공고
+      agency: 중소벤처기업부
+      executor: 창업진흥원
+      url: https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do
     - name: 서울경제진흥원 접수 중인 사업
       agency: 서울특별시
       executor: 서울경제진흥원
@@ -192,6 +203,8 @@ prefilter:
     - 라이브커머스
 
 # 지역 제한: 제목이 [지역]으로 시작하는 공고는 아래 지역일 때만 통과 ("전국"은 항상 통과)
+# 다른 지역 기업만 받는 공고는 목록에 아예 올리지 않습니다.
+home_cities: [성남, 판교]   # 경기도 안에서는 이 시·군만 우리 지역으로 봅니다 (다른 시·군 한정 공고는 제외)
 home_regions:
   - 서울
   - 경기   # 판교(성남). 경기도 내 다른 시·군 한정 공고는 Claude 판정 단계에서 걸러집니다 (회사 프로필의 제외 조건)

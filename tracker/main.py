@@ -22,7 +22,7 @@ import requests
 import yaml
 
 from . import claude, official
-from .util import days_until, make_id, normalize_title, normalize_url, now_kst, today_kst
+from .util import days_until, extract_regions, make_id, normalize_title, normalize_url, now_kst, today_kst
 
 ROOT = Path(__file__).resolve().parent.parent
 SETTINGS = ROOT / "config" / "settings.yaml"
@@ -120,6 +120,30 @@ def passes_region(item: dict, cfg: dict) -> bool:
     return any(r in home for r in regions)
 
 
+_GG_CITIES = ("수원", "용인", "고양", "화성", "부천", "남양주", "안산", "평택", "안양", "시흥", "파주", "김포",
+              "의정부", "하남", "광명", "군포", "양주", "오산", "이천", "안성", "구리", "의왕", "포천", "양평",
+              "여주", "동두천", "과천", "가평", "연천", "성남")
+
+
+def outside_home(title: str | None, cfg: dict) -> bool:
+    """제목만 봐도 우리 지역(home_regions, home_cities) 밖의 기업만 받는 공고인가.
+
+    제목 맨 앞의 [부산], (전북) 같은 지역 표시와, 경기도 안의 다른 시·군 이름으로 가린다.
+    제목에 표시가 없는 지역 제한은 1차 판정(region)에서 거른다.
+    """
+    title = title or ""
+    home = cfg.get("home_regions") or []
+    cities = cfg.get("home_cities") or []
+    tagged = extract_regions(title)
+    if tagged and not any(r in home for r in tagged):
+        return True
+    if any(c in title for c in cities):
+        return False
+    others = [c for c in _GG_CITIES if c not in cities
+              and re.search(rf"{c}(시|군)(?![가-힣]*(청|의회))|[\[(]{c}[\])]", title)]
+    return bool(others)
+
+
 def heuristic_assessment(item: dict, cfg: dict) -> dict:
     """Claude 없이 돌릴 때 쓰는 단순 키워드 점수 (테스트·비상용)."""
     text = f"{item.get('title', '')} {item.get('summary', '')}"
@@ -211,7 +235,9 @@ def apply_review(item: dict, r: dict) -> None:
     ai = item["ai"]
     if isinstance(r.get("score"), (int, float)):
         ai["score"] = max(0, min(100, int(r["score"])))
-        ai["grade"] = grade_of(ai["score"])
+    if r.get("region") == "다른 지역":
+        ai["score"] = 0   # 공고문을 읽어 보니 서울·성남 밖 기업만 받는 공고
+    ai["grade"] = grade_of(ai["score"])
     for key in ("reason", "eligibility", "consortium", "budget", "caution", "company_can_apply"):
         if r.get(key):
             ai[key] = r[key]
@@ -441,8 +467,8 @@ def run(args) -> int:
             seen_ids[it["id"]] = today
             continue
         left = days_until(it.get("apply_end"))
-        if left is not None and left < 0:
-            seen_ids[it["id"]] = today
+        if (left is not None and left < 0) or outside_home(it.get("title"), cfg):
+            seen_ids[it["id"]] = today   # 마감됐거나 다른 지역 전용 공고
             continue
         for k in keys:
             batch_keys[k] = it
@@ -464,6 +490,8 @@ def run(args) -> int:
                 continue  # 판정을 못 받은 공고는 기록하지 않고 내일 다시 시도
             a = heuristic_assessment(it, cfg)
         score = max(0, min(100, int(a.get("score") or 0)))
+        if a.get("region") == "다른 지역":
+            score = 0   # 서울·성남 밖 기업만 받는 공고는 목록에 올리지 않는다
         it["ai"] = {
             "score": score,
             "grade": grade_of(score),
@@ -557,6 +585,7 @@ def run(args) -> int:
     items = [
         it for it in existing.values()
         if not expired(it, keep_days) and (it.get("ai") or {}).get("score", 0) >= show_min
+        and not outside_home(it.get("title"), cfg)
     ]
     items.sort(key=lambda x: (-x["ai"]["score"], x.get("apply_end") or "9999"))
     # 세부 사업 줄이 남아 있는 통합 공고는 페이지에서 숨긴다 (세부 사업 줄이 대신 보인다).

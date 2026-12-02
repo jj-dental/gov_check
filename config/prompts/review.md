@@ -56,6 +56,7 @@
   "score": 0,
   "reason": "한 줄 판단 (60자 이내)",
   "company_can_apply": "yes | no | unknown",
+  "region": "제한 없음 | 우리 지역 | 다른 지역  (신청 기업의 소재지 제한. 프로필의 사업장 소재지 밖 기업만 받으면 '다른 지역')",
   "eligibility": "핵심 신청 조건 (40자 이내) 또는 null",
   "consortium": "단독 가능 | ○○ 참여 필수 | null",
   "budget": "금액·기간·자부담 (30자 이내) 또는 null",

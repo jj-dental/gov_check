@@ -56,6 +56,12 @@ ASSESS_TOOL = {
                         "reason": {"type": "string"},
                         "matched_assets": {"type": "array", "items": {"type": "string"}},
                         "company_can_apply": {"type": "string", "enum": ["yes", "no", "unknown"]},
+                        "region": {
+                            "type": "string",
+                            "enum": ["제한 없음", "우리 지역", "다른 지역"],
+                            "description": "신청 기업의 소재지 제한. 프로필의 사업장 소재지에 있는 기업이 신청할 수 "
+                                           "있으면 '우리 지역', 다른 시·도나 다른 시·군 기업만 받으면 '다른 지역'.",
+                        },
                     },
                     "required": ["id", "score", "track", "kind", "reason", "company_can_apply"],
                 },
