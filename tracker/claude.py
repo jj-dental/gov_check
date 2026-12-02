@@ -186,7 +186,7 @@ def discover(cfg: dict, models: dict, profile: str, known_titles: list[str], usa
         )
         payload = {
             "model": models["search"],
-            "max_tokens": 4096,
+            "max_tokens": 8000,
             "system": [{"type": "text", "text": "# 회사 프로필\n" + profile,
                         "cache_control": {"type": "ephemeral"}}],
             "tools": [tool],
@@ -194,6 +194,16 @@ def discover(cfg: dict, models: dict, profile: str, known_titles: list[str], usa
         }
         try:
             data = call(payload, usage)
+            if not isinstance(extract_json(_text(data)), list):
+                # 설명만 쓰고 끝낸 경우: 검색 없이 JSON으로만 다시 정리시킨다.
+                log.info("검색 결과 재정리 [%s] stop_reason=%s", theme["name"], data.get("stop_reason"))
+                retry = dict(payload)
+                retry["messages"] = payload["messages"] + [
+                    {"role": "assistant", "content": data.get("content") or [{"type": "text", "text": "(검색 완료)"}]},
+                    {"role": "user", "content": "추가 검색 없이, 위에서 찾은 공고를 설명 없이 JSON 배열로만 출력하세요. "
+                                                "조건에 맞는 공고가 없으면 [] 만 출력하세요."},
+                ]
+                data = call(retry, usage)
         except BudgetExceeded as exc:
             errors.append(str(exc))
             break
@@ -205,7 +215,8 @@ def discover(cfg: dict, models: dict, profile: str, known_titles: list[str], usa
         found = extract_json(_text(data))
         if not isinstance(found, list):
             log.warning("검색 결과 파싱 실패 [%s]", theme["name"])
-            errors.append(f"검색[{theme['name']}]: 응답에서 JSON을 찾지 못함")
+            errors.append(f"검색[{theme['name']}]: 응답에서 JSON을 찾지 못함 "
+                          f"(stop_reason={data.get('stop_reason')}, 글자수={len(_text(data))})")
             continue
 
         added = 0

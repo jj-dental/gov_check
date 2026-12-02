@@ -97,7 +97,26 @@ def extract_json(text: str):
                     return json.loads(cand[start : end + 1])
                 except json.JSONDecodeError:
                     continue
-    return None
+    return _salvage_array(text)
+
+
+def _salvage_array(text: str):
+    """응답이 중간에 잘린 JSON 배열에서 온전한 객체만 건진다. 없으면 None."""
+    start = text.find("[")
+    if start == -1:
+        return None
+    decoder, rows, pos = json.JSONDecoder(), [], start + 1
+    while True:
+        brace = text.find("{", pos)
+        if brace == -1:
+            break
+        try:
+            obj, end = decoder.raw_decode(text, brace)
+        except json.JSONDecodeError:
+            break
+        rows.append(obj)
+        pos = end
+    return rows or None
 
 
 def days_until(date_str: str | None) -> int | None:
