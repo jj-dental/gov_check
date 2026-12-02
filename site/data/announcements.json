@@ -1,0 +1,643 @@
+{
+ "updated_at": "2026-12-02 11:53",
+ "mode": "claude",
+ "stats": {
+  "collected": {
+   "공식 API": 0,
+   "공식 API(필터 후)": 0,
+   "게시판 직접 확인": 37,
+   "Claude 검색": 10
+  },
+  "new_today": 16,
+  "total": 16,
+  "by_grade": {
+   "강력추천": 0,
+   "검토": 3,
+   "참고": 13
+  }
+ },
+ "usage": {
+  "calls": 35,
+  "web_searches": 54,
+  "long_prompts": 2,
+  "tokens": {
+   "claude-haiku-5-5": {
+    "input": 890439,
+    "output": 70011
+   },
+   "claude-sonnet-5-5": {
+    "input": 353798,
+    "output": 8440
+   }
+  },
+  "est_cost_usd": 1.2073
+ },
+ "boards": [
+  {
+   "name": "중소벤처기업부 사업공고",
+   "via": "직접",
+   "count": 4,
+   "note": ""
+  },
+  {
+   "name": "과학기술정보통신부 사업공고",
+   "via": "web_fetch",
+   "count": 2,
+   "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
+  },
+  {
+   "name": "산업통상부 사업공고",
+   "via": "직접",
+   "count": 4,
+   "note": ""
+  },
+  {
+   "name": "한국보건산업진흥원 사업공고",
+   "via": "직접",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "name": "범부처의료기기연구개발사업단 사업공고",
+   "via": "사이트 검색",
+   "count": 0,
+   "note": "직접: 사이트가 자동 접속을 막아 둠 (robots.txt); web_fetch: url_not_allowed"
+  },
+  {
+   "name": "정보통신산업진흥원 사업공고",
+   "via": "직접",
+   "count": 1,
+   "note": ""
+  },
+  {
+   "name": "정보통신기획평가원 사업공고",
+   "via": "사이트 검색",
+   "count": 0,
+   "note": "직접: robots.txt 접속 실패 (ConnectionError); web_fetch: url_not_allowed"
+  },
+  {
+   "name": "중소기업 기술개발사업(SMTECH) 사업공고",
+   "via": "직접",
+   "count": 2,
+   "note": ""
+  },
+  {
+   "name": "서울경제진흥원 접수 중인 사업",
+   "via": "직접",
+   "count": 4,
+   "note": ""
+  },
+  {
+   "name": "서울R&D지원센터 사업공고",
+   "via": "직접",
+   "count": 0,
+   "note": ""
+  },
+  {
+   "name": "경기기업비서 지원사업",
+   "via": "직접",
+   "count": 19,
+   "note": ""
+  },
+  {
+   "name": "성남산업진흥원",
+   "via": "사이트 검색",
+   "count": 0,
+   "note": "직접: 사이트가 자동 접속을 막아 둠 (robots.txt); web_fetch: url_not_allowed"
+  }
+ ],
+ "errors": [],
+ "items": [
+  {
+   "id": "board-93733b84c9a4",
+   "source": "게시판 직접 확인",
+   "theme": "중소기업 기술개발사업(SMTECH) 사업공고",
+   "title": "TIPA ValueUP 프로그램 20기 참여기업 모집 공고",
+   "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=2rU5Qgr1dHH0BJ03P4h3skq8OyQyccEkegIi2Hjzmow4bmTLjG54XnXPxS26qveO.smwas3_servlet_engine2?buclYy=&ancmId=S02884&buclCd=S9141&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-11-17",
+   "apply_start": "2026-11-17",
+   "apply_end": "2026-12-10",
+   "summary": "시스템구분 SMTECH, 사업명 TIPA ValueUP 프로그램",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 60,
+    "grade": "검토",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "R&D 수행기업 대상 투자유치 역량강화 지원. 투자연계 관심과 맞음",
+    "matched_assets": [
+     "사업화·투자 연계 관심",
+     "정부 과제 수행 이력"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false,
+    "eligibility": "공고 미확인. 중기부 R&D 수행·완료 중소기업 대상 추정",
+    "consortium": "단독 가능",
+    "caution": "공고 원문 미확인, 중기부 R&D 이력 충족 여부 불명",
+    "prep": [
+     "중기부 R&D 수행·완료 이력 확인",
+     "공고문 열어 자격·제출서류 확인",
+     "IR 소개자료 초안 작성"
+    ],
+    "verified_by": "none"
+   },
+   "first_seen": "2026-12-02",
+   "bundle_checked": true
+  },
+  {
+   "id": "search-1547e8316f6b",
+   "source": "Claude 검색",
+   "theme": "서울시·SBA",
+   "title": "2026년 테스트베드 서울(장소제공형) 상시 공모",
+   "url": "https://sba.seoul.kr/Pages/Search.aspx?D=&S=R",
+   "agency": "서울특별시",
+   "executor": "서울경제진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-07-01",
+   "apply_start": "2026-07-01",
+   "apply_end": "2026-12-30",
+   "summary": "서울 딥테크 기업의 혁신기술과 제품에 실증 기회를 제공하고 기술사업화를 지원하는 사업이다. 상시 공모 형태로 접수가 진행 중이다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 60,
+    "grade": "검토",
+    "track": "사업화·투자연계",
+    "kind": "실증",
+    "reason": "실증장소만 제공, 사업비 지원 없음. 병원 등 현장 실증 레퍼런스용",
+    "matched_assets": [
+     "치과 AI 솔루션",
+     "현장 실증 이력"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": false,
+    "eligibility": "서울 소재 중소·스타트업, 딥테크 혁신기술 보유",
+    "consortium": "단독 가능",
+    "budget": "사업비 지원 없음, 실증장소 제공",
+    "caution": "서울 소재 요건. 본사 소재지 확인 필요",
+    "prep": [
+     "서울 소재 사업장 증빙 확인",
+     "실증 희망 장소·과제안 정리",
+     "동일 제품 기존 실증 이력 점검"
+    ],
+    "verified_by": "search"
+   },
+   "first_seen": "2026-12-02",
+   "bundle_checked": true
+  },
+  {
+   "id": "board-68930dc69d0f",
+   "source": "게시판 직접 확인",
+   "theme": "중소벤처기업부 사업공고",
+   "title": "2027년 스마트공장 구축지원사업 모집공고",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1072666&parentSeq=1072666",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": "2026-11-23",
+   "apply_start": "2026-12-07",
+   "apply_end": "2027-01-06",
+   "summary": "담당부서: 제조혁신과 / 공고번호: 제2026–637호",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 60,
+    "grade": "검토",
+    "track": "스마트제조",
+    "kind": "공모예고",
+    "reason": "스마트공장 구축 지원. 보철물 제조 공정 자동화와 맞물림, 핵심 R&D와는 거리",
+    "matched_assets": [
+     "보철물 제조 공정 보유",
+     "제조 공정 AI·자동화"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false,
+    "eligibility": "중소·중견 제조기업(스마트공장 구축 필요 기업), 세부 자격은 공고문 확인",
+    "consortium": "단독 가능 추정(공급기업 선정 필요)",
+    "caution": "공고문 PDF 미확인. 신청자격·지원한도 미확인",
+    "prep": [
+     "업종·제조업 해당 여부 확인",
+     "공급기업 후보 선정·견적 확보",
+     "사업관리시스템 가입, 신청서 작성"
+    ],
+    "verified_by": "search"
+   },
+   "first_seen": "2026-12-02",
+   "bundle_checked": true
+  },
+  {
+   "id": "board-0f7ef427e813",
+   "source": "게시판 직접 확인",
+   "theme": "중소기업 기술개발사업(SMTECH) 사업공고",
+   "title": "2026년 중소기업 연구인력지원사업(파견) 12월 공고",
+   "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=2rU5Qgr1dHH0BJ03P4h3skq8OyQyccEkegIi2Hjzmow4bmTLjG54XnXPxS26qveO.smwas3_servlet_engine2?buclYy=&ancmId=S02847&buclCd=S6041&dtlAncmSn=12&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-10-01",
+   "apply_start": "2026-12-01",
+   "apply_end": "2026-12-31",
+   "summary": "시스템구분 SMTECH, 사업명 공공연연구인력파견지원(참여기업접수용)",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "기타",
+    "reason": "중소기업 연구인력 파견 지원. 공공연 인력 활용, 기업 접수",
+    "matched_assets": [
+     "R&D 인력 확보"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "board-ed6086edddde",
+   "source": "게시판 직접 확인",
+   "theme": "서울경제진흥원 접수 중인 사업",
+   "title": "2026년 DMC지원시설(첨단/산학) 공간이전 희망기업 모집 공고",
+   "url": "https://www.sba.seoul.kr/Pages/BusinessApply/PostingDetail.aspx?p=1&mid=b8122181-8622-f111-b404-d4f5ef4a1e33",
+   "list_only": false,
+   "agency": "서울특별시",
+   "executor": "서울경제진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-03-18",
+   "apply_start": null,
+   "apply_end": "2026-12-31",
+   "summary": "유형: 기업 / 담당부서: DMC활성화팀",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "기타",
+    "kind": "기타",
+    "reason": "서울 DMC 지원시설 입주 공간 지원. 사업 내용 직접 관련은 약함",
+    "matched_assets": [
+     "서울 소재 사업장"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "board-65f96ecd6f5a",
+   "source": "게시판 직접 확인",
+   "theme": "서울경제진흥원 접수 중인 사업",
+   "title": "2026년 DMC지원시설(첨단/산학) 신규 입주기업 모집 공고",
+   "url": "https://www.sba.seoul.kr/Pages/BusinessApply/PostingDetail.aspx?p=1&mid=9620564b-72ec-f011-b404-d4f5ef4a1e33",
+   "list_only": false,
+   "agency": "서울특별시",
+   "executor": "서울경제진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-01-09",
+   "apply_start": null,
+   "apply_end": "2026-12-31",
+   "summary": "유형: 기업 / 담당부서: DMC활성화팀",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "기타",
+    "kind": "기타",
+    "reason": "서울 DMC 첨단·산학 시설 신규 입주. 입주 공간 지원으로 간접 관련",
+    "matched_assets": [
+     "서울 소재 사업장"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "search-d9d130f51b50",
+   "source": "Claude 검색",
+   "theme": "치과·의료기기",
+   "title": "의료기기 국내·외 임상시험지원 신규과제 공고 사전안내",
+   "url": "https://www.khidi.or.kr/mdtis",
+   "agency": "미확인",
+   "executor": "한국보건산업진흥원",
+   "kind_hint": "공모예고",
+   "posted_at": "2026-11-27",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "국내·외 의료기기 임상시험을 지원하는 신규 과제의 공고를 미리 알리는 사전 안내다. 본공고의 접수 기간과 세부 지원 내용은 검색 결과에서 확인되지 않았다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "치과·의료기기",
+    "kind": "공모예고",
+    "reason": "의료기기 임상시험 지원 신규과제 사전안내. 접수·내용 미확인",
+    "matched_assets": [
+     "의료기기 임상·인허가 관심"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "search-a8912e9520a1",
+   "source": "Claude 검색",
+   "theme": "기술수요조사·공모예고",
+   "title": "2027년 AI데이터센터 서비스 이용자 정기모집(1트랙) 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?target=M&pblancId=PBLN_000000000128022",
+   "agency": "과학기술정보통신부",
+   "executor": "인공지능산업융합사업단",
+   "kind_hint": "본공고",
+   "posted_at": "2026-11-19",
+   "apply_start": "2026-11-13",
+   "apply_end": "2026-12-04",
+   "summary": "AI 데이터센터의 가속기와 스토리지 등 기본자원을 이용자에게 제공합니다. AI 개발도구와 보안서비스 지원도 포함됩니다.",
+   "target": "국내 기업, 공공기관, 연구소(원), 대학교(원), 협ㆍ단체 등",
+   "support": "기본자원(가속기, 스토리지) 지원",
+   "regions": [],
+   "ai": {
+    "score": 50,
+    "grade": "참고",
+    "track": "AI·데이터",
+    "kind": "기타",
+    "reason": "AI데이터센터 가속기·스토리지 이용 제공. 개발 인프라 활용 가능",
+    "matched_assets": [
+     "AI·데이터 관심"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "board-be95298b9206",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "2027년 상반기 무역지원센터 연계 국제박람회(일본 오사카ㆍ호주 멜버른ㆍ케냐 나이로비) 참가업체 모집 공고",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-11-27",
+   "apply_end": "2026-12-11",
+   "summary": "기업마당(수협중앙회) / 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "경기도 무역센터 연계 해외 박람회 참가 지원. 해외진출 관심과 부분 맞음",
+    "matched_assets": [
+     "해외 진출 관심 분야"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "board-561c8d823e37",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "[남부거점] 개발생산판로 4차모집 (특허, 실용신안, 디자인, 상표) 국내외 (택1) (모집 11.27. ~ 12.14.)",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-11-27",
+   "apply_end": "2026-12-14",
+   "summary": "경기도경제과학진흥원 / 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "지식재산권 개발생산판로 지원. 특허 보유와 연관, 간접 관련",
+    "matched_assets": [
+     "깊이맵 기반 특허"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "board-b56f6c319464",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "[남부거점] 개발생산판로 4차모집 (시험분석 지원) (모집 11.27. ~ 12.14.)",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-11-27",
+   "apply_end": "2026-12-14",
+   "summary": "경기도경제과학진흥원 / 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "개발생산판로 시험분석 지원. 제품 인증·시험 수요와 간접 연관",
+    "matched_assets": [
+     "보철물 생산 역량"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "search-4123e3b8b1c2",
+   "source": "Claude 검색",
+   "theme": "치과·의료기기",
+   "title": "2026년 바이오헬스 글로벌 수출부대비용 지원 신청 안내 (상시모집, 거점 추가확대)",
+   "url": "https://www.khidi.or.kr/board;jsessionid=tMsygDQTddQb58tly1qjL1QWzl9lkpDnh3B96qJwJ7Rphvknpy2n!1843229556?menuId=MENU01485&siteId=SITE00004",
+   "agency": "보건복지부",
+   "executor": "한국보건산업진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-09-22",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "바이오헬스 기업의 글로벌 수출 부대비용을 지원하는 사업으로, 상시모집 방식이며 거점이 추가로 확대되었다고 안내되어 있다. 세부 지원 항목과 신청 대상은 검색 결과에서 확인되지 않았다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "사업화",
+    "reason": "바이오헬스 글로벌 수출 부대비용 지원. 상시모집, 세부 대상 미확인",
+    "matched_assets": [
+     "해외진출 관심"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "board-5406e87779c1",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "2026년 광교 바이오허브 랩 스테이션 참여기업 모집",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-11-18",
+   "apply_end": "2026-12-03",
+   "summary": "경기도경제과학진흥원 / 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "치과·의료기기",
+    "kind": "실증",
+    "reason": "광교 바이오센터 입주·연구공간 지원. 마감 임박, 바이오 중심이라 치과 AI와는 거리 있음",
+    "matched_assets": [
+     "의료기기·헬스케어 분야"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false,
+    "eligibility": "2026 세부요건 미확인(전년은 바이오, 창업 7년 미만)",
+    "consortium": "단독 가능(추정)",
+    "caution": "마감 12/03(내일). 업력·바이오 분야 해당 여부 불확실",
+    "prep": [
+     "2026 공고문 지원대상 확인",
+     "업력 7년 미만 여부 확인",
+     "입주 필요성 판단"
+    ],
+    "verified_by": "search"
+   },
+   "first_seen": "2026-12-02",
+   "bundle_checked": true
+  },
+  {
+   "id": "search-7eda064d3755",
+   "source": "Claude 검색",
+   "theme": "기술수요조사·공모예고",
+   "title": "[경남] 창원시 2026년 3차 의료기기 부품ㆍ모듈 국산화 및 기술개발 지원사업 연장 공고(AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업)",
+   "url": "https://www.bizinfo.go.kr/",
+   "agency": "창원시",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-11-12",
+   "apply_end": "2026-12-13",
+   "summary": "AI·빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축과 연계해 의료기기 부품·모듈의 국산화와 기술개발을 지원합니다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "치과·의료기기",
+    "kind": "R&D",
+    "reason": "창원시 의료기기 부품 국산화 지원. 경남 소재 기업 한정으로 제외 대상",
+    "matched_assets": [],
+    "company_can_apply": "no",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "board-a29cf1fce5b1",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "[남부거점] 개발생산판로 4차모집 (국내외 전시박람회) (택1) (모집 11.27. ~ 12.14.)",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-11-27",
+   "apply_end": "2026-12-14",
+   "summary": "경기도경제과학진흥원 / 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "국내외 전시박람회 참가 지원. 판로 확대 목적이나 주제 연관 낮음",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "board-4fb9a9124938",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "2027년 Central Market HㆍEㆍB 입점 지원 사업 공고",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-01",
+   "apply_end": "2026-12-31",
+   "summary": "기업마당(대한무역투자진흥공사) / 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "해외 마켓 HㆍEㆍB 입점 지원. 해외 판로 간접 관련",
+    "matched_assets": [
+     "해외 진출 관심"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  }
+ ]
+}
