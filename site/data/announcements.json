@@ -1,1 +1,219 @@
-{"items": []}
+{
+ "updated_at": "2026-12-02 10:48",
+ "mode": "claude",
+ "stats": {
+  "collected": {
+   "공식 API": 0,
+   "공식 API(필터 후)": 0,
+   "Claude 검색": 7
+  },
+  "new_today": 6,
+  "total": 6,
+  "by_grade": {
+   "강력추천": 0,
+   "검토": 2,
+   "참고": 4
+  }
+ },
+ "usage": {
+  "calls": 11,
+  "web_searches": 56,
+  "tokens": {
+   "claude-haiku-5-5": {
+    "input": 1125861,
+    "output": 47306
+   }
+  },
+  "est_cost_usd": 0.6962
+ },
+ "errors": [
+  "검색[치과·의료기기]: 응답에서 JSON을 찾지 못함",
+  "검색[AI·데이터]: 응답에서 JSON을 찾지 못함",
+  "검색[사업화·투자연계]: 응답에서 JSON을 찾지 못함"
+ ],
+ "items": [
+  {
+   "id": "search-2f36b5de6cb3",
+   "source": "Claude 검색",
+   "theme": "피지컬 AI",
+   "title": "[경기] 성남시 2026년 피지컬 AI 자율실험 기반구축 지원사업 수혜기업 모집 통합 공고(산업혁신기반구축사업 혼합현실 기반 피지컬AI 자율실험 기반구축)",
+   "url": "https://www.bizinfo.go.kr/web/index.do;jsessionid=lL7gp9UbY5mlXDvMM3I2tn12Ef5VRgD58U1Lvoy0QlX523ikxnb10ulPTTzXp35H.ims_bizwas1_servlet_engine1",
+   "agency": "성남시 (경기)",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-10-14",
+   "apply_end": "2026-12-31",
+   "summary": "혼합현실(Mixed Reality) 기반 피지컬 AI 자율실험 기반을 구축하는 지원사업의 수혜기업을 모집한다. 산업혁신기반구축사업의 일환으로 안내되며, 세부 지원 내용과 자격은 검색 결과에 나오지 않았다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 66,
+    "grade": "검토",
+    "track": "피지컬 AI",
+    "kind": "기타",
+    "reason": "성남시 소재 기업 대상 공고로, 판교(성남) 사업장 기준 신청이 가능할 것으로 보인다. 혼합현실 기반 피지컬 AI 자율실험 기반구축은 우리 회사의 피지컬 AI 관심 분야 및 치과 공정 자동화 연계 방향과 관련이 있으나, 세부 자격과 지원 내용은 공고문 확인이 필요하다.",
+    "matched_assets": [
+     "피지컬 AI 관심 분야",
+     "성남 사업장"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "search-7eda064d3755",
+   "source": "Claude 검색",
+   "theme": "의료 AI·디지털헬스",
+   "title": "2027년 1차 바이오 의료기기 해외 진출 지원 제로트러스트 기반구축사업 참여기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/",
+   "agency": "",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-11-12",
+   "apply_end": "2026-12-13",
+   "summary": "바이오 의료기기의 해외 진출을 지원하는 기반구축 사업의 참여기업을 모집한다. 기업마당 목록에 표시된 신청기간만 확인했으며, 세부 공고문은 확인하지 못했다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 62,
+    "grade": "검토",
+    "track": "해외진출",
+    "kind": "본공고",
+    "reason": "바이오 의료기기 해외 진출 지원이라 우리 회사의 의료기기 수출·해외 인허가 관심사와 맞닿아 있다. 다만 제목에 '제로트러스트 기반구축'이 들어 있어 사업 성격이 불명확하고, 세부 공고문과 신청 자격(기업 대상 여부, 지역 조건)을 확인해야 한다.",
+    "matched_assets": [
+     "의료기기 해외 진출 관심 분야"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "search-1547e8316f6b",
+   "source": "Claude 검색",
+   "theme": "서울시·SBA",
+   "title": "2026년 테스트베드 서울(장소제공형) 상시 공모",
+   "url": "https://sba.seoul.kr/Pages/Search.aspx?D=&S=R",
+   "agency": "서울특별시",
+   "executor": "서울경제진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-07-01",
+   "apply_end": "2026-12-30",
+   "summary": "서울 공공시설과 도시 환경을 실증 장소로 제공해 기업의 혁신기술 실증 기회를 지원하는 장소제공형 사업이다. 예산 지원 없이 실증 장소를 제공하는 형태로 안내되어 있다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 58,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "실증",
+    "reason": "서울 공공시설을 실증 장소로 제공하는 장소제공형 사업으로, 서울 소재 기업이 혁신기술 실증을 할 수 있다는 점에서 실증·PoC 관심 분야와 맞다. 예산 지원이 없는 형태이므로 실증 장소 확보 목적으로 검토하면 되며, 우리 기술의 실증 적합성은 공고문 확인이 필요하다.",
+    "matched_assets": [
+     "서울 사업장",
+     "실증·PoC 관심 분야"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "search-4123e3b8b1c2",
+   "source": "Claude 검색",
+   "theme": "해외진출",
+   "title": "2026년 바이오헬스 글로벌 수출부대비용 지원 신청 안내(상시모집) (거점 추가확대)",
+   "url": "https://www.khidi.or.kr/board;jsessionid=23FF00766CC4D0FF388CF958F7CA02F0.jvm4?menuId=MENU01485&siteId=SITE00004",
+   "agency": "보건복지부",
+   "executor": "한국보건산업진흥원",
+   "kind_hint": "기타",
+   "posted_at": "2026-09-22",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "바이오헬스 기업의 글로벌 수출에 드는 부대비용을 지원하는 사업의 상시모집 안내이다. 게시 목록에서 확인한 제목과 날짜만 있어 세부 조건과 접수 기간은 원문 확인이 필요하다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "기타",
+    "reason": "바이오헬스 기업의 글로벌 수출 부대비용 지원으로, 의료기기 해외 진출 관심 분야와 관련이 있다. 상시모집이라 접수 기간과 신청 자격(기업 요건, 지역 조건)은 원문 확인이 필요하다.",
+    "matched_assets": [
+     "해외 진출 관심 분야"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "search-c6e5ae7ce351",
+   "source": "Claude 검색",
+   "theme": "서울시·SBA",
+   "title": "2026년 중동상황 대응 수출위기 극복 물류지원금 지원사업 참여기업 모집",
+   "url": "https://sba.seoul.kr/?bseq=5037772",
+   "agency": "서울특별시",
+   "executor": "서울경제진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": "2026-12-31",
+   "summary": "국제운송비와 수출 물류 부대비용을 지원하는 해외 판로 사업이다. 지원 국가가 전 세계로 확대되었다고 안내되어 있다.",
+   "target": "서울시 중소기업 대상",
+   "support": "물류비 90% 지원(기업 자부담 10%), 기업당 최대 3,000만 원",
+   "regions": [],
+   "ai": {
+    "score": 50,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "사업화",
+    "reason": "서울시 중소기업 대상 해외 판로 물류비 지원으로, 보철물 수출과 SW 해외 진출을 고려하는 우리 회사에 간접적으로 도움이 될 수 있다. 다만 기업 요건과 지원 한도는 공고문 확인이 필요하다.",
+    "matched_assets": [
+     "서울 사업장",
+     "해외 진출 관심 분야"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "search-d9d130f51b50",
+   "source": "Claude 검색",
+   "theme": "해외진출",
+   "title": "의료기기 국내·외 임상시험지원 신규과제 공고 사전안내",
+   "url": "https://www.khidi.or.kr/mdtis",
+   "agency": "",
+   "executor": "한국보건산업진흥원",
+   "kind_hint": "공모예고",
+   "posted_at": "2026-11-27",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "의료기기 국내·외 임상시험 지원 신규과제 공고를 사전 안내하는 게시물이다. 세부 신청 대상과 지원 내용은 검색 결과에 나오지 않아 원문 확인이 필요하다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 48,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "공모예고",
+    "reason": "의료기기 국내·외 임상시험 지원 신규과제를 미리 알려주는 공모예고다. 의료기기 R&D·임상 관련 관심 분야와 간접적으로 맞으니 본공고가 나오면 검토할 수 있도록 참고만 해 두면 된다. 신청 대상과 지원 내용은 원문 확인이 필요하다.",
+    "matched_assets": [
+     "의료기기 임상·인허가 관심 분야"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  }
+ ]
+}
