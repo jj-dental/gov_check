@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.DS_Store
+
+# 실제 회사 프로필은 저장소에 올리지 않는다 (GitHub Secret COMPANY_PROFILE 사용)
+config/profile.md
+*private*.md

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "sample-001",
+    "source": "샘플",
+    "title": "[샘플] 치과 보철 AI 자동 디자인 의료기기 기술개발 신규과제 공고",
+    "url": "https://example.com/sample/1",
+    "agency": "샘플부처",
+    "executor": "샘플전문기관",
+    "posted_at": "2026-11-28",
+    "apply_start": "2026-12-01",
+    "apply_end": "2026-12-05",
+    "summary": "테스트용 가짜 공고입니다. 치과 보철물 디자인에 인공지능을 적용하는 의료기기 R&D 과제를 지원합니다.",
+    "regions": []
+  },
+  {
+    "id": "sample-002",
+    "source": "샘플",
+    "title": "[샘플] AI 학습데이터 구축 바우처 수요기업 모집",
+    "url": "https://example.com/sample/2",
+    "agency": "샘플부처",
+    "executor": "샘플진흥원",
+    "posted_at": "2026-11-30",
+    "apply_start": "2026-12-01",
+    "apply_end": "2026-12-22",
+    "summary": "테스트용 가짜 공고입니다. 3D 데이터 등 AI 학습데이터 구축 비용을 바우처로 지원합니다.",
+    "regions": []
+  },
+  {
+    "id": "sample-003",
+    "source": "샘플",
+    "title": "[샘플] 피지컬 AI 로봇 제조 실증 R&D 공모예고",
+    "url": "https://example.com/sample/3",
+    "agency": "샘플부처",
+    "executor": "샘플평가원",
+    "posted_at": "2026-11-29",
+    "apply_start": null,
+    "apply_end": null,
+    "summary": "테스트용 가짜 공고입니다. 로봇 기반 제조 공정 자동화 실증 과제를 내년 초 공고할 예정입니다.",
+    "regions": []
+  },
+  {
+    "id": "sample-004",
+    "source": "샘플",
+    "title": "[샘플] 의료기기 해외 인허가·수출 지원사업 참여기업 모집",
+    "url": "https://example.com/sample/4",
+    "agency": "샘플부처",
+    "executor": "샘플진흥원",
+    "posted_at": "2026-11-27",
+    "apply_start": "2026-11-27",
+    "apply_end": "2027-01-15",
+    "summary": "테스트용 가짜 공고입니다. 의료기기 기업의 해외 인허가와 수출 비용을 지원합니다.",
+    "regions": []
+  },
+  {
+    "id": "sample-005",
+    "source": "샘플",
+    "title": "[샘플] 지난달에 이미 마감된 기술개발 공고",
+    "url": "https://example.com/sample/5",
+    "agency": "샘플부처",
+    "executor": "샘플전문기관",
+    "posted_at": "2026-10-01",
+    "apply_start": "2026-10-01",
+    "apply_end": "2026-10-31",
+    "summary": "테스트용 가짜 공고입니다. 마감일이 지나서 걸러져야 합니다.",
+    "regions": []
+  },
+  {
+    "id": "sample-006",
+    "source": "샘플",
+    "title": "[샘플] 치과 보철 AI 자동 디자인 의료기기 기술개발 신규과제 공고",
+    "url": "https://example.com/sample/1-duplicate",
+    "agency": "샘플부처",
+    "executor": "샘플전문기관",
+    "posted_at": "2026-11-28",
+    "apply_start": "2026-12-01",
+    "apply_end": "2026-12-05",
+    "summary": "테스트용 가짜 공고입니다. 첫 번째 공고와 제목이 같아서 중복으로 걸러져야 합니다.",
+    "regions": []
+  }
+]
