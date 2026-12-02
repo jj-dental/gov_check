@@ -2,7 +2,6 @@
 
     python -m tracker.main                # 실제 실행 (ANTHROPIC_API_KEY 필요)
     python -m tracker.main --no-claude    # Claude 없이 키워드 점수만 (연결 테스트용)
-    python -m tracker.main --sample tests/sample_items.json --no-claude   # 오프라인 테스트
 
 흐름: 공고 찾기(Claude 웹 검색 + 공식 API) → 중복 제거 → 1차 판정 → 상위 공고 상세 검토
       → site/data/announcements.json 저장 → (선택) 슬랙 알림
