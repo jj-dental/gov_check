@@ -1,36 +1,36 @@
 {
- "updated_at": "2026-12-02 11:53",
+ "updated_at": "2026-12-02 12:24",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 37,
-   "Claude 검색": 10
+   "게시판 직접 확인": 59,
+   "Claude 검색": 7
   },
-  "new_today": 16,
-  "total": 16,
+  "new_today": 7,
+  "total": 21,
   "by_grade": {
    "강력추천": 0,
    "검토": 3,
-   "참고": 13
+   "참고": 18
   }
  },
  "usage": {
-  "calls": 35,
-  "web_searches": 54,
+  "calls": 36,
+  "web_searches": 55,
   "long_prompts": 2,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 890439,
-    "output": 70011
+    "input": 952319,
+    "output": 82568
    },
    "claude-sonnet-5-5": {
-    "input": 353798,
-    "output": 8440
+    "input": 191530,
+    "output": 6090
    }
   },
-  "est_cost_usd": 1.2073
+  "est_cost_usd": 1.018
  },
  "boards": [
   {
@@ -42,19 +42,19 @@
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 2,
+   "count": 0,
    "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
    "name": "산업통상부 사업공고",
    "via": "직접",
-   "count": 4,
+   "count": 5,
    "note": ""
   },
   {
    "name": "한국보건산업진흥원 사업공고",
    "via": "직접",
-   "count": 1,
+   "count": 0,
    "note": ""
   },
   {
@@ -82,6 +82,18 @@
    "note": ""
   },
   {
+   "name": "창업진흥원 사업공고",
+   "via": "직접",
+   "count": 11,
+   "note": ""
+  },
+  {
+   "name": "K-Startup 사업공고",
+   "via": "web_fetch",
+   "count": 14,
+   "note": "직접: 정리 실패"
+  },
+  {
    "name": "서울경제진흥원 접수 중인 사업",
    "via": "직접",
    "count": 4,
@@ -96,7 +108,7 @@
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 19,
+   "count": 18,
    "note": ""
   },
   {
@@ -481,6 +493,37 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "board-32bb78d11c9b",
+   "source": "게시판 직접 확인",
+   "theme": "K-Startup 사업공고",
+   "title": "2026년 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 참가기업 모집공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
+   "list_only": true,
+   "agency": "중소벤처기업부",
+   "executor": "창업진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-11-30",
+   "apply_start": "2026-11-30",
+   "apply_end": "2026-12-14",
+   "summary": "씨엔티테크(주) / 사업화 / 조회 3,951",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "초기창업 기업 대상 오픈이노베이션 밋업. 간접 관련, 참가 기업 조건 확인 필요",
+    "matched_assets": [
+     "사업화 연계"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "search-4123e3b8b1c2",
    "source": "Claude 검색",
    "theme": "치과·의료기기",
@@ -552,29 +595,59 @@
    "bundle_checked": true
   },
   {
-   "id": "search-7eda064d3755",
-   "source": "Claude 검색",
-   "theme": "기술수요조사·공모예고",
-   "title": "[경남] 창원시 2026년 3차 의료기기 부품ㆍ모듈 국산화 및 기술개발 지원사업 연장 공고(AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업)",
-   "url": "https://www.bizinfo.go.kr/",
-   "agency": "창원시",
-   "executor": "",
+   "id": "board-e2fcc6488607",
+   "source": "게시판 직접 확인",
+   "theme": "창업진흥원 사업공고",
+   "title": "2026 SVC Seoul 멤버십(확장형) 모집공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178802",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "창업진흥원",
    "kind_hint": "본공고",
    "posted_at": null,
-   "apply_start": "2026-11-12",
-   "apply_end": "2026-12-13",
-   "summary": "AI·빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축과 연계해 의료기기 부품·모듈의 국산화와 기술개발을 지원합니다.",
+   "apply_start": null,
+   "apply_end": "2026-12-11",
+   "summary": "기관명: 창업진흥원, 진행중",
    "target": "",
    "support": "",
    "regions": [],
    "ai": {
     "score": 40,
     "grade": "참고",
-    "track": "치과·의료기기",
-    "kind": "R&D",
-    "reason": "창원시 의료기기 부품 국산화 지원. 경남 소재 기업 한정으로 제외 대상",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "SVC Seoul 멤버십 확장형. 서울 창업기업 대상 네트워크 지원",
     "matched_assets": [],
-    "company_can_apply": "no",
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "board-80b36e17c9bf",
+   "source": "게시판 직접 확인",
+   "theme": "창업진흥원 사업공고",
+   "title": "2026 SVC Seoul Membership(Global) Recruitment Announcement",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178803",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "창업진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": "2026-12-11",
+   "summary": "기관명: 창업진흥원, 진행중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "SVC Seoul 글로벌 멤버십. 서울 기업 대상, 해외 연계 간접 관련",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
     "reviewed": false
    },
    "first_seen": "2026-12-02"
@@ -609,6 +682,35 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "board-7117446fb555",
+   "source": "게시판 직접 확인",
+   "theme": "창업진흥원 사업공고",
+   "title": "2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "창업진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": "2026-12-28",
+   "summary": "기관명: 창업진흥원, 진행중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "글로벌 액셀러레이팅 주관기관 모집. 회사 신청 대상 아님, 해외 진출 간접 관련",
+    "matched_assets": [],
+    "company_can_apply": "no",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "board-4fb9a9124938",
    "source": "게시판 직접 확인",
    "theme": "경기기업비서 지원사업",
@@ -638,6 +740,95 @@
     "reviewed": false
    },
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "search-1cd336b918e4",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "2026년 물리ㆍ화학적 시험평가인증 지원사업 공고(메카노바이오활성소재 혁신의료기기 실증 기반구축)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=80&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000119126",
+   "agency": "전북특별자치도",
+   "executor": "전북대학교산학협력단",
+   "kind_hint": "본공고",
+   "posted_at": "2026-03-05",
+   "apply_start": "2026-03-09",
+   "apply_end": "2026-12-31",
+   "summary": "의료기기 전·후방 산업군 기업을 대상으로 물리·화학적 시험·평가·인증에 필요한 시험분석 검사비 등을 지원한다. 산업통상자원부, 전북특별자치도, 전주시의 산업혁신기반구축사업의 일환이다.",
+   "target": "의료기기 전·후방 산업군 전국 중소·중견기업",
+   "support": "기업당 최대 400만원",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "치과·의료기기",
+    "kind": "인증·인허가",
+    "reason": "1차 공고는 2차 공고 등록으로 조기마감. 3차 공고(~12/31)로 대체 신청",
+    "matched_assets": [
+     "의료기기 인허가 준비",
+     "치과 보철물 제품"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": false,
+    "eligibility": "의료기기 전·후방 산업군 중소·중견기업, 전국",
+    "consortium": "단독 가능",
+    "budget": "시험분석 검사비 지원, 2차 기준 기업당 최대 400만",
+    "caution": "이 공고는 조기마감. 3차 공고 개별 주소 미확인",
+    "prep": [
+     "3차 공고(~12/31) 신청서 확인",
+     "시험 항목·견적 확정",
+     "수행기관 이메일 접수 문의"
+    ],
+    "verified_by": "search"
+   },
+   "first_seen": "2026-12-02",
+   "bundle_checked": true
+  },
+  {
+   "id": "board-896ca1c8780c",
+   "source": "게시판 직접 확인",
+   "theme": "창업진흥원 사업공고",
+   "title": "2026년 중앙부처 및 지자체 창업지원사업 통합공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175783",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "창업진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "기관명: 창업진흥원, 진행중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "창업지원 통합 안내 공고. 세부 요건은 개별 공고에서 확인, 업력 조건이 변수",
+    "matched_assets": [
+     "의료 AI 기술",
+     "사업화·실증 경험"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": true,
+    "eligibility": "예비창업자·창업기업 대상, 세부사업별 상이",
+    "budget": "세부사업별 상이",
+    "caution": "업력 조건 미충족 가능성, 세부사업 PDF 미열람",
+    "prep": [
+     "설립연도·창업기업 확인서 확인",
+     "통합공고문 PDF에서 의료·AI 사업 선별",
+     "관심 사업의 개별 공고 일정 확인"
+    ],
+    "verified_by": "fetch"
+   },
+   "first_seen": "2026-12-02",
+   "bundle_checked": true,
+   "bundle": true,
+   "has_subs": false,
+   "sub_count": 0,
+   "period_note": "세부 사업별 상이",
+   "bundle_until": null
   }
  ]
 }
