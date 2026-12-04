@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-04 06:22",
+ "updated_at": "2026-12-04 19:59",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 59,
-   "Claude 검색": 6
+   "게시판 직접 확인": 53,
+   "Claude 검색": 5
   },
-  "new_today": 5,
+  "new_today": 0,
   "total": 26,
   "by_grade": {
    "강력추천": 0,
@@ -17,16 +17,16 @@
   }
  },
  "usage": {
-  "calls": 29,
-  "web_searches": 49,
-  "long_prompts": 0,
+  "calls": 31,
+  "web_searches": 52,
+  "long_prompts": 1,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 766700,
-    "output": 65858
+    "input": 929136,
+    "output": 75954
    }
   },
-  "est_cost_usd": 0.6029
+  "est_cost_usd": 0.6813
  },
  "boards": [
   {
@@ -49,9 +49,9 @@
   },
   {
    "name": "한국보건산업진흥원 사업공고",
-   "via": "직접",
-   "count": 1,
-   "note": ""
+   "via": "사이트 검색",
+   "count": 0,
+   "note": "직접: robots.txt 접속 실패 (ConnectTimeout); web_fetch: url_not_allowed"
   },
   {
    "name": "범부처의료기기연구개발사업단 사업공고",
@@ -80,14 +80,14 @@
   {
    "name": "창업진흥원 사업공고",
    "via": "직접",
-   "count": 11,
+   "count": 12,
    "note": ""
   },
   {
    "name": "K-Startup 사업공고",
-   "via": "직접",
-   "count": 11,
-   "note": ""
+   "via": "web_fetch",
+   "count": 4,
+   "note": "직접: 정리 실패"
   },
   {
    "name": "서울경제진흥원 접수 중인 사업",
@@ -104,7 +104,7 @@
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 19,
+   "count": 20,
    "note": ""
   },
   {
