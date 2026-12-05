@@ -1,32 +1,36 @@
 {
- "updated_at": "2026-12-04 19:59",
+ "updated_at": "2026-12-05 12:19",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 53,
-   "Claude 검색": 5
+   "게시판 직접 확인": 57,
+   "Claude 검색": 6
   },
-  "new_today": 0,
-  "total": 26,
+  "new_today": 3,
+  "total": 29,
   "by_grade": {
    "강력추천": 0,
-   "검토": 3,
-   "참고": 23
+   "검토": 4,
+   "참고": 25
   }
  },
  "usage": {
-  "calls": 31,
-  "web_searches": 52,
-  "long_prompts": 1,
+  "calls": 30,
+  "web_searches": 51,
+  "long_prompts": 0,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 929136,
-    "output": 75954
+    "input": 809988,
+    "output": 73937
+   },
+   "claude-sonnet-5-5": {
+    "input": 26744,
+    "output": 937
    }
   },
-  "est_cost_usd": 0.6813
+  "est_cost_usd": 0.6886
  },
  "boards": [
   {
@@ -38,7 +42,7 @@
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 2,
+   "count": 3,
    "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
@@ -49,9 +53,9 @@
   },
   {
    "name": "한국보건산업진흥원 사업공고",
-   "via": "사이트 검색",
+   "via": "직접",
    "count": 0,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout); web_fetch: url_not_allowed"
+   "note": ""
   },
   {
    "name": "범부처의료기기연구개발사업단 사업공고",
@@ -85,9 +89,9 @@
   },
   {
    "name": "K-Startup 사업공고",
-   "via": "web_fetch",
-   "count": 4,
-   "note": "직접: 정리 실패"
+   "via": "직접",
+   "count": 8,
+   "note": ""
   },
   {
    "name": "서울경제진흥원 접수 중인 사업",
@@ -104,7 +108,7 @@
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 20,
+   "count": 19,
    "note": ""
   },
   {
@@ -116,6 +120,48 @@
  ],
  "errors": [],
  "items": [
+  {
+   "id": "search-de227f096540",
+   "source": "Claude 검색",
+   "theme": "경기·판교",
+   "title": "2026년 K-Global 해외진출 지원사업 참여기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=searchPblancNm&condition1=AND&keyword=%ED%95%B4%EC%99%B8&pblancId=PBLN_000000000120275",
+   "agency": "과학기술정보통신부",
+   "executor": "글로벌디지털혁신네트워크(정보통신산업진흥원 병기)",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "AI·ICT·디지털 분야 기업의 글로벌 시장 진출을 지원하며, 디지털 분야에는 해외진출 전문컨설팅, 시장검증, 글로벌 사업기회 발굴이 포함됩니다. 신청기간은 예산 소진 시까지로 표기되어 있습니다.",
+   "target": "AI·ICT·디지털 제품·서비스 보유 기업, 해외진출 준비 기업",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 66,
+    "grade": "검토",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "AI·디지털 기업 해외진출 컨설팅·시장검증 지원. 북미 진출과 맞물림",
+    "matched_assets": [
+     "AI 소프트웨어 제품",
+     "북미 진출 수요"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": false,
+    "eligibility": "AI·ICT·디지털 제품 보유 비상장 기업, 해외진출 준비요건 1개 이상",
+    "consortium": "단독 가능",
+    "budget": "법률·특허·회계·PR 컨설팅 등. 금액·자부담 미확인",
+    "caution": "예산 소진 시까지 접수, 현재 접수 중인지 확인 필요",
+    "prep": [
+     "해외진출 준비요건 증빙 확인",
+     "공고문 PDF로 지원한도 확인",
+     "수행기관 온라인 접수"
+    ],
+    "verified_by": "search"
+   },
+   "first_seen": "2026-12-05",
+   "bundle_checked": true
+  },
   {
    "id": "board-93733b84c9a4",
    "source": "게시판 직접 확인",
@@ -398,6 +444,36 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "search-ee97d7bbb867",
+   "source": "Claude 검색",
+   "theme": "기술수요조사·공모예고",
+   "title": "2026년 팁스(TIPS) 창업기업 지원계획 수정 공고(일반트랙)",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=020159",
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-03-19",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "팁스 운영사의 투자와 추천을 받은 창업기업에 R&D 자금을 매칭 지원하는 일반트랙 과제 접수 공고입니다. 운영사 추천 기업만 접수할 수 있으며, 접수 기간은 검색 결과에서 확인되지 않았습니다.",
+   "target": "TIPS 운영사 추천을 받은 (예비)창업기업 (2인 이상 구성)",
+   "support": "R&D 최대 8억원",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "TIPS 운영사 추천 필요. 추천 확보 여부에 따라 참고",
+    "matched_assets": [
+     "민간투자연계 사업화"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-05"
+  },
+  {
    "id": "search-a8912e9520a1",
    "source": "Claude 검색",
    "theme": "기술수요조사·공모예고",
@@ -581,6 +657,34 @@
     "reviewed": false
    },
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "search-c218e1c3d0aa",
+   "source": "Claude 검색",
+   "theme": "의료 AI·디지털헬스",
+   "title": "2026년 혁신 프리미어 1000 바이오헬스분야 모집 공고",
+   "url": "https://khidi.or.kr/board?boardStyle=&categoryId=&continent=&country=&maxIndex=00487620459998&menuId=MENU01812&minIndex=00487555039998&no1=&pageNum=48&rowCnt=10&schText=&schType=0&upDown=0",
+   "agency": "보건복지부",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-04-03",
+   "apply_end": "2026-12-31",
+   "summary": "보건복지부가 바이오헬스분야 '혁신 프리미어 1000' 참여 대상을 모집하는 공고입니다. 세부 지원 내용과 신청 자격은 검색 결과에 나오지 않아 원문 확인이 필요합니다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "기타",
+    "kind": "공모예고",
+    "reason": "바이오헬스 혁신 프리미어 모집. 세부 자격 미확인, 의료 연계 여지",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-05"
   },
   {
    "id": "search-4123e3b8b1c2",
