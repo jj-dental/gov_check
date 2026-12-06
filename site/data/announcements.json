@@ -1,36 +1,36 @@
 {
- "updated_at": "2026-12-05 12:19",
+ "updated_at": "2026-12-06 11:58",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 57,
-   "Claude 검색": 6
+   "게시판 직접 확인": 66,
+   "Claude 검색": 9
   },
-  "new_today": 3,
-  "total": 29,
+  "new_today": 9,
+  "total": 38,
   "by_grade": {
    "강력추천": 0,
-   "검토": 4,
-   "참고": 25
+   "검토": 5,
+   "참고": 33
   }
  },
  "usage": {
-  "calls": 30,
-  "web_searches": 51,
-  "long_prompts": 0,
+  "calls": 31,
+  "web_searches": 53,
+  "long_prompts": 1,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 809988,
-    "output": 73937
+    "input": 931400,
+    "output": 67558
    },
    "claude-sonnet-5-5": {
-    "input": 26744,
-    "output": 937
+    "input": 98681,
+    "output": 3268
    }
   },
-  "est_cost_usd": 0.6886
+  "est_cost_usd": 0.8031
  },
  "boards": [
   {
@@ -42,7 +42,7 @@
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 3,
+   "count": 4,
    "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
@@ -90,7 +90,7 @@
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 8,
+   "count": 16,
    "note": ""
   },
   {
@@ -160,6 +160,47 @@
     "verified_by": "search"
    },
    "first_seen": "2026-12-05",
+   "bundle_checked": true
+  },
+  {
+   "id": "search-2f36b5de6cb3",
+   "source": "Claude 검색",
+   "theme": "해외진출",
+   "title": "2027년 글로벌 의료기기 수출상담회 (Global Medical Equipment Plaza, GMEP 2027) 참가기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/web/index.do",
+   "agency": "",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-01",
+   "apply_end": "2026-12-08",
+   "summary": "2027년 글로벌 의료기기 수출상담회(GMEP 2027)에 참가할 기업을 모집하는 공고이다. 신청기간은 2026년 12월 1일부터 12월 8일까지이다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 60,
+    "grade": "검토",
+    "track": "해외진출",
+    "kind": "수요조사",
+    "reason": "의료기기 수출상담회 참가 모집. 북미 진출과 맞지만 마감 12/8로 촉박",
+    "matched_assets": [
+     "의료기기 수출 지향",
+     "SW·보철물 수출 품목"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false,
+    "eligibility": "2027년 공고문 미확인. 전년 사업은 국내 중소·중견기업 대상",
+    "consortium": "단독 가능",
+    "caution": "마감 D-2, 2027년 공고문·참가비·일정 미확인",
+    "prep": [
+     "KOTRA 무역투자24 공고문 확인",
+     "사업자등록증·품목 설명자료 준비",
+     "12/8 이전 온라인 신청"
+    ],
+    "verified_by": "search"
+   },
+   "first_seen": "2026-12-06",
    "bundle_checked": true
   },
   {
@@ -474,6 +515,39 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "sub-5e0a02dca13f",
+   "source": "Claude 검색",
+   "theme": "스마트제조",
+   "title": "스마트제조 공정혁신 기술개발(R&D)",
+   "parent_id": "search-df417e6225f1",
+   "parent_title": "2027년 스마트 제조혁신 지원사업 통합 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-06",
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "제조 AI R&D. 크라운 설계·검증 AI와 연계 가능",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "eligibility": "",
+    "budget": "",
+    "reviewed": false,
+    "verified_by": "search"
+   }
+  },
+  {
    "id": "search-a8912e9520a1",
    "source": "Claude 검색",
    "theme": "기술수요조사·공모예고",
@@ -746,6 +820,149 @@
     "reviewed": false
    },
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "search-df417e6225f1",
+   "source": "Claude 검색",
+   "theme": "스마트제조",
+   "title": "2027년 스마트 제조혁신 지원사업 통합 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "kind_hint": "공모예고",
+   "posted_at": "2026-10-30",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "스마트공장 구축, 로봇·공정자동화, 데이터 인프라, 스마트제조 공정혁신 R&D, 중소제조기업 피지컬AI 실증 등 제조 디지털 전환 세부사업을 사전 안내합니다. 세부사업별 신청기간과 신청 방법은 개별 사업공고에서 확인해야 합니다.",
+   "target": "국내 중소·중견기업 (사업별 지원대상 상이, 공고문 참조)",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "공모예고",
+    "reason": "스마트공장·피지컬AI 실증 등 제조 DX 사전 안내. 치과 직접 연관 낮음",
+    "matched_assets": [
+     "맞춤형 제조 공정 역량",
+     "제조 AI 기술"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false,
+    "eligibility": "국내 중소·중견기업, 세부사업별 대상 상이",
+    "consortium": "세부사업별 상이",
+    "budget": "세부사업별 상이 (확인 못함)",
+    "caution": "개별 공고 미확인, 치과 보철 제조 해당 여부 불확실",
+    "prep": [
+     "공고문 PDF 세부사업별 대상 확인",
+     "R&D·피지컬AI 실증 개별공고 모니터링",
+     "제조업 해당 여부·기업 인증 확인"
+    ],
+    "verified_by": "search"
+   },
+   "first_seen": "2026-12-06",
+   "bundle_checked": true,
+   "bundle": true,
+   "has_subs": true,
+   "sub_count": 9,
+   "period_note": "세부 사업별 상이",
+   "bundle_until": null
+  },
+  {
+   "id": "search-c113d2f412a4",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "2026년 2차 메카노바이오활성소재 혁신의료기기 실증 기반구축 생물학적 시험평가인증 지원사업 공고(산업혁신기반구축사업)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122268",
+   "agency": "산업통상부",
+   "executor": "국가독성과학연구소",
+   "kind_hint": "본공고",
+   "posted_at": "2026-05-21",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "혁신의료기기 실증 기반 구축의 일환으로 생물학적 시험평가·인증을 지원하며, 예산 소진 시까지 신청을 받습니다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "치과·의료기기",
+    "kind": "인증·인허가",
+    "reason": "혁신의료기기 생물학적 시험평가·인증. 소재 중심이라 간접 관련",
+    "matched_assets": [
+     "의료기기 인증"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "sub-c6873e42196e",
+   "source": "Claude 검색",
+   "theme": "스마트제조",
+   "title": "제조데이터 상품 가공",
+   "parent_id": "search-df417e6225f1",
+   "parent_title": "2027년 스마트 제조혁신 지원사업 통합 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-06",
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "제조데이터 상품화. 보유 데이터 활용 가능성",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "eligibility": "",
+    "budget": "",
+    "reviewed": false,
+    "verified_by": "search"
+   }
+  },
+  {
+   "id": "sub-ff97605283e2",
+   "source": "Claude 검색",
+   "theme": "스마트제조",
+   "title": "중소제조기업 피지컬AI 실증",
+   "parent_id": "search-df417e6225f1",
+   "parent_title": "2027년 스마트 제조혁신 지원사업 통합 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-06",
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "피지컬AI 실증. 공급기업 참여 시 검토",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "eligibility": "",
+    "budget": "",
+    "reviewed": false,
+    "verified_by": "search"
+   }
   },
   {
    "id": "board-5406e87779c1",
@@ -1084,6 +1301,136 @@
     "reviewed": false
    },
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "search-8ec590365c85",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "2026년 투자연계형 기술확보지원사업(기술검증지원) 참여기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120219",
+   "agency": "산업통상부",
+   "executor": "한국소재부품장비투자기관협의회",
+   "kind_hint": "본공고",
+   "posted_at": "2026-04-01",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "투자와 연계해 기술검증을 지원하는 사업으로, 참여기업을 상시 접수합니다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "투자연계 기술검증 지원. 소재·부품·장비 중심이라 간접 관련",
+    "matched_assets": [
+     "기술검증",
+     "투자연계"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "sub-1ad32be07e08",
+   "source": "Claude 검색",
+   "theme": "스마트제조",
+   "title": "스마트공장 구축",
+   "parent_id": "search-df417e6225f1",
+   "parent_title": "2027년 스마트 제조혁신 지원사업 통합 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-06",
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "제조 중소기업 대상 구축. 보철 제조공정 적용 여지",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "eligibility": "",
+    "budget": "",
+    "reviewed": false,
+    "verified_by": "search"
+   }
+  },
+  {
+   "id": "sub-16c1344cbddf",
+   "source": "Claude 검색",
+   "theme": "스마트제조",
+   "title": "자동화 지원 (로봇 및 공정자동화)",
+   "parent_id": "search-df417e6225f1",
+   "parent_title": "2027년 스마트 제조혁신 지원사업 통합 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-06",
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "밀링·후가공 공정 자동화 가능성",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "eligibility": "",
+    "budget": "",
+    "reviewed": false,
+    "verified_by": "search"
+   }
+  },
+  {
+   "id": "sub-258dc276809a",
+   "source": "Claude 검색",
+   "theme": "스마트제조",
+   "title": "공급기업 역량진단",
+   "parent_id": "search-df417e6225f1",
+   "parent_title": "2027년 스마트 제조혁신 지원사업 통합 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-06",
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "솔루션 공급기업 진단. 공급기업 등록 연계 가능",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "eligibility": "",
+    "budget": "",
+    "reviewed": false,
+    "verified_by": "search"
+   }
   }
  ]
 }
