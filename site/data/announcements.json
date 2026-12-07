@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-06 11:58",
+ "updated_at": "2026-12-07 12:02",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 66,
-   "Claude 검색": 9
+   "게시판 직접 확인": 58,
+   "Claude 검색": 8
   },
-  "new_today": 9,
-  "total": 38,
+  "new_today": 4,
+  "total": 42,
   "by_grade": {
    "강력추천": 0,
-   "검토": 5,
-   "참고": 33
+   "검토": 6,
+   "참고": 36
   }
  },
  "usage": {
@@ -22,15 +22,15 @@
   "long_prompts": 1,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 931400,
-    "output": 67558
+    "input": 861737,
+    "output": 66033
    },
    "claude-sonnet-5-5": {
-    "input": 98681,
-    "output": 3268
+    "input": 128265,
+    "output": 2003
    }
   },
-  "est_cost_usd": 0.8031
+  "est_cost_usd": 0.8569
  },
  "boards": [
   {
@@ -48,7 +48,7 @@
   {
    "name": "산업통상부 사업공고",
    "via": "직접",
-   "count": 4,
+   "count": 3,
    "note": ""
   },
   {
@@ -78,7 +78,7 @@
   {
    "name": "중소기업 기술개발사업(SMTECH) 사업공고",
    "via": "직접",
-   "count": 2,
+   "count": 4,
    "note": ""
   },
   {
@@ -90,7 +90,7 @@
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 16,
+   "count": 9,
    "note": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 19,
+   "count": 17,
    "note": ""
   },
   {
@@ -160,6 +160,47 @@
     "verified_by": "search"
    },
    "first_seen": "2026-12-05",
+   "bundle_checked": true
+  },
+  {
+   "id": "board-b3ec4bf52e6d",
+   "source": "게시판 직접 확인",
+   "theme": "중소기업 기술개발사업(SMTECH) 사업공고",
+   "title": "K-제약바이오 프론티어(디지털헬스 의료기기)",
+   "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=INYUac1vNLx4OFnlJ0ZTNPZB6BkcJy1jOwIDypVkrOah1Fbtjd4QZaxM5GsMvhaW.smwas3_servlet_engine3?buclYy=&ancmId=S02886&buclCd=S9J03&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-07",
+   "apply_start": "2026-12-07",
+   "apply_end": "2026-12-30",
+   "summary": "시스템구분 SMTECH, 사업명 K-제약바이오 프론티어(디지털헬스 의료기기)",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 65,
+    "grade": "검토",
+    "track": "치과·의료기기",
+    "kind": "사업화",
+    "reason": "디지털헬스 의료기기 기업 지원. 의료 AI와 맞으나 공고 원문 미확인",
+    "matched_assets": [
+     "의료 AI 솔루션",
+     "치과 의료기기 분야"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false,
+    "eligibility": "중소기업 추정, 디지털헬스 의료기기 분야 (원문 미확인)",
+    "caution": "공고 원문 미확인. 마감 12/30(목록 기준)",
+    "prep": [
+     "SMTECH 공고문 직접 열람",
+     "의료기기 인허가 현황 정리",
+     "지원 자격·신청 서류 확인"
+    ],
+    "verified_by": "none"
+   },
+   "first_seen": "2026-12-07",
    "bundle_checked": true
   },
   {
@@ -328,6 +369,36 @@
    },
    "first_seen": "2026-12-02",
    "bundle_checked": true
+  },
+  {
+   "id": "search-3368ff21509d",
+   "source": "Claude 검색",
+   "theme": "기술수요조사·공모예고",
+   "title": "2026년 「인간-AI 협업형 LAM 개발·글로벌 실증」 사업 공고",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=022696&ancmPrg=ancmPre",
+   "agency": "과학기술정보통신부",
+   "executor": "",
+   "kind_hint": "공모예고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "제조 현장의 융합데이터를 활용해 정밀 제어가 필요한 분야에 쓰이는 LAM 핵심기술을 개발하고 실증하는 신규 연구개발과제를 공모한다. 피지컬 AI 특화 데이터 표준화와 물리지능 행동모델 협력체계 구축도 포함한다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 58,
+    "grade": "참고",
+    "track": "피지컬 AI",
+    "kind": "공모예고",
+    "reason": "제조 융합데이터 기반 LAM·피지컬 AI 개발 공모예고. 참고용",
+    "matched_assets": [
+     "피지컬 AI"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-07"
   },
   {
    "id": "board-7256f180a010",
@@ -546,6 +617,36 @@
     "reviewed": false,
     "verified_by": "search"
    }
+  },
+  {
+   "id": "search-6630656b4c39",
+   "source": "Claude 검색",
+   "theme": "스마트제조",
+   "title": "2026년 스마트공장 수준확인 사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118006",
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-01-29",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "기업의 스마트화 수준을 확인하고 수준확인서를 제공하며, 스마트공장 구축·고도화 방향에 쓸 심사보고서를 제공하는 사업입니다. 신청기간은 '예산 소진시까지'로 표기되어 있습니다.",
+   "target": "국내 중소·중견기업 (공고문 참조)",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "기타",
+    "reason": "스마트공장 수준확인·심사보고서 제공. 스마트제조 방향과 간접 관련",
+    "matched_assets": [
+     "스마트제조 공정"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-07"
   },
   {
    "id": "search-a8912e9520a1",
@@ -963,6 +1064,36 @@
     "reviewed": false,
     "verified_by": "search"
    }
+  },
+  {
+   "id": "search-9d000153067c",
+   "source": "Claude 검색",
+   "theme": "기술수요조사·공모예고",
+   "title": "「범부처 첨단 의료기기 연구개발사업」 2027년도 신규과제 기획을 위한 기술수요조사 공고(제2차 미래유망 의료기기)",
+   "url": "https://www.kmdf.org/",
+   "agency": "범부처 (검색 결과에 소관 부처 미표기)",
+   "executor": "범부처전주기의료기기연구개발사업단",
+   "kind_hint": "수요조사",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "2027년도 신규과제를 기획하기 위해 미래유망 의료기기 분야의 연구개발 수요를 조사하는 공고다. 검색 결과에 접수 기간이 나오지 않아 날짜는 비워 두었다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "치과·의료기기",
+    "kind": "수요조사",
+    "reason": "미래유망 의료기기 R&D 수요조사. 치과 분야 직접 해당 여부 불명",
+    "matched_assets": [
+     "의료기기 R&D"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-07"
   },
   {
    "id": "board-5406e87779c1",
