@@ -1,36 +1,36 @@
 {
- "updated_at": "2026-12-07 12:02",
+ "updated_at": "2026-12-08 16:26",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 58,
-   "Claude 검색": 8
+   "게시판 직접 확인": 67,
+   "Claude 검색": 3
   },
-  "new_today": 4,
-  "total": 42,
+  "new_today": 1,
+  "total": 43,
   "by_grade": {
    "강력추천": 0,
    "검토": 6,
-   "참고": 36
+   "참고": 37
   }
  },
  "usage": {
   "calls": 31,
-  "web_searches": 53,
+  "web_searches": 51,
   "long_prompts": 1,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 861737,
-    "output": 66033
+    "input": 880104,
+    "output": 60027
    },
    "claude-sonnet-5-5": {
-    "input": 128265,
-    "output": 2003
+    "input": 88509,
+    "output": 1046
    }
   },
-  "est_cost_usd": 0.8569
+  "est_cost_usd": 0.7848
  },
  "boards": [
   {
@@ -42,7 +42,7 @@
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 4,
+   "count": 5,
    "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
@@ -54,7 +54,7 @@
   {
    "name": "한국보건산업진흥원 사업공고",
    "via": "직접",
-   "count": 0,
+   "count": 1,
    "note": ""
   },
   {
@@ -78,19 +78,19 @@
   {
    "name": "중소기업 기술개발사업(SMTECH) 사업공고",
    "via": "직접",
-   "count": 4,
+   "count": 6,
    "note": ""
   },
   {
    "name": "창업진흥원 사업공고",
    "via": "직접",
-   "count": 12,
+   "count": 8,
    "note": ""
   },
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 9,
+   "count": 16,
    "note": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 17,
+   "count": 19,
    "note": ""
   },
   {
@@ -832,6 +832,35 @@
     "reviewed": false
    },
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "board-38e2293b6959",
+   "source": "게시판 직접 확인",
+   "theme": "중소벤처기업부 사업공고",
+   "title": "2027년 신성장 분야 혁신기업 육성 참여기업 모집공고",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073062&parentSeq=1073062",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-07",
+   "apply_start": "2026-12-07",
+   "apply_end": "2026-12-30",
+   "summary": "담당부서: 중소기업정책과 / 공고번호: 2026-655호",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "기타",
+    "kind": "기타",
+    "reason": "중기부 혁신기업 육성 공고. 세부 분야 미확인, 간접 관련",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-08"
   },
   {
    "id": "search-c218e1c3d0aa",
