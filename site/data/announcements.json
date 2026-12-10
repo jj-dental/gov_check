@@ -1,55 +1,55 @@
 {
- "updated_at": "2026-12-09 15:23",
+ "updated_at": "2026-12-10 19:12",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 70,
-   "Claude 검색": 10
+   "게시판 직접 확인": 53,
+   "Claude 검색": 13
   },
-  "new_today": 2,
-  "total": 45,
+  "new_today": 8,
+  "total": 53,
   "by_grade": {
    "강력추천": 0,
-   "검토": 6,
-   "참고": 39
+   "검토": 8,
+   "참고": 45
   }
  },
  "usage": {
-  "calls": 32,
+  "calls": 31,
   "web_searches": 53,
-  "long_prompts": 0,
+  "long_prompts": 1,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 906860,
-    "output": 77753
+    "input": 879228,
+    "output": 79492
    },
    "claude-sonnet-5-5": {
-    "input": 80459,
-    "output": 2217
+    "input": 123030,
+    "output": 2165
    }
   },
-  "est_cost_usd": 0.7824
+  "est_cost_usd": 0.8688
  },
  "boards": [
   {
    "name": "중소벤처기업부 사업공고",
-   "via": "직접",
-   "count": 3,
-   "note": ""
+   "via": "web_fetch",
+   "count": 2,
+   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
    "count": 4,
-   "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
+   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
   },
   {
    "name": "산업통상부 사업공고",
-   "via": "직접",
-   "count": 4,
-   "note": ""
+   "via": "web_fetch",
+   "count": 3,
+   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
   },
   {
    "name": "한국보건산업진흥원 사업공고",
@@ -90,7 +90,7 @@
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 18,
+   "count": 4,
    "note": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 19,
+   "count": 18,
    "note": ""
   },
   {
@@ -120,6 +120,46 @@
  ],
  "errors": [],
  "items": [
+  {
+   "id": "board-38eb6a39b3e5",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "2027년 독일 디지털헬스케어 전시회(DMEA 2027) 수출컨소시엄 한국관 참가기업 모집 공고",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-10",
+   "apply_end": "2026-12-22",
+   "summary": "기관명: 기업마당(대구경북첨단의료산업진흥재단)",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 78,
+    "grade": "검토",
+    "track": "치과·의료기기",
+    "kind": "해외진출",
+    "reason": "독일 디지털헬스 전시회 한국관. 의료 AI·SW 해외 진출과 맞물리나 공고문 미확인",
+    "matched_assets": [
+     "의료 AI 소프트웨어",
+     "해외 진출 수요(북미·유럽)"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false,
+    "caution": "개별 공고 미확인. 지역·업종 제한, 자부담 불명",
+    "prep": [
+     "개별 공고문 열어 자격·지원비 확인",
+     "마감 12/22 전 신청서류 준비",
+     "제품 영문 소개자료 정비"
+    ],
+    "verified_by": "none"
+   },
+   "first_seen": "2026-12-10",
+   "bundle_checked": true
+  },
   {
    "id": "search-de227f096540",
    "source": "Claude 검색",
@@ -201,6 +241,48 @@
     "verified_by": "none"
    },
    "first_seen": "2026-12-07",
+   "bundle_checked": true
+  },
+  {
+   "id": "search-3b6aabfbc8c6",
+   "source": "Claude 검색",
+   "theme": "해외진출",
+   "title": "글로벌 혁신의료기술 실증지원센터 기업 실증지원",
+   "url": "https://www.khidi.or.kr/menu?menuId=MENU03833",
+   "agency": "확인 안 됨 (한국보건산업진흥원 운영 페이지)",
+   "executor": "강남세브란스병원, 삼성서울병원, 아주대병원, 연세치과대학병원, 서울아산병원, 전북대병원 등 센터별 주관기관",
+   "kind_hint": "기타",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "병원 기반 센터가 특화 분야 제품의 임상시험과 실사용평가에 드는 재료비·시험비 등을 지원합니다. 공고 시기는 연도별 일정에 따라 달라질 수 있어, 2026년 센터별 공고는 별도로 확인이 필요합니다.",
+   "target": "국내 의료기기 제조기업 (센터별 특화 분야 품목)",
+   "support": "과제당 연간 1억 원 이내 (센터별 상이)",
+   "regions": [],
+   "ai": {
+    "score": 65,
+    "grade": "검토",
+    "track": "치과·의료기기",
+    "kind": "실증",
+    "reason": "치과 센터 포함, 임상·실사용평가 비용 지원. 센터 사전컨설팅 필요, 접수일 미확인",
+    "matched_assets": [
+     "치과 AI 의료기기 제품군",
+     "보철물 제조 역량"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": true,
+    "eligibility": "국내 의료기기 제조기업, 센터 특화 품목, 센터 사전컨설팅 이수",
+    "consortium": "단독 가능",
+    "budget": "과제당 연 1억 이내, 12개월(2024 공고 기준)",
+    "caution": "2027년 센터별 공고 미확인, 신청서는 HWP",
+    "prep": [
+     "치과 센터 사전 컨설팅 문의",
+     "제품의 의료기기 품목·제조업 자격 확인",
+     "임상·실사용평가 계획 초안"
+    ],
+    "verified_by": "fetch"
+   },
+   "first_seen": "2026-12-10",
    "bundle_checked": true
   },
   {
@@ -556,6 +638,37 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "board-d18d04dff599",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "2027년 일본 도쿄 K-ITㆍAI DX시장 전략진출 수출컨소시엄 일본 도쿄 춘계 IT 전시회 (IT Week Spring) 한국관 참가기업 모집 공고",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-09",
+   "apply_end": "2026-12-31",
+   "summary": "기관명: 기업마당(한국디지털컨버전스협회)",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "도쿄 IT 전시회 수출컨소시엄 한국관. 디지털 SW 해외 전시 연계",
+    "matched_assets": [
+     "해외 전시회"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "search-d9d130f51b50",
    "source": "Claude 검색",
    "theme": "치과·의료기기",
@@ -740,6 +853,36 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "search-d1be16af2eb6",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "2026년 정부 첫 실증·구매 프로젝트(스마트도시) 창업기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123819",
+   "agency": "중소벤처기업부",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "신산업 기술을 가진 창업기업을 대상으로 정부·공공기관이 실증 과제를 제시하고, 첫 구매자로서 현장 실증과 혁신제품 지정·시범구매 등 판로를 지원하는 사업입니다.",
+   "target": "공고일 기준 업력 10년 이내 신산업 분야 창업기업",
+   "support": "실증·협업 자금 1억원 등",
+   "regions": [],
+   "ai": {
+    "score": 50,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "실증",
+    "reason": "스마트도시 실증·첫 구매 지원. 업력 10년 이내 조건 충족 여부 확인 필요",
+    "matched_assets": [
+     "실증·혁신제품 판로"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "board-be95298b9206",
    "source": "게시판 직접 확인",
    "theme": "경기기업비서 지원사업",
@@ -769,6 +912,36 @@
     "reviewed": false
    },
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "search-98c05e214a51",
+   "source": "Claude 검색",
+   "theme": "의료 AI·디지털헬스",
+   "title": "2027년 1차 바이오 의료기기 해외 진출 지원 제로트러스트 기반구축사업 참여기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128232",
+   "agency": "산업통상부",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": "2026-11-23",
+   "apply_start": "2026-11-12",
+   "apply_end": "2026-12-13",
+   "summary": "바이오 의료기기의 해외 진출을 지원하는 사업의 참여기업을 모집하는 공고이며, 제목상 제로트러스트 기반구축 사업에 해당합니다. 세부 지원 내용과 신청 자격은 검색 결과에서 확인되지 않았습니다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "바이오 의료기기 해외진출 지원. 제로트러스트 구축과 맞물려 간접 관련",
+    "matched_assets": [
+     "의료기기 해외진출"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-10"
   },
   {
    "id": "board-561c8d823e37",
@@ -862,6 +1035,37 @@
     "reviewed": false
    },
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "board-d7bb710a0b84",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "경기도형 대중소 상생 오픈이노베이션 참여 의향조사",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "수요조사",
+   "posted_at": null,
+   "apply_start": "2026-12-07",
+   "apply_end": "2026-12-14",
+   "summary": "기관명: 경기도경제과학진흥원",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "수요조사",
+    "reason": "대중소 상생 오픈이노베이션 참여 의향조사. 사전 확인용",
+    "matched_assets": [
+     "오픈이노베이션"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-10"
   },
   {
    "id": "board-3d7d2a7d45de",
@@ -1184,6 +1388,66 @@
     "reviewed": false
    },
    "first_seen": "2026-12-07"
+  },
+  {
+   "id": "search-25a35bd9ae51",
+   "source": "Claude 검색",
+   "theme": "피지컬 AI",
+   "title": "K-휴머노이드 연합 신규 구성원 추가 모집을 위한 공고",
+   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1245723",
+   "agency": "산업통상자원부",
+   "executor": "한국산업기술기획평가원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "휴머노이드 분야 연합에 신규 구성원을 추가로 모집하는 통합 공고입니다. 검색 결과에서 접수 기간과 신청 자격을 확인하지 못했으니 원문에서 마감 여부를 반드시 확인하세요.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "피지컬 AI",
+    "kind": "기타",
+    "reason": "휴머노이드 연합 신규 구성원 모집. 피지컬 AI 간접 관련, 마감·자격 미확인",
+    "matched_assets": [
+     "휴머노이드·로봇"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "search-4759f32a1162",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "2026년 글로벌 론치패드(PoC) 지원사업 창업기업 모집 공고",
+   "url": "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=15&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000122630",
+   "agency": "과학기술정보통신부",
+   "executor": "대구경북과학기술원(DGIST) 외 과학기술원 4곳 (문의처 기준)",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "해외고객실증(PoC)을 통해 해외 진출과 판로 개척을 돕는 프로그램으로, 글로벌 협력채널 기반 실증 발굴과 해외 방문 경비를 지원합니다.",
+   "target": "글로벌 진출 목표 이머징테크 창업기업",
+   "support": "현지 방문 경비 기업당 최대 10백만원",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "해외고객실증(PoC)과 해외 방문 경비 지원. 글로벌 진출 목표 창업기업 대상",
+    "matched_assets": [
+     "해외 PoC"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-10"
   },
   {
    "id": "board-5406e87779c1",
