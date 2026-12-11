@@ -1,60 +1,60 @@
 {
- "updated_at": "2026-12-10 19:12",
+ "updated_at": "2026-12-11 20:22",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 53,
-   "Claude 검색": 13
+   "게시판 직접 확인": 56,
+   "Claude 검색": 4
   },
-  "new_today": 8,
-  "total": 53,
+  "new_today": 3,
+  "total": 55,
   "by_grade": {
    "강력추천": 0,
-   "검토": 8,
-   "참고": 45
+   "검토": 9,
+   "참고": 46
   }
  },
  "usage": {
-  "calls": 31,
-  "web_searches": 53,
-  "long_prompts": 1,
+  "calls": 32,
+  "web_searches": 54,
+  "long_prompts": 0,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 879228,
-    "output": 79492
+    "input": 928472,
+    "output": 72405
    },
    "claude-sonnet-5-5": {
-    "input": 123030,
-    "output": 2165
+    "input": 240938,
+    "output": 2936
    }
   },
-  "est_cost_usd": 0.8688
+  "est_cost_usd": 0.943
  },
  "boards": [
   {
    "name": "중소벤처기업부 사업공고",
-   "via": "web_fetch",
-   "count": 2,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
+   "via": "직접",
+   "count": 6,
+   "note": ""
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
    "count": 4,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
+   "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
    "name": "산업통상부 사업공고",
-   "via": "web_fetch",
+   "via": "직접",
    "count": 3,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
+   "note": ""
   },
   {
    "name": "한국보건산업진흥원 사업공고",
    "via": "직접",
-   "count": 1,
+   "count": 2,
    "note": ""
   },
   {
@@ -78,13 +78,13 @@
   {
    "name": "중소기업 기술개발사업(SMTECH) 사업공고",
    "via": "직접",
-   "count": 6,
+   "count": 5,
    "note": ""
   },
   {
    "name": "창업진흥원 사업공고",
    "via": "직접",
-   "count": 10,
+   "count": 8,
    "note": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 18,
+   "count": 19,
    "note": ""
   },
   {
@@ -158,6 +158,49 @@
     "verified_by": "none"
    },
    "first_seen": "2026-12-10",
+   "bundle_checked": true
+  },
+  {
+   "id": "board-a03ed0276841",
+   "source": "게시판 직접 확인",
+   "theme": "한국보건산업진흥원 사업공고",
+   "title": "2027년 국산의료기기 사용자(의료기관) 임상평가 지원사업 모집 공고(~27.01.27(수) 18:00)",
+   "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=9999999998&linkId=48957912&menuId=MENU01108&maxIndex=00489536359998&minIndex=00489510459998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
+   "list_only": false,
+   "agency": "보건복지부",
+   "executor": "한국보건산업진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-11",
+   "apply_start": null,
+   "apply_end": "2027-01-27",
+   "summary": "공지, 작성자 관리자, 조회수 325",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 72,
+    "grade": "검토",
+    "track": "치과·의료기기",
+    "kind": "실증",
+    "reason": "국산 의료기기 임상평가 비용 지원. 허가 제품과 병원 컨소시엄 필요",
+    "matched_assets": [
+     "AI 보철 설계 SW 제품",
+     "디지털 보철 제조 역량"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": true,
+    "eligibility": "식약처 허가 제조기업(주관), 허가·인증 제품, 병원 참여",
+    "consortium": "의료기관 참여 필수",
+    "budget": "전년 기준 최대 0.75억/1년, 1.2억/2년",
+    "caution": "2027 세부 요건 미확인, 허가 제품·병원 컨소 필요",
+    "prep": [
+     "제품 허가·인증 현황 확인",
+     "치과대학·치과병원 참여 협의",
+     "공고문 PDF로 2027 요건 확인"
+    ],
+    "verified_by": "fetch"
+   },
+   "first_seen": "2026-12-11",
    "bundle_checked": true
   },
   {
@@ -1156,6 +1199,38 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "board-df681644c716",
+   "source": "게시판 직접 확인",
+   "theme": "중소벤처기업부 사업공고",
+   "title": "2027년도 로봇활용 제조혁신 지원사업 공고",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073236&parentSeq=1073236",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-11",
+   "apply_start": "2026-12-11",
+   "apply_end": "2027-01-21",
+   "summary": "담당부서 제조혁신과, 공고번호 제2026-662호",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "피지컬 AI",
+    "kind": "사업화",
+    "reason": "로봇 활용 제조혁신 지원. 치과 기공 자동화 연결 가능성 간접적",
+    "matched_assets": [
+     "로봇 자동화",
+     "스마트 제조"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "search-4123e3b8b1c2",
    "source": "Claude 검색",
    "theme": "치과·의료기기",
@@ -1448,47 +1523,6 @@
     "reviewed": false
    },
    "first_seen": "2026-12-10"
-  },
-  {
-   "id": "board-5406e87779c1",
-   "source": "게시판 직접 확인",
-   "theme": "경기기업비서 지원사업",
-   "title": "2026년 광교 바이오허브 랩 스테이션 참여기업 모집",
-   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
-   "list_only": true,
-   "agency": "경기도",
-   "executor": "경기도경제과학진흥원",
-   "kind_hint": "본공고",
-   "posted_at": null,
-   "apply_start": "2026-11-18",
-   "apply_end": "2026-12-03",
-   "summary": "경기도경제과학진흥원 / 접수중",
-   "target": "",
-   "support": "",
-   "regions": [],
-   "ai": {
-    "score": 40,
-    "grade": "참고",
-    "track": "치과·의료기기",
-    "kind": "실증",
-    "reason": "광교 바이오센터 입주·연구공간 지원. 마감 임박, 바이오 중심이라 치과 AI와는 거리 있음",
-    "matched_assets": [
-     "의료기기·헬스케어 분야"
-    ],
-    "company_can_apply": "unknown",
-    "reviewed": false,
-    "eligibility": "2026 세부요건 미확인(전년은 바이오, 창업 7년 미만)",
-    "consortium": "단독 가능(추정)",
-    "caution": "마감 12/03(내일). 업력·바이오 분야 해당 여부 불확실",
-    "prep": [
-     "2026 공고문 지원대상 확인",
-     "업력 7년 미만 여부 확인",
-     "입주 필요성 판단"
-    ],
-    "verified_by": "search"
-   },
-   "first_seen": "2026-12-02",
-   "bundle_checked": true
   },
   {
    "id": "board-e2fcc6488607",
@@ -1916,6 +1950,53 @@
     "reviewed": false,
     "verified_by": "search"
    }
+  },
+  {
+   "id": "board-34c463de9fa1",
+   "source": "게시판 직접 확인",
+   "theme": "중소벤처기업부 사업공고",
+   "title": "2027년 중소기업 수출지원사업 통합공고",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073228&parentSeq=1073228",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-10",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "담당부서 글로벌성장정책과, 공고번호 2026-667호",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "기타",
+    "reason": "수출지원 통합공고. 해외진출 세부사업 연계 가능하나 본문 미확인",
+    "matched_assets": [
+     "북미 진출 수요",
+     "SW·보철물 수출"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": true,
+    "eligibility": "중소기업 대상 추정(2027 본문 미확인)",
+    "consortium": "단독 가능 추정",
+    "caution": "공고문 PDF 용량 초과로 못 읽음. 세부사업 미확인",
+    "prep": [
+     "공고문 PDF 열어 세부사업 확인",
+     "수출실적·중소기업확인서 정리",
+     "수출바우처류 개별공고 모니터링"
+    ],
+    "verified_by": "fetch"
+   },
+   "first_seen": "2026-12-11",
+   "bundle_checked": true,
+   "bundle": true,
+   "has_subs": false,
+   "sub_count": 0,
+   "period_note": "세부 사업별 상이",
+   "bundle_until": null
   }
  ]
 }
