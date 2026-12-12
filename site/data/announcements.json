@@ -1,54 +1,54 @@
 {
- "updated_at": "2026-12-11 20:22",
+ "updated_at": "2026-12-12 20:42",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 56,
-   "Claude 검색": 4
+   "게시판 직접 확인": 65,
+   "Claude 검색": 7
   },
-  "new_today": 3,
-  "total": 55,
+  "new_today": 4,
+  "total": 58,
   "by_grade": {
    "강력추천": 0,
-   "검토": 9,
-   "참고": 46
+   "검토": 10,
+   "참고": 48
   }
  },
  "usage": {
-  "calls": 32,
-  "web_searches": 54,
-  "long_prompts": 0,
+  "calls": 30,
+  "web_searches": 51,
+  "long_prompts": 3,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 928472,
-    "output": 72405
+    "input": 981988,
+    "output": 67702
    },
    "claude-sonnet-5-5": {
-    "input": 240938,
-    "output": 2936
+    "input": 68259,
+    "output": 1930
    }
   },
-  "est_cost_usd": 0.943
+  "est_cost_usd": 0.855
  },
  "boards": [
   {
    "name": "중소벤처기업부 사업공고",
    "via": "직접",
-   "count": 6,
+   "count": 5,
    "note": ""
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 4,
+   "count": 6,
    "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
    "name": "산업통상부 사업공고",
    "via": "직접",
-   "count": 3,
+   "count": 2,
    "note": ""
   },
   {
@@ -90,7 +90,7 @@
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 4,
+   "count": 15,
    "note": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 19,
+   "count": 17,
    "note": ""
   },
   {
@@ -327,6 +327,39 @@
    },
    "first_seen": "2026-12-10",
    "bundle_checked": true
+  },
+  {
+   "id": "sub-e943d599bd62",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "스케일업 팁스",
+   "parent_id": "search-bc7916df764a",
+   "parent_title": "2026년 투·융자 연계 기술개발사업 지원계획 수정 공고(스케일업 팁스·글로벌 팁스·딥테크 챌린지 프로젝트)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124232",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-12",
+   "ai": {
+    "score": 62,
+    "grade": "검토",
+    "track": "사업화·투자연계",
+    "kind": "세부 사업",
+    "reason": "의료 AI 성장단계 R&D 적합. 10억 투자 필요",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "eligibility": "스케일업 팁스 운영사로부터 10억원 이상 투자유치 중소벤처기업",
+    "budget": "최대 3년, 20~30억원, 연구개발비 75% 이내",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
   },
   {
    "id": "search-2f36b5de6cb3",
@@ -556,6 +589,53 @@
    "first_seen": "2026-12-09"
   },
   {
+   "id": "search-bc7916df764a",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "2026년 투·융자 연계 기술개발사업 지원계획 수정 공고(스케일업 팁스·글로벌 팁스·딥테크 챌린지 프로젝트)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124232",
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-07-10",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "민간 투자와 연계해 중소벤처기업의 대규모 기술개발을 지원하는 투·융자 연계 R&D 사업이다. 스케일업 팁스, 글로벌 팁스, 딥테크 챌린지 프로젝트의 세부 트랙별 지원계획을 담고 있다. 신청 기간은 세부사업별로 다르다.",
+   "target": "스케일업 팁스는 운영사 투자 10억원 이상 유치 중소벤처기업 등 세부 트랙별 상이",
+   "support": "스케일업 팁스 20~30억원, 최대 3년",
+   "regions": [],
+   "ai": {
+    "score": 58,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "R&D",
+    "reason": "민간투자 연계 R&D 3개 트랙. 투자유치 요건 충족 여부가 관건",
+    "matched_assets": [
+     "의료 AI 핵심 기술",
+     "민간투자연계 과제 수행 이력"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": true,
+    "eligibility": "중소벤처기업, 팁스 운영사 10억↑ 투자(스케일업 기준)",
+    "consortium": "단독 가능(DCP는 대학·연구기관 컨소)",
+    "budget": "20~30억(스케일업), 최대 3년, 75% 이내",
+    "caution": "투자유치 요건 미확인, 2026년 접수분 마감 가능성",
+    "prep": [
+     "팁스 운영사 투자유치 현황 확인",
+     "IRIS에서 트랙별 접수 일정 확인",
+     "PDF 공고문 지원대상 세부요건 검토"
+    ],
+    "verified_by": "fetch"
+   },
+   "first_seen": "2026-12-12",
+   "bundle_checked": true,
+   "bundle": true,
+   "has_subs": true,
+   "sub_count": 3,
+   "period_note": "세부 사업별 상이",
+   "bundle_until": null
+  },
+  {
    "id": "board-7256f180a010",
    "source": "게시판 직접 확인",
    "theme": "산업통상부 사업공고",
@@ -712,6 +792,37 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "search-d160ff84e46b",
+   "source": "Claude 검색",
+   "theme": "서울시·SBA",
+   "title": "2026년 중동상황 대응 「수출위기 극복 물류지원금」 지원사업 모집(지원국가 확대)",
+   "url": "https://sba.seoul.kr/?bseq=5036503&livere_content=&livere_name=test123&livere_parent_seq=&livere_short_url=&pageIndex=1&satisCheck=0&searchCondition=&searchKeyword=",
+   "agency": "서울특별시",
+   "executor": "서울경제진흥원(SBA)",
+   "kind_hint": "본공고",
+   "posted_at": "2026-08-20",
+   "apply_start": null,
+   "apply_end": "2026-12-31",
+   "summary": "중동 상황으로 인한 수출위기에 대응해 국제운송비와 수출 물류 부대비용을 지원한다. 지원 국가가 전 세계로 넓어졌다고 안내되어 있다.",
+   "target": "서울시 중소기업 (초기 공고 기준, 지원국가 확대됨)",
+   "support": "물류비 90% 지원, 기업당 최대 3,000만원",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "사업화",
+    "reason": "중동 수출위기 물류비 지원. 지원국가 확대, 수출 기업 간접 관련",
+    "matched_assets": [
+     "해외 수출",
+     "물류비 지원"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "search-d9d130f51b50",
    "source": "Claude 검색",
    "theme": "치과·의료기기",
@@ -864,36 +975,6 @@
     "reviewed": false
    },
    "first_seen": "2026-12-09"
-  },
-  {
-   "id": "search-a8912e9520a1",
-   "source": "Claude 검색",
-   "theme": "기술수요조사·공모예고",
-   "title": "2027년 AI데이터센터 서비스 이용자 정기모집(1트랙) 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?target=M&pblancId=PBLN_000000000128022",
-   "agency": "과학기술정보통신부",
-   "executor": "인공지능산업융합사업단",
-   "kind_hint": "본공고",
-   "posted_at": "2026-11-19",
-   "apply_start": "2026-11-13",
-   "apply_end": "2026-12-04",
-   "summary": "AI 데이터센터의 가속기와 스토리지 등 기본자원을 이용자에게 제공합니다. AI 개발도구와 보안서비스 지원도 포함됩니다.",
-   "target": "국내 기업, 공공기관, 연구소(원), 대학교(원), 협ㆍ단체 등",
-   "support": "기본자원(가속기, 스토리지) 지원",
-   "regions": [],
-   "ai": {
-    "score": 50,
-    "grade": "참고",
-    "track": "AI·데이터",
-    "kind": "기타",
-    "reason": "AI데이터센터 가속기·스토리지 이용 제공. 개발 인프라 활용 가능",
-    "matched_assets": [
-     "AI·데이터 관심"
-    ],
-    "company_can_apply": "yes",
-    "reviewed": false
-   },
-   "first_seen": "2026-12-02"
   },
   {
    "id": "search-d1be16af2eb6",
@@ -1997,6 +2078,72 @@
    "sub_count": 0,
    "period_note": "세부 사업별 상이",
    "bundle_until": null
+  },
+  {
+   "id": "sub-2ad494791819",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "글로벌 팁스",
+   "parent_id": "search-bc7916df764a",
+   "parent_title": "2026년 투·융자 연계 기술개발사업 지원계획 수정 공고(스케일업 팁스·글로벌 팁스·딥테크 챌린지 프로젝트)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124232",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-12",
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "세부 사업",
+    "reason": "북미 진출과 맞물리나 투자 요건이 높음",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "eligibility": "운영사 15억↑ 투자+세부조건, 또는 해외VC 200만달러↑",
+    "budget": "최대 4년, 50~60억원, 연구개발비 75% 이내",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
+  },
+  {
+   "id": "sub-a461f9e1e7e6",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "딥테크 챌린지 프로젝트(기술도전형)",
+   "parent_id": "search-bc7916df764a",
+   "parent_title": "2026년 투·융자 연계 기술개발사업 지원계획 수정 공고(스케일업 팁스·글로벌 팁스·딥테크 챌린지 프로젝트)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124232",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-12",
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "세부 사업",
+    "reason": "RFP 주제 일치 필요. 20억 투자와 컨소시엄 필요",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "eligibility": "RFP 게시 후 20억↑ 투자(확약 포함) 중소기업, 대학·연구기관 컨소",
+    "budget": "최대 3년, 50억원, 연구개발비 75% 이내",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
   }
  ]
 }
