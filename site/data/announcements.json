@@ -1,48 +1,44 @@
 {
- "updated_at": "2026-12-12 20:42",
+ "updated_at": "2026-12-13 18:27",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 65,
-   "Claude 검색": 7
+   "게시판 직접 확인": 48,
+   "Claude 검색": 6
   },
-  "new_today": 4,
-  "total": 58,
+  "new_today": 1,
+  "total": 59,
   "by_grade": {
    "강력추천": 0,
    "검토": 10,
-   "참고": 48
+   "참고": 49
   }
  },
  "usage": {
   "calls": 30,
-  "web_searches": 51,
-  "long_prompts": 3,
+  "web_searches": 50,
+  "long_prompts": 2,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 981988,
-    "output": 67702
-   },
-   "claude-sonnet-5-5": {
-    "input": 68259,
-    "output": 1930
+    "input": 954877,
+    "output": 67663
    }
   },
-  "est_cost_usd": 0.855
+  "est_cost_usd": 0.6977
  },
  "boards": [
   {
    "name": "중소벤처기업부 사업공고",
    "via": "직접",
-   "count": 5,
+   "count": 4,
    "note": ""
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 6,
+   "count": 5,
    "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
@@ -84,13 +80,13 @@
   {
    "name": "창업진흥원 사업공고",
    "via": "직접",
-   "count": 8,
+   "count": 6,
    "note": ""
   },
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 15,
+   "count": 2,
    "note": ""
   },
   {
@@ -1604,6 +1600,36 @@
     "reviewed": false
    },
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "search-3981bce4f2e5",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "일본 지자체 AX 파트너십 밋업 참가기업 모집 공고",
+   "url": "https://www.kotra.or.kr/upload/2026/12/01/BM202612010000116992_0.pdf",
+   "agency": "대한무역투자진흥공사(KOTRA)",
+   "executor": "KOTRA 도쿄IT지원센터",
+   "kind_hint": "설명회",
+   "posted_at": "2026-12-01",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "일본 지자체의 AI·DX 담당자를 초청해 실증 과제를 발표하고 국내 AI 기업과 매칭하는 밋업이다. 한국테크페스티벌 연계 행사로 열린다.",
+   "target": "일본 실증사업 진출 희망 국내 AI·SW 기업",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "공모예고",
+    "reason": "일본 지자체 AI·DX 실증 매칭 밋업. 해외 진출 관심과 간접 연결",
+    "matched_assets": [
+     "AI 솔루션 해외 실증"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-13"
   },
   {
    "id": "board-e2fcc6488607",
