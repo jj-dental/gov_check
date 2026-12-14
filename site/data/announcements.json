@@ -1,38 +1,42 @@
 {
- "updated_at": "2026-12-13 18:27",
+ "updated_at": "2026-12-14 18:52",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 48,
-   "Claude 검색": 6
+   "게시판 직접 확인": 69,
+   "Claude 검색": 7
   },
-  "new_today": 1,
-  "total": 59,
+  "new_today": 2,
+  "total": 61,
   "by_grade": {
    "강력추천": 0,
    "검토": 10,
-   "참고": 49
+   "참고": 51
   }
  },
  "usage": {
-  "calls": 30,
-  "web_searches": 50,
+  "calls": 31,
+  "web_searches": 51,
   "long_prompts": 2,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 954877,
-    "output": 67663
+    "input": 922620,
+    "output": 81741
+   },
+   "claude-sonnet-5-5": {
+    "input": 38883,
+    "output": 656
    }
   },
-  "est_cost_usd": 0.6977
+  "est_cost_usd": 0.7962
  },
  "boards": [
   {
    "name": "중소벤처기업부 사업공고",
    "via": "직접",
-   "count": 4,
+   "count": 8,
    "note": ""
   },
   {
@@ -44,7 +48,7 @@
   {
    "name": "산업통상부 사업공고",
    "via": "직접",
-   "count": 2,
+   "count": 3,
    "note": ""
   },
   {
@@ -80,14 +84,14 @@
   {
    "name": "창업진흥원 사업공고",
    "via": "직접",
-   "count": 6,
+   "count": 8,
    "note": ""
   },
   {
    "name": "K-Startup 사업공고",
-   "via": "직접",
-   "count": 2,
-   "note": ""
+   "via": "web_fetch",
+   "count": 16,
+   "note": "직접: 정리 실패"
   },
   {
    "name": "서울경제진흥원 접수 중인 사업",
@@ -973,6 +977,37 @@
    "first_seen": "2026-12-09"
   },
   {
+   "id": "board-b93a3a2a519f",
+   "source": "게시판 직접 확인",
+   "theme": "중소벤처기업부 사업공고",
+   "title": "2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073326&parentSeq=1073326",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-14",
+   "apply_start": "2026-12-14",
+   "apply_end": "2027-01-21",
+   "summary": "담당부서: 제조혁신과, 공고번호: 제2026-677호",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 50,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "기타",
+    "reason": "제조기반기업 공정자동화 구축 지원. 공정 자동화 관련, 대상 조건 확인 필요",
+    "matched_assets": [
+     "공정자동화"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "search-d1be16af2eb6",
    "source": "Claude 검색",
    "theme": "사업화·투자연계",
@@ -1001,6 +1036,36 @@
     "reviewed": false
    },
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "search-284226aed99f",
+   "source": "Claude 검색",
+   "theme": "피지컬 AI",
+   "title": "2026년 첨단제조로봇 실증사업지원 과제 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?target=PR&pblancId=PBLN_000000000119926",
+   "agency": "",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "제조공장 내 로봇 설치비용 컨설팅, 실증, 인증 및 단계별 패키지 등을 지원합니다. 공정모델형, 수출지원형, 재제조지원형으로 나누어 지원합니다.",
+   "target": "로봇공정모델 실증기준에 적합한 수요-공급 컨소시엄",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 50,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "실증",
+    "reason": "로봇 설치·실증 지원. 수요-공급 컨소시엄 구성 필요, 치과 제조와 간접 연결",
+    "matched_assets": [
+     "스마트제조 실증"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-14"
   },
   {
    "id": "board-be95298b9206",
