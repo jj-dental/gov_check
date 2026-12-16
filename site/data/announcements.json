@@ -1,38 +1,42 @@
 {
- "updated_at": "2026-12-16 00:58",
+ "updated_at": "2026-12-16 18:46",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 64,
-   "Claude 검색": 5
+   "게시판 직접 확인": 63,
+   "Claude 검색": 13
   },
-  "new_today": 0,
-  "total": 60,
+  "new_today": 2,
+  "total": 62,
   "by_grade": {
    "강력추천": 0,
    "검토": 9,
-   "참고": 51
+   "참고": 53
   }
  },
  "usage": {
-  "calls": 30,
-  "web_searches": 50,
-  "long_prompts": 1,
+  "calls": 31,
+  "web_searches": 52,
+  "long_prompts": 2,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 964983,
-    "output": 76355
+    "input": 946143,
+    "output": 75970
+   },
+   "claude-sonnet-5-5": {
+    "input": 88111,
+    "output": 4474
    }
   },
-  "est_cost_usd": 0.6659
+  "est_cost_usd": 0.9251
  },
  "boards": [
   {
    "name": "중소벤처기업부 사업공고",
    "via": "직접",
-   "count": 8,
+   "count": 7,
    "note": ""
   },
   {
@@ -44,7 +48,7 @@
   {
    "name": "산업통상부 사업공고",
    "via": "직접",
-   "count": 3,
+   "count": 2,
    "note": ""
   },
   {
@@ -62,7 +66,7 @@
   {
    "name": "정보통신산업진흥원 사업공고",
    "via": "직접",
-   "count": 0,
+   "count": 1,
    "note": ""
   },
   {
@@ -80,20 +84,20 @@
   {
    "name": "창업진흥원 사업공고",
    "via": "직접",
-   "count": 9,
+   "count": 10,
    "note": ""
   },
   {
    "name": "K-Startup 사업공고",
-   "via": "web_fetch",
+   "via": "직접",
    "count": 10,
-   "note": "직접: 정리 실패"
+   "note": ""
   },
   {
    "name": "서울경제진흥원 접수 중인 사업",
-   "via": "직접",
+   "via": "web_fetch",
    "count": 4,
-   "note": ""
+   "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
    "name": "서울R&D지원센터 사업공고",
@@ -104,7 +108,7 @@
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 17,
+   "count": 16,
    "note": ""
   },
   {
@@ -1650,6 +1654,66 @@
     "reviewed": false
    },
    "first_seen": "2026-12-13"
+  },
+  {
+   "id": "search-948a71a27e09",
+   "source": "Claude 검색",
+   "theme": "경기·판교",
+   "title": "2026년 판교 스타트업캠퍼스 입주기업 모집 공고",
+   "url": "https://bizinfo.go.kr/biz/bizb/selectBIZB200Detail.do?mvnEntrprsRcritPblancId=MVNP_000000000000210&condition=&keyword=&rows=10&cpage=6",
+   "agency": "경기도경제과학진흥원",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "기타",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "판교테크노밸리 스타트업 캠퍼스 입주기업을 모집하며, 경기도경제과학진흥원이 운영하는 글로벌 액셀러레이터 사업에 참여하는 구조입니다. 검색 결과에는 신청기간과 세부 지원 내용이 나타나지 않았습니다.",
+   "target": "판교 생태계 활성화 글로벌 액셀러레이터 사업에 참여할 스타트업",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "판교 스타트업 캠퍼스 입주. 세부 조건 미확인, 판교 기업에 적합 가능",
+    "matched_assets": [
+     "판교 입주"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "search-b8ad168b1c2d",
+   "source": "Claude 검색",
+   "theme": "기술수요조사·공모예고",
+   "title": "2026년 피지컬 AI 기반 휴머노이드 제조혁신센터 구축사업 수혜기업 통합 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125732",
+   "agency": "산업통상자원부, 전남광주통합특별시",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "산업혁신기반구축사업의 일환으로 피지컬 AI 기반 휴머노이드 제조혁신센터의 기업지원 프로그램 참여기업을 모집한다. 기술지도, 시제품 제작, AI·SW 서비스 개발 등을 지원하며 신청은 이메일로 접수한다.",
+   "target": "생활환경 휴머노이드 핵심부품·모듈 HW·SW 제조기업",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "피지컬 AI",
+    "kind": "사업화",
+    "reason": "휴머노이드 부품·모듈 제조기업 대상. 치과 HW와 거리 있고 광주·전남 연계",
+    "matched_assets": [
+     "스마트제조 HW"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-16"
   },
   {
    "id": "board-e2fcc6488607",
