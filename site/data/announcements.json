@@ -1,36 +1,36 @@
 {
- "updated_at": "2026-12-16 18:46",
+ "updated_at": "2026-12-17 11:04",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 63,
-   "Claude 검색": 13
+   "게시판 직접 확인": 69,
+   "Claude 검색": 7
   },
-  "new_today": 2,
-  "total": 62,
+  "new_today": 0,
+  "total": 61,
   "by_grade": {
    "강력추천": 0,
    "검토": 9,
-   "참고": 53
+   "참고": 52
   }
  },
  "usage": {
   "calls": 31,
   "web_searches": 52,
-  "long_prompts": 2,
+  "long_prompts": 3,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 946143,
-    "output": 75970
+    "input": 987490,
+    "output": 75640
    },
    "claude-sonnet-5-5": {
-    "input": 88111,
-    "output": 4474
+    "input": 108724,
+    "output": 2152
    }
   },
-  "est_cost_usd": 0.9251
+  "est_cost_usd": 0.9537
  },
  "boards": [
   {
@@ -54,7 +54,7 @@
   {
    "name": "한국보건산업진흥원 사업공고",
    "via": "직접",
-   "count": 2,
+   "count": 3,
    "note": ""
   },
   {
@@ -66,7 +66,7 @@
   {
    "name": "정보통신산업진흥원 사업공고",
    "via": "직접",
-   "count": 1,
+   "count": 2,
    "note": ""
   },
   {
@@ -90,14 +90,14 @@
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 10,
+   "count": 14,
    "note": ""
   },
   {
    "name": "서울경제진흥원 접수 중인 사업",
-   "via": "web_fetch",
+   "via": "직접",
    "count": 4,
-   "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
+   "note": ""
   },
   {
    "name": "서울R&D지원센터 사업공고",
@@ -593,38 +593,6 @@
    "sub_count": 3,
    "period_note": "세부 사업별 상이",
    "bundle_until": null
-  },
-  {
-   "id": "board-7256f180a010",
-   "source": "게시판 직접 확인",
-   "theme": "산업통상부 사업공고",
-   "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고",
-   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71457/view?mno=&pageIndex=1",
-   "list_only": false,
-   "agency": "산업통상부",
-   "executor": "",
-   "kind_hint": "본공고",
-   "posted_at": "2026-12-02",
-   "apply_start": "2026-12-02",
-   "apply_end": "2026-12-09",
-   "summary": "담당부서: 인공지능기계로봇과 / 조회수 1,360",
-   "target": "",
-   "support": "",
-   "regions": [],
-   "ai": {
-    "score": 55,
-    "grade": "참고",
-    "track": "AI·데이터",
-    "kind": "R&D",
-    "reason": "지역거점 AX 기술개발. AI 제조 적용 가능성, 지역 제한 확인 필요",
-    "matched_assets": [
-     "AI 기술개발",
-     "스마트제조"
-    ],
-    "company_can_apply": "unknown",
-    "reviewed": false
-   },
-   "first_seen": "2026-12-04"
   },
   {
    "id": "board-0f7ef427e813",
