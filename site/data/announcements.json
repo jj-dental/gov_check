@@ -1,55 +1,51 @@
 {
- "updated_at": "2026-12-18 10:11",
+ "updated_at": "2026-12-19 10:04",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 53,
-   "Claude 검색": 7
+   "게시판 직접 확인": 69,
+   "Claude 검색": 8
   },
-  "new_today": 2,
-  "total": 62,
+  "new_today": 1,
+  "total": 60,
   "by_grade": {
    "강력추천": 0,
    "검토": 8,
-   "참고": 54
+   "참고": 52
   }
  },
  "usage": {
-  "calls": 30,
-  "web_searches": 49,
-  "long_prompts": 2,
+  "calls": 29,
+  "web_searches": 50,
+  "long_prompts": 5,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 917526,
-    "output": 69173
-   },
-   "claude-sonnet-5-5": {
-    "input": 34062,
-    "output": 893
+    "input": 1080805,
+    "output": 75780
    }
   },
-  "est_cost_usd": 0.7652
+  "est_cost_usd": 0.8053
  },
  "boards": [
   {
    "name": "중소벤처기업부 사업공고",
-   "via": "직접",
-   "count": 9,
-   "note": ""
+   "via": "web_fetch",
+   "count": 8,
+   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 5,
-   "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
+   "count": 4,
+   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
   },
   {
    "name": "산업통상부 사업공고",
-   "via": "직접",
-   "count": 2,
-   "note": ""
+   "via": "web_fetch",
+   "count": 3,
+   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
   },
   {
    "name": "한국보건산업진흥원 사업공고",
@@ -84,19 +80,19 @@
   {
    "name": "창업진흥원 사업공고",
    "via": "직접",
-   "count": 9,
+   "count": 11,
    "note": ""
   },
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 5,
+   "count": 19,
    "note": ""
   },
   {
    "name": "서울경제진흥원 접수 중인 사업",
    "via": "직접",
-   "count": 4,
+   "count": 3,
    "note": ""
   },
   {
@@ -108,7 +104,7 @@
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 8,
+   "count": 10,
    "note": ""
   },
   {
@@ -995,37 +991,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "board-be95298b9206",
-   "source": "게시판 직접 확인",
-   "theme": "경기기업비서 지원사업",
-   "title": "2027년 상반기 무역지원센터 연계 국제박람회(일본 오사카ㆍ호주 멜버른ㆍ케냐 나이로비) 참가업체 모집 공고",
-   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
-   "list_only": true,
-   "agency": "경기도",
-   "executor": "경기도경제과학진흥원",
-   "kind_hint": "본공고",
-   "posted_at": null,
-   "apply_start": "2026-11-27",
-   "apply_end": "2026-12-11",
-   "summary": "기업마당(수협중앙회) / 접수중",
-   "target": "",
-   "support": "",
-   "regions": [],
-   "ai": {
-    "score": 45,
-    "grade": "참고",
-    "track": "해외진출",
-    "kind": "해외진출",
-    "reason": "경기도 무역센터 연계 해외 박람회 참가 지원. 해외진출 관심과 부분 맞음",
-    "matched_assets": [
-     "해외 진출 관심 분야"
-    ],
-    "company_can_apply": "unknown",
-    "reviewed": false
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "search-98c05e214a51",
    "source": "Claude 검색",
    "theme": "의료 AI·디지털헬스",
@@ -1714,62 +1679,35 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": "board-e2fcc6488607",
+   "id": "board-1037d400bdb9",
    "source": "게시판 직접 확인",
-   "theme": "창업진흥원 사업공고",
-   "title": "2026 SVC Seoul 멤버십(확장형) 모집공고",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178802",
+   "theme": "산업통상부 사업공고",
+   "title": "2027년도 CVC투자연계대중견중소기업협력(R&D) 2단계 사업공고",
+   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71480/view?mno=&pageIndex=1",
    "list_only": false,
-   "agency": "중소벤처기업부",
-   "executor": "창업진흥원",
+   "agency": "산업통상부",
+   "executor": "",
    "kind_hint": "본공고",
-   "posted_at": null,
+   "posted_at": "2026-12-18",
    "apply_start": null,
-   "apply_end": "2026-12-11",
-   "summary": "기관명: 창업진흥원, 진행중",
+   "apply_end": null,
+   "summary": "공고번호 2026-758 | 담당부서 산업기술시장과",
    "target": "",
    "support": "",
    "regions": [],
    "ai": {
-    "score": 40,
+    "score": 45,
     "grade": "참고",
     "track": "사업화·투자연계",
-    "kind": "사업화",
-    "reason": "SVC Seoul 멤버십 확장형. 서울 창업기업 대상 네트워크 지원",
-    "matched_assets": [],
+    "kind": "R&D",
+    "reason": "CVC 투자연계 중견·중소 협력 R&D. 투자연계 관심 분야와 간접 관련",
+    "matched_assets": [
+     "투자연계 R&D"
+    ],
     "company_can_apply": "unknown",
     "reviewed": false
    },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "board-80b36e17c9bf",
-   "source": "게시판 직접 확인",
-   "theme": "창업진흥원 사업공고",
-   "title": "2026 SVC Seoul Membership(Global) Recruitment Announcement",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178803",
-   "list_only": false,
-   "agency": "중소벤처기업부",
-   "executor": "창업진흥원",
-   "kind_hint": "본공고",
-   "posted_at": null,
-   "apply_start": null,
-   "apply_end": "2026-12-11",
-   "summary": "기관명: 창업진흥원, 진행중",
-   "target": "",
-   "support": "",
-   "regions": [],
-   "ai": {
-    "score": 40,
-    "grade": "참고",
-    "track": "해외진출",
-    "kind": "해외진출",
-    "reason": "SVC Seoul 글로벌 멤버십. 서울 기업 대상, 해외 연계 간접 관련",
-    "matched_assets": [],
-    "company_can_apply": "unknown",
-    "reviewed": false
-   },
-   "first_seen": "2026-12-02"
+   "first_seen": "2026-12-19"
   },
   {
    "id": "board-a29cf1fce5b1",
