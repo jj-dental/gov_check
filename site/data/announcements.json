@@ -1,51 +1,51 @@
 {
- "updated_at": "2026-12-19 10:04",
+ "updated_at": "2026-12-20 09:22",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 69,
-   "Claude 검색": 8
+   "게시판 직접 확인": 67,
+   "Claude 검색": 6
   },
   "new_today": 1,
-  "total": 60,
+  "total": 61,
   "by_grade": {
    "강력추천": 0,
    "검토": 8,
-   "참고": 52
+   "참고": 53
   }
  },
  "usage": {
   "calls": 29,
   "web_searches": 50,
-  "long_prompts": 5,
+  "long_prompts": 1,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 1080805,
-    "output": 75780
+    "input": 894999,
+    "output": 68654
    }
   },
-  "est_cost_usd": 0.8053
+  "est_cost_usd": 0.6582
  },
  "boards": [
   {
    "name": "중소벤처기업부 사업공고",
-   "via": "web_fetch",
+   "via": "직접",
    "count": 8,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
+   "note": ""
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 4,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
+   "count": 5,
+   "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
    "name": "산업통상부 사업공고",
-   "via": "web_fetch",
-   "count": 3,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
+   "via": "직접",
+   "count": 5,
+   "note": ""
   },
   {
    "name": "한국보건산업진흥원 사업공고",
@@ -86,7 +86,7 @@
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 19,
+   "count": 15,
    "note": ""
   },
   {
@@ -104,7 +104,7 @@
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 10,
+   "count": 9,
    "note": ""
   },
   {
@@ -898,6 +898,36 @@
     "reviewed": false
    },
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "search-601ec8992615",
+   "source": "Claude 검색",
+   "theme": "피지컬 AI",
+   "title": "2026년 미래 판기술 프로젝트(R&D) 사업 신규 지원대상과제 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118369",
+   "agency": "산업통상부",
+   "executor": "한국산업기술기획평가원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "인공근육 전신구동 로봇, End-to-End 3D 공간 지능 등을 주제로 한 신규 연구개발과제를 공모한다. 세부 지원 내용은 공고문을 참조해야 한다.",
+   "target": "국가연구개발혁신법상 연구개발기관(연구기관, 회사 등)",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "피지컬 AI",
+    "kind": "R&D",
+    "reason": "인공근육 전신구동 로봇 R&D 공모. 피지컬 AI 관심 분야와 간접 연결",
+    "matched_assets": [
+     "로봇·피지컬 AI"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-20"
   },
   {
    "id": "board-b93a3a2a519f",
