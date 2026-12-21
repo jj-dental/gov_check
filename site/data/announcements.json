@@ -1,51 +1,55 @@
 {
- "updated_at": "2026-12-20 09:22",
+ "updated_at": "2026-12-21 09:57",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 67,
-   "Claude 검색": 6
+   "게시판 직접 확인": 51,
+   "Claude 검색": 8
   },
-  "new_today": 1,
-  "total": 61,
+  "new_today": 2,
+  "total": 62,
   "by_grade": {
    "강력추천": 0,
    "검토": 8,
-   "참고": 53
+   "참고": 54
   }
  },
  "usage": {
-  "calls": 29,
-  "web_searches": 50,
+  "calls": 32,
+  "web_searches": 52,
   "long_prompts": 1,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 894999,
-    "output": 68654
+    "input": 912734,
+    "output": 75607
+   },
+   "claude-sonnet-5-5": {
+    "input": 92102,
+    "output": 1934
    }
   },
-  "est_cost_usd": 0.6582
+  "est_cost_usd": 0.8252
  },
  "boards": [
   {
    "name": "중소벤처기업부 사업공고",
-   "via": "직접",
+   "via": "web_fetch",
    "count": 8,
-   "note": ""
+   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 5,
-   "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
+   "count": 4,
+   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
   },
   {
    "name": "산업통상부 사업공고",
-   "via": "직접",
-   "count": 5,
-   "note": ""
+   "via": "web_fetch",
+   "count": 3,
+   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
   },
   {
    "name": "한국보건산업진흥원 사업공고",
@@ -62,7 +66,7 @@
   {
    "name": "정보통신산업진흥원 사업공고",
    "via": "직접",
-   "count": 3,
+   "count": 1,
    "note": ""
   },
   {
@@ -86,25 +90,25 @@
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 15,
+   "count": 5,
    "note": ""
   },
   {
    "name": "서울경제진흥원 접수 중인 사업",
    "via": "직접",
-   "count": 3,
+   "count": 4,
    "note": ""
   },
   {
    "name": "서울R&D지원센터 사업공고",
-   "via": "직접",
+   "via": "사이트 검색",
    "count": 0,
-   "note": ""
+   "note": "직접: robots.txt 접속 실패 (ConnectionError); web_fetch: url_not_allowed"
   },
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 9,
+   "count": 7,
    "note": ""
   },
   {
@@ -930,6 +934,37 @@
    "first_seen": "2026-12-20"
   },
   {
+   "id": "search-a660ccfc4e3a",
+   "source": "Claude 검색",
+   "theme": "피지컬 AI",
+   "title": "2026년 장비 디지털화 활성화 기반 지원사업 신규지원 대상과제 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119485",
+   "agency": "",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "제조 데이터 수집, 제조데이터 알고리즘, Smart-Fab AI 장비 등을 대상으로 한 지원 과제를 공고한다. 데이터 수집과 연구개발, 알고리즘 활용 제조분석, 품질 향상 멘토링 등을 지원한다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "R&D",
+    "reason": "제조 데이터 수집·Smart-Fab AI 장비 지원. 스마트제조 관심 분야와 간접 관련",
+    "matched_assets": [
+     "제조 공정 AI",
+     "제조 데이터"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "board-b93a3a2a519f",
    "source": "게시판 직접 확인",
    "theme": "중소벤처기업부 사업공고",
@@ -1019,36 +1054,6 @@
     "reviewed": false
    },
    "first_seen": "2026-12-14"
-  },
-  {
-   "id": "search-98c05e214a51",
-   "source": "Claude 검색",
-   "theme": "의료 AI·디지털헬스",
-   "title": "2027년 1차 바이오 의료기기 해외 진출 지원 제로트러스트 기반구축사업 참여기업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128232",
-   "agency": "산업통상부",
-   "executor": "",
-   "kind_hint": "본공고",
-   "posted_at": "2026-11-23",
-   "apply_start": "2026-11-12",
-   "apply_end": "2026-12-13",
-   "summary": "바이오 의료기기의 해외 진출을 지원하는 사업의 참여기업을 모집하는 공고이며, 제목상 제로트러스트 기반구축 사업에 해당합니다. 세부 지원 내용과 신청 자격은 검색 결과에서 확인되지 않았습니다.",
-   "target": "",
-   "support": "",
-   "regions": [],
-   "ai": {
-    "score": 45,
-    "grade": "참고",
-    "track": "해외진출",
-    "kind": "해외진출",
-    "reason": "바이오 의료기기 해외진출 지원. 제로트러스트 구축과 맞물려 간접 관련",
-    "matched_assets": [
-     "의료기기 해외진출"
-    ],
-    "company_can_apply": "unknown",
-    "reviewed": false
-   },
-   "first_seen": "2026-12-10"
   },
   {
    "id": "board-561c8d823e37",
@@ -1738,6 +1743,50 @@
     "reviewed": false
    },
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "search-c56d309882e6",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "[경기] 성남시 2026년 피지컬 AI 자율실험 기반구축 지원사업 수혜기업 모집 통합 공고 (산업혁신기반구축사업, 혼합현실 기반 피지컬AI 자율실험)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000116962",
+   "agency": "성남시(경기)",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "혼합현실 기반 피지컬 AI 자율실험 기반을 구축하는 사업의 수혜기업을 모집하는 통합 공고입니다. 이 URL은 해당 공고의 개별 페이지가 아니라 검색 결과에서 연관 공고로 함께 노출된 페이지이므로, 정확한 공고 페이지는 확인이 필요합니다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "피지컬 AI",
+    "kind": "실증",
+    "reason": "성남시 피지컬AI 자율실험 기반구축 통합공고. 세부 요건 미확인, 연관성 불명",
+    "matched_assets": [
+     "판교 소재",
+     "스마트제조 역량"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false,
+    "caution": "제시 URL은 다른 공고. 원문·세부사업 미확인",
+    "prep": [
+     "기업마당·성남시 원문 공고문 확인",
+     "세부 사업별 지원 대상 확인",
+     "마감 12/31 전 신청 여부 결정"
+    ],
+    "verified_by": "search"
+   },
+   "first_seen": "2026-12-21",
+   "bundle_checked": true,
+   "bundle": true,
+   "has_subs": false,
+   "sub_count": 0,
+   "period_note": "세부 사업별 상이",
+   "bundle_until": null
   },
   {
    "id": "board-a29cf1fce5b1",
