@@ -1,60 +1,56 @@
 {
- "updated_at": "2026-12-21 09:57",
+ "updated_at": "2026-12-22 12:02",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 51,
+   "게시판 직접 확인": 77,
    "Claude 검색": 8
   },
   "new_today": 2,
-  "total": 62,
+  "total": 59,
   "by_grade": {
    "강력추천": 0,
    "검토": 8,
-   "참고": 54
+   "참고": 51
   }
  },
  "usage": {
-  "calls": 32,
-  "web_searches": 52,
+  "calls": 29,
+  "web_searches": 49,
   "long_prompts": 1,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 912734,
-    "output": 75607
-   },
-   "claude-sonnet-5-5": {
-    "input": 92102,
-    "output": 1934
+    "input": 930284,
+    "output": 71469
    }
   },
-  "est_cost_usd": 0.8252
+  "est_cost_usd": 0.6548
  },
  "boards": [
   {
    "name": "중소벤처기업부 사업공고",
-   "via": "web_fetch",
-   "count": 8,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
+   "via": "직접",
+   "count": 10,
+   "note": ""
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 4,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
+   "count": 5,
+   "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
    "name": "산업통상부 사업공고",
-   "via": "web_fetch",
-   "count": 3,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
+   "via": "직접",
+   "count": 5,
+   "note": ""
   },
   {
    "name": "한국보건산업진흥원 사업공고",
    "via": "직접",
-   "count": 3,
+   "count": 4,
    "note": ""
   },
   {
@@ -66,7 +62,7 @@
   {
    "name": "정보통신산업진흥원 사업공고",
    "via": "직접",
-   "count": 1,
+   "count": 2,
    "note": ""
   },
   {
@@ -78,37 +74,37 @@
   {
    "name": "중소기업 기술개발사업(SMTECH) 사업공고",
    "via": "직접",
-   "count": 5,
+   "count": 12,
    "note": ""
   },
   {
    "name": "창업진흥원 사업공고",
    "via": "직접",
-   "count": 11,
+   "count": 12,
    "note": ""
   },
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 5,
+   "count": 11,
    "note": ""
   },
   {
    "name": "서울경제진흥원 접수 중인 사업",
    "via": "직접",
-   "count": 4,
+   "count": 5,
    "note": ""
   },
   {
    "name": "서울R&D지원센터 사업공고",
-   "via": "사이트 검색",
+   "via": "직접",
    "count": 0,
-   "note": "직접: robots.txt 접속 실패 (ConnectionError); web_fetch: url_not_allowed"
+   "note": ""
   },
   {
    "name": "경기기업비서 지원사업",
    "via": "직접",
-   "count": 7,
+   "count": 11,
    "note": ""
   },
   {
@@ -1056,130 +1052,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "board-561c8d823e37",
-   "source": "게시판 직접 확인",
-   "theme": "경기기업비서 지원사업",
-   "title": "[남부거점] 개발생산판로 4차모집 (특허, 실용신안, 디자인, 상표) 국내외 (택1) (모집 11.27. ~ 12.14.)",
-   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
-   "list_only": true,
-   "agency": "경기도",
-   "executor": "경기도경제과학진흥원",
-   "kind_hint": "본공고",
-   "posted_at": null,
-   "apply_start": "2026-11-27",
-   "apply_end": "2026-12-14",
-   "summary": "경기도경제과학진흥원 / 접수중",
-   "target": "",
-   "support": "",
-   "regions": [],
-   "ai": {
-    "score": 45,
-    "grade": "참고",
-    "track": "사업화·투자연계",
-    "kind": "사업화",
-    "reason": "지식재산권 개발생산판로 지원. 특허 보유와 연관, 간접 관련",
-    "matched_assets": [
-     "깊이맵 기반 특허"
-    ],
-    "company_can_apply": "unknown",
-    "reviewed": false
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "board-b56f6c319464",
-   "source": "게시판 직접 확인",
-   "theme": "경기기업비서 지원사업",
-   "title": "[남부거점] 개발생산판로 4차모집 (시험분석 지원) (모집 11.27. ~ 12.14.)",
-   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
-   "list_only": true,
-   "agency": "경기도",
-   "executor": "경기도경제과학진흥원",
-   "kind_hint": "본공고",
-   "posted_at": null,
-   "apply_start": "2026-11-27",
-   "apply_end": "2026-12-14",
-   "summary": "경기도경제과학진흥원 / 접수중",
-   "target": "",
-   "support": "",
-   "regions": [],
-   "ai": {
-    "score": 45,
-    "grade": "참고",
-    "track": "사업화·투자연계",
-    "kind": "사업화",
-    "reason": "개발생산판로 시험분석 지원. 제품 인증·시험 수요와 간접 연관",
-    "matched_assets": [
-     "보철물 생산 역량"
-    ],
-    "company_can_apply": "unknown",
-    "reviewed": false
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "board-32bb78d11c9b",
-   "source": "게시판 직접 확인",
-   "theme": "K-Startup 사업공고",
-   "title": "2026년 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 참가기업 모집공고",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
-   "list_only": true,
-   "agency": "중소벤처기업부",
-   "executor": "창업진흥원",
-   "kind_hint": "본공고",
-   "posted_at": "2026-11-30",
-   "apply_start": "2026-11-30",
-   "apply_end": "2026-12-14",
-   "summary": "씨엔티테크(주) / 사업화 / 조회 3,951",
-   "target": "",
-   "support": "",
-   "regions": [],
-   "ai": {
-    "score": 45,
-    "grade": "참고",
-    "track": "사업화·투자연계",
-    "kind": "사업화",
-    "reason": "초기창업 기업 대상 오픈이노베이션 밋업. 간접 관련, 참가 기업 조건 확인 필요",
-    "matched_assets": [
-     "사업화 연계"
-    ],
-    "company_can_apply": "unknown",
-    "reviewed": false
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "board-d7bb710a0b84",
-   "source": "게시판 직접 확인",
-   "theme": "경기기업비서 지원사업",
-   "title": "경기도형 대중소 상생 오픈이노베이션 참여 의향조사",
-   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
-   "list_only": true,
-   "agency": "경기도",
-   "executor": "경기도경제과학진흥원",
-   "kind_hint": "수요조사",
-   "posted_at": null,
-   "apply_start": "2026-12-07",
-   "apply_end": "2026-12-14",
-   "summary": "기관명: 경기도경제과학진흥원",
-   "target": "",
-   "support": "",
-   "regions": [],
-   "ai": {
-    "score": 45,
-    "grade": "참고",
-    "track": "사업화·투자연계",
-    "kind": "수요조사",
-    "reason": "대중소 상생 오픈이노베이션 참여 의향조사. 사전 확인용",
-    "matched_assets": [
-     "오픈이노베이션"
-    ],
-    "company_can_apply": "unknown",
-    "reviewed": false
-   },
-   "first_seen": "2026-12-10"
-  },
-  {
    "id": "board-3d7d2a7d45de",
    "source": "게시판 직접 확인",
    "theme": "서울경제진흥원 접수 중인 사업",
@@ -1789,33 +1661,35 @@
    "bundle_until": null
   },
   {
-   "id": "board-a29cf1fce5b1",
-   "source": "게시판 직접 확인",
-   "theme": "경기기업비서 지원사업",
-   "title": "[남부거점] 개발생산판로 4차모집 (국내외 전시박람회) (택1) (모집 11.27. ~ 12.14.)",
-   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
-   "list_only": true,
-   "agency": "경기도",
-   "executor": "경기도경제과학진흥원",
+   "id": "search-3de26586944f",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "2027 Dream Play(LGD 스타트업 육성프로그램 9기) 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127514",
+   "agency": "서울경제진흥원(SBA)",
+   "executor": "엔슬파트너스",
    "kind_hint": "본공고",
    "posted_at": null,
-   "apply_start": "2026-11-27",
-   "apply_end": "2026-12-14",
-   "summary": "경기도경제과학진흥원 / 접수중",
-   "target": "",
-   "support": "",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "LG디스플레이와 함께 디스플레이 혁신기술을 가진 스타트업을 발굴하는 오픈이노베이션 사업이다. 선정 기업에는 PoC 협업 과제 수행, 엑셀러레이팅, 후속지원 협력이 제공된다.",
+   "target": "Display 또는 신사업 분야 혁신 기술·아이템 보유 스타트업",
+   "support": "PoC 지원금 기업당 최대 5,000만원",
    "regions": [],
    "ai": {
-    "score": 40,
+    "score": 45,
     "grade": "참고",
     "track": "사업화·투자연계",
     "kind": "사업화",
-    "reason": "국내외 전시박람회 참가 지원. 판로 확대 목적이나 주제 연관 낮음",
-    "matched_assets": [],
+    "reason": "LG디스플레이 오픈이노베이션 PoC·엑셀러레이팅. 디스플레이 분야 아이템 필요",
+    "matched_assets": [
+     "PoC 협업",
+     "기술사업화"
+    ],
     "company_can_apply": "unknown",
     "reviewed": false
    },
-   "first_seen": "2026-12-02"
+   "first_seen": "2026-12-22"
   },
   {
    "id": "board-1e07b3524fde",
@@ -2269,6 +2143,35 @@
     "reviewed": true,
     "verified_by": "fetch"
    }
+  },
+  {
+   "id": "board-49539b1c9cb8",
+   "source": "게시판 직접 확인",
+   "theme": "과학기술정보통신부 사업공고",
+   "title": "2027년도 제1차 국가전략기술 확인 신청 공고",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186927",
+   "list_only": false,
+   "agency": "과학기술정보통신부",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "목록에는 제목만 표시됨(담당부서·등록일 미표시). 제목 뒤 '노출내용 부서 담당자 연락처'는 목록 머리글로 보여 제외",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "기타",
+    "kind": "공모예고",
+    "reason": "국가전략기술 확인 신청. 제목만 있어 해당 기술 여부 확인 필요",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-22"
   }
  ]
 }
