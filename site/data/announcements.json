@@ -1,32 +1,36 @@
 {
- "updated_at": "2026-12-22 12:02",
+ "updated_at": "2026-12-23 11:01",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 77,
-   "Claude 검색": 8
+   "게시판 직접 확인": 76,
+   "Claude 검색": 12
   },
-  "new_today": 2,
-  "total": 59,
+  "new_today": 14,
+  "total": 71,
   "by_grade": {
-   "강력추천": 0,
-   "검토": 8,
-   "참고": 51
+   "강력추천": 1,
+   "검토": 10,
+   "참고": 60
   }
  },
  "usage": {
-  "calls": 29,
-  "web_searches": 49,
-  "long_prompts": 1,
+  "calls": 36,
+  "web_searches": 58,
+  "long_prompts": 2,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 930284,
-    "output": 71469
+    "input": 993305,
+    "output": 81993
+   },
+   "claude-sonnet-5-5": {
+    "input": 789048,
+    "output": 12240
    }
   },
-  "est_cost_usd": 0.6548
+  "est_cost_usd": 1.9292
  },
  "boards": [
   {
@@ -38,7 +42,7 @@
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 5,
+   "count": 3,
    "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
@@ -50,7 +54,7 @@
   {
    "name": "한국보건산업진흥원 사업공고",
    "via": "직접",
-   "count": 4,
+   "count": 8,
    "note": ""
   },
   {
@@ -86,7 +90,7 @@
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 11,
+   "count": 8,
    "note": ""
   },
   {
@@ -116,6 +120,39 @@
  ],
  "errors": [],
  "items": [
+  {
+   "id": "sub-a21b87009e9f",
+   "source": "게시판 직접 확인",
+   "theme": "산업통상부 사업공고",
+   "title": "범부처 첨단 의료기기 연구개발 사업(R&D)",
+   "parent_id": "board-93b9d2c5ab5e",
+   "parent_title": "2027년도 산업통상부-중소벤처기업부 연구개발사업 통합 시행계획 공고",
+   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71492/view?mno=&pageIndex=1",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "산업통상부",
+   "executor": "",
+   "apply_start": "2027-02-01",
+   "apply_end": "2027-04-30",
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-23",
+   "ai": {
+    "score": 80,
+    "grade": "강력추천",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "의료기기 개발·임상·인허가 전주기 지원",
+    "matched_assets": [],
+    "company_can_apply": "yes",
+    "eligibility": "기업·대학·병원 등, 과제별 상이",
+    "budget": "연 3~10억, 3~6년",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
+  },
   {
    "id": "board-38eb6a39b3e5",
    "source": "게시판 직접 확인",
@@ -283,6 +320,39 @@
    "bundle_checked": true
   },
   {
+   "id": "sub-3f7f6b1b354a",
+   "source": "게시판 직접 확인",
+   "theme": "산업통상부 사업공고",
+   "title": "수출지향형",
+   "parent_id": "board-93b9d2c5ab5e",
+   "parent_title": "2027년도 산업통상부-중소벤처기업부 연구개발사업 통합 시행계획 공고",
+   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71492/view?mno=&pageIndex=1",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "산업통상부",
+   "executor": "",
+   "apply_start": "2027-02-01",
+   "apply_end": "2027-02-28",
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-23",
+   "ai": {
+    "score": 65,
+    "grade": "검토",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "수출 유망 중소기업 기술개발. 북미 진출과 맞물림",
+    "matched_assets": [],
+    "company_can_apply": "yes",
+    "eligibility": "수출 유망 중소기업",
+    "budget": "최대 10억, 2년, 정부 65%",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
+  },
+  {
    "id": "search-3b6aabfbc8c6",
    "source": "Claude 검색",
    "theme": "해외진출",
@@ -440,6 +510,39 @@
    },
    "first_seen": "2026-12-02",
    "bundle_checked": true
+  },
+  {
+   "id": "sub-83020d88d98b",
+   "source": "게시판 직접 확인",
+   "theme": "산업통상부 사업공고",
+   "title": "중소기업유망기술개발",
+   "parent_id": "board-93b9d2c5ab5e",
+   "parent_title": "2027년도 산업통상부-중소벤처기업부 연구개발사업 통합 시행계획 공고",
+   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71492/view?mno=&pageIndex=1",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "산업통상부",
+   "executor": "",
+   "apply_start": "2027-02-01",
+   "apply_end": "2027-02-28",
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-23",
+   "ai": {
+    "score": 60,
+    "grade": "검토",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "중소기업 기술개발 자유공모. 졸업제 적용",
+    "matched_assets": [],
+    "company_can_apply": "yes",
+    "eligibility": "중소기업, 졸업제 적용",
+    "budget": "최대 5.2억, 2년, 정부 75%",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
   },
   {
    "id": "search-4fe9a8d8dbdc",
@@ -746,6 +849,38 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "board-be900921a17e",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "2027년 미국암연구학회(AACR) 연례회의 한국관 참가 기업 모집 공고",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-21",
+   "apply_end": "2027-01-07",
+   "summary": "기관: 기업마당(한국보건산업진흥원) / 상태: 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "미국 AACR 학회 한국관 참가 지원. 북미 진출 관심과 부합하나 간접 관련",
+    "matched_assets": [
+     "미국 진출 관심",
+     "글로벌 전시 참가"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "search-d9d130f51b50",
    "source": "Claude 검색",
    "theme": "치과·의료기기",
@@ -961,6 +1096,84 @@
    "first_seen": "2026-12-21"
   },
   {
+   "id": "search-024e976283c2",
+   "source": "Claude 검색",
+   "theme": "치과·의료기기",
+   "title": "2026년 제1차 바이오ㆍ의료기술개발 사업 신규과제 공모",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117422",
+   "agency": "",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "신약, 줄기세포 등 바이오 및 첨단의료 분야 핵심원천기술의 확보와 실용화를 지원하며, 세부 내역사업에 미래의료혁신대응기술개발 등이 포함되어 있다고 안내되어 있습니다. 총 80개 과제 내외 규모입니다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "의료 AI·디지털헬스",
+    "kind": "R&D",
+    "reason": "바이오·첨단의료 원천기술 R&D. 미래의료혁신 세부사업 간접 관련",
+    "matched_assets": [
+     "의료기기 R&D"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "board-93b9d2c5ab5e",
+   "source": "게시판 직접 확인",
+   "theme": "산업통상부 사업공고",
+   "title": "2027년도 산업통상부-중소벤처기업부 연구개발사업 통합 시행계획 공고",
+   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71492/view?mno=&pageIndex=1",
+   "list_only": false,
+   "agency": "산업통상부",
+   "executor": "",
+   "kind_hint": "기타",
+   "posted_at": "2026-12-23",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "담당부서: 산업기술정책과",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "R&D",
+    "reason": "산업부·중기부 R&D 통합계획. 의료기기·수출형 등 일부만 적합",
+    "matched_assets": [
+     "의료기기 AI 기술",
+     "맞춤 제조 역량"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": true,
+    "eligibility": "중소기업 중심, 세부사업별 상이",
+    "consortium": "세부사업별 상이",
+    "budget": "세부사업별 상이, 개별 공고 참조",
+    "caution": "개별 공고 전이라 접수일·자격 미확정",
+    "prep": [
+     "의료기기 R&D 신규 공고 확인",
+     "중소기업 확인서·부설연구소 점검",
+     "IRIS 계정·연구자번호 준비"
+    ],
+    "verified_by": "fetch"
+   },
+   "first_seen": "2026-12-23",
+   "bundle_checked": true,
+   "bundle": true,
+   "has_subs": true,
+   "sub_count": 15,
+   "period_note": "세부 사업별 상이",
+   "bundle_until": "2027-05-31"
+  },
+  {
    "id": "board-b93a3a2a519f",
    "source": "게시판 직접 확인",
    "theme": "중소벤처기업부 사업공고",
@@ -1052,35 +1265,34 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "board-3d7d2a7d45de",
-   "source": "게시판 직접 확인",
-   "theme": "서울경제진흥원 접수 중인 사업",
-   "title": "2027 볼로냐 코스모프로프 전시회 서울시 공동관 참가기업 모집",
-   "url": "https://www.sba.seoul.kr/Pages/BusinessApply/PostingDetail.aspx?p=1&mid=5c1f0f82-3ced-f111-b404-d4f5ef4a1e33",
-   "list_only": false,
-   "agency": "서울특별시",
-   "executor": "서울경제진흥원",
+   "id": "search-482dde3e4fe1",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "2026년도 하반기 산업부 혁신제품 신규지정 및 추가등록 공고",
+   "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71280/view",
+   "agency": "산업통상부",
+   "executor": "",
    "kind_hint": "본공고",
-   "posted_at": "2026-12-03",
+   "posted_at": "2026-08-24",
    "apply_start": null,
-   "apply_end": "2026-12-15",
-   "summary": "유형: 기업 / 담당부서: 글로벌마케팅팀 / 담당자: 정지원 / 전화번호: 02-2657-5730",
-   "target": "",
+   "apply_end": null,
+   "summary": "우수 중소·중견기업이 개발한 제품의 공공시장 진입과 조달 연계를 위해 혁신제품을 신규 지정하고 추가 등록을 받습니다. 접수 기간은 검색 결과에서 확인되지 않아 공고문 확인이 필요합니다.",
+   "target": "우수 중소·중견기업 개발 제품",
    "support": "",
    "regions": [],
    "ai": {
-    "score": 45,
+    "score": 50,
     "grade": "참고",
-    "track": "해외진출",
-    "kind": "해외진출",
-    "reason": "서울시 공동관 해외 전시 참가. 치과 전시 여부 불명, 간접 관련",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "혁신제품 지정·조달 연계. 접수기간 미확인, 제품 적합성 확인 필요",
     "matched_assets": [
-     "해외 전시 참가"
+     "의료기기 제품"
     ],
-    "company_can_apply": "yes",
+    "company_can_apply": "unknown",
     "reviewed": false
    },
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-23"
   },
   {
    "id": "board-38e2293b6959",
@@ -1170,6 +1382,72 @@
     "reviewed": false
    },
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "sub-fa8123df2d73",
+   "source": "게시판 직접 확인",
+   "theme": "산업통상부 사업공고",
+   "title": "중소제조특화 Multi AI Agent 개발(PoC 시범연구)",
+   "parent_id": "board-93b9d2c5ab5e",
+   "parent_title": "2027년도 산업통상부-중소벤처기업부 연구개발사업 통합 시행계획 공고",
+   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71492/view?mno=&pageIndex=1",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "산업통상부",
+   "executor": "",
+   "apply_start": "2027-03-01",
+   "apply_end": "2027-03-31",
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-23",
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "제조현장 AI 에이전트 PoC. 제조 공정 적용 가능",
+    "matched_assets": [],
+    "company_can_apply": "yes",
+    "eligibility": "중소 제조기업, 자유공모",
+    "budget": "최대 3억, 6개월, 정부 75%",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
+  },
+  {
+   "id": "sub-c79659fb7e9a",
+   "source": "게시판 직접 확인",
+   "theme": "산업통상부 사업공고",
+   "title": "제조암묵지활용AI솔루션개발사업",
+   "parent_id": "board-93b9d2c5ab5e",
+   "parent_title": "2027년도 산업통상부-중소벤처기업부 연구개발사업 통합 시행계획 공고",
+   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71492/view?mno=&pageIndex=1",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "산업통상부",
+   "executor": "",
+   "apply_start": "2027-02-01",
+   "apply_end": "2027-03-31",
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-23",
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "숙련 암묵지 데이터화·AI. 기공 공정 연계 가능",
+    "matched_assets": [],
+    "company_can_apply": "yes",
+    "eligibility": "기업·대학·연구기관 등",
+    "budget": "연 13~67억(내역별), 3~4년",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
   },
   {
    "id": "search-4123e3b8b1c2",
@@ -1692,6 +1970,39 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "sub-cd0a630810ae",
+   "source": "Claude 검색",
+   "theme": "경기·판교",
+   "title": "민관공동기술사업화",
+   "parent_id": "search-448e71cc307b",
+   "parent_title": "2026년 중소기업 기술개발 지원사업 통합 공고",
+   "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000116943",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-23",
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "세부 사업",
+    "reason": "민간투자 연계 사업화 R&D. 개별공고 미확인",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "eligibility": "",
+    "budget": "",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
+  },
+  {
    "id": "board-1e07b3524fde",
    "source": "게시판 직접 확인",
    "theme": "K-Startup 사업공고",
@@ -1823,6 +2134,72 @@
    },
    "first_seen": "2026-12-02",
    "bundle_checked": true
+  },
+  {
+   "id": "sub-71591408443e",
+   "source": "게시판 직접 확인",
+   "theme": "산업통상부 사업공고",
+   "title": "주력산업핵심부품AI3D프린팅기술개발사업",
+   "parent_id": "board-93b9d2c5ab5e",
+   "parent_title": "2027년도 산업통상부-중소벤처기업부 연구개발사업 통합 시행계획 공고",
+   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71492/view?mno=&pageIndex=1",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "산업통상부",
+   "executor": "",
+   "apply_start": "2027-02-01",
+   "apply_end": "2027-03-31",
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-23",
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "AI 3D프린팅 대상이 발전·반도체 부품 중심",
+    "matched_assets": [],
+    "company_can_apply": "yes",
+    "eligibility": "기업·대학·연구기관 등",
+    "budget": "연 15억, 평균 5년, 신규 4개",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
+  },
+  {
+   "id": "sub-bae985a14e0c",
+   "source": "게시판 직접 확인",
+   "theme": "산업통상부 사업공고",
+   "title": "산업기술국제협력(R&D)",
+   "parent_id": "board-93b9d2c5ab5e",
+   "parent_title": "2027년도 산업통상부-중소벤처기업부 연구개발사업 통합 시행계획 공고",
+   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71492/view?mno=&pageIndex=1",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "산업통상부",
+   "executor": "",
+   "apply_start": "2027-03-01",
+   "apply_end": "2027-05-31",
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-23",
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "해외기관 공동연구. 북미 협력 시 검토",
+    "matched_assets": [],
+    "company_can_apply": "yes",
+    "eligibility": "기업·대학·연구기관, 해외 파트너 필요",
+    "budget": "국제공동 15억 이내, 3년",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
   },
   {
    "id": "board-896ca1c8780c",
@@ -2172,6 +2549,72 @@
     "reviewed": false
    },
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "sub-aa51ddf7f9ee",
+   "source": "Claude 검색",
+   "theme": "경기·판교",
+   "title": "투융자연계기술개발",
+   "parent_id": "search-448e71cc307b",
+   "parent_title": "2026년 중소기업 기술개발 지원사업 통합 공고",
+   "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000116943",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "중소벤처기업부",
+   "executor": "중소기업기술정보진흥원",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-23",
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "세부 사업",
+    "reason": "투자 연계 R&D. 개별공고 미확인",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "eligibility": "",
+    "budget": "",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
+  },
+  {
+   "id": "sub-891896b0b955",
+   "source": "게시판 직접 확인",
+   "theme": "산업통상부 사업공고",
+   "title": "팁스(일반트랙·딥테크트랙)",
+   "parent_id": "board-93b9d2c5ab5e",
+   "parent_title": "2027년도 산업통상부-중소벤처기업부 연구개발사업 통합 시행계획 공고",
+   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71492/view?mno=&pageIndex=1",
+   "list_only": false,
+   "notice_found": false,
+   "agency": "산업통상부",
+   "executor": "",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "first_seen": "2026-12-23",
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "세부 사업",
+    "reason": "운영사 투자 선행 필요. 투자연계 R&D",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "eligibility": "TIPS 운영사 투자 유치 기업",
+    "budget": "일반 8억·딥테크 15억, 75%",
+    "reviewed": true,
+    "verified_by": "fetch"
+   }
   }
  ]
 }
