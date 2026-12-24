@@ -1,36 +1,36 @@
 {
- "updated_at": "2026-12-23 11:01",
+ "updated_at": "2026-12-24 11:09",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 76,
-   "Claude 검색": 12
+   "게시판 직접 확인": 70,
+   "Claude 검색": 6
   },
-  "new_today": 14,
-  "total": 71,
+  "new_today": 4,
+  "total": 74,
   "by_grade": {
    "강력추천": 1,
    "검토": 10,
-   "참고": 60
+   "참고": 63
   }
  },
  "usage": {
-  "calls": 36,
-  "web_searches": 58,
-  "long_prompts": 2,
+  "calls": 31,
+  "web_searches": 53,
+  "long_prompts": 3,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 993305,
-    "output": 81993
+    "input": 1056043,
+    "output": 73852
    },
    "claude-sonnet-5-5": {
-    "input": 789048,
-    "output": 12240
+    "input": 1828636,
+    "output": 3263
    }
   },
-  "est_cost_usd": 1.9292
+  "est_cost_usd": 3.1622
  },
  "boards": [
   {
@@ -42,7 +42,7 @@
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 3,
+   "count": 4,
    "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
@@ -66,7 +66,7 @@
   {
    "name": "정보통신산업진흥원 사업공고",
    "via": "직접",
-   "count": 2,
+   "count": 1,
    "note": ""
   },
   {
@@ -84,13 +84,13 @@
   {
    "name": "창업진흥원 사업공고",
    "via": "직접",
-   "count": 12,
+   "count": 11,
    "note": ""
   },
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 8,
+   "count": 3,
    "note": ""
   },
   {
@@ -1174,6 +1174,52 @@
    "bundle_until": "2027-05-31"
   },
   {
+   "id": "board-fc3d804da717",
+   "source": "게시판 직접 확인",
+   "theme": "중소벤처기업부 사업공고",
+   "title": "2027년 중소벤처기업부 및 산업통상부 기술개발 지원사업 통합공고",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073557&parentSeq=1073557",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-23",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "담당부서: 기술개발과 / 공고번호: 제2026-681호",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "기타",
+    "kind": "R&D",
+    "reason": "중기부·산업부 R&D 통합공고. 세부사업별 자격·일정 미확인",
+    "matched_assets": [
+     "핵심 AI 기술",
+     "의료기기 개발 경험"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": true,
+    "eligibility": "중소기업 대상 R&D, 세부사업별 자격 상이",
+    "caution": "공고문 본문 미열람, 세부 일정은 개별공고 확인",
+    "prep": [
+     "중기부 통합공고 PDF에서 세부사업 확인",
+     "치과·AI·제조 관련 개별공고 모니터링",
+     "업력·매출·R&D 이력 자격 점검"
+    ],
+    "verified_by": "fetch"
+   },
+   "first_seen": "2026-12-24",
+   "bundle_checked": true,
+   "bundle": true,
+   "has_subs": false,
+   "sub_count": 0,
+   "period_note": "세부 사업별 상이",
+   "bundle_until": null
+  },
+  {
    "id": "board-b93a3a2a519f",
    "source": "게시판 직접 확인",
    "theme": "중소벤처기업부 사업공고",
@@ -1448,6 +1494,34 @@
     "reviewed": true,
     "verified_by": "fetch"
    }
+  },
+  {
+   "id": "search-183de035e523",
+   "source": "Claude 검색",
+   "theme": "사업화·투자연계",
+   "title": "2027년 벤처나라제품 지정 신청 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128463",
+   "agency": "조달청",
+   "executor": "직접수행",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-18",
+   "apply_start": "2026-12-17",
+   "apply_end": "2027-12-07",
+   "summary": "조달청이 벤처·창업기업의 공공조달시장 진입과 공공구매 판로 지원을 위해 2027년 벤처나라제품 지정계획을 공고했습니다. 온라인(벤처나라)으로 접수하며, 신청기간은 차수별로 다릅니다.",
+   "target": "벤처·창업기업 등 (벤처나라 지정 희망 기업)",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "기타",
+    "kind": "기타",
+    "reason": "벤처·창업기업 공공조달 판로 지원. 직접 기술사업과는 간접 관련",
+    "matched_assets": [],
+    "company_can_apply": "yes",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-24"
   },
   {
    "id": "search-4123e3b8b1c2",
@@ -2003,6 +2077,79 @@
    }
   },
   {
+   "id": "board-f9fe02b418f5",
+   "source": "게시판 직접 확인",
+   "theme": "중소벤처기업부 사업공고",
+   "title": "2027년 스마트공장 구축지원사업 모집 수정 공고",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073564&parentSeq=1073564",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-24",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "담당부서: 제조혁신과 / 공고번호: 제2026-695호",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "스마트제조",
+    "kind": "기타",
+    "reason": "제조 중소기업 스마트공장 구축 지원. 자사 공정 도입기업 신청 시 간접 연관",
+    "matched_assets": [
+     "보철물 제조 공정",
+     "제조 공정 AI 적용"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": true,
+    "eligibility": "제조 중소·중견기업(도입기업), 공급기업은 Pool 등록 필요",
+    "consortium": "도입·공급기업 협업",
+    "budget": "세부 한도·자부담은 공고문 PDF 확인",
+    "caution": "페이지에 접수기간 없음, PDF 열람 못해 세부 요건 미확인",
+    "prep": [
+     "공고문 PDF로 마감일·자격 확인",
+     "제조업 해당 여부 확인",
+     "사업관리시스템 가입, Pool 등록 검토"
+    ],
+    "verified_by": "fetch"
+   },
+   "first_seen": "2026-12-24",
+   "from_bundle": "2027년 스마트 제조혁신 지원사업 통합 공고",
+   "bundle_checked": true
+  },
+  {
+   "id": "board-e2e51f40e422",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "2027년 중소기업 정책자금 융자계획 공고",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-23",
+   "apply_end": null,
+   "summary": "기업마당(중소벤처기업진흥공단), 접수중, 접수기간 예산소진시까지",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "기타",
+    "reason": "중소기업 정책자금 융자. 자금 조달 참고용",
+    "matched_assets": [],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "board-1e07b3524fde",
    "source": "게시판 직접 확인",
    "theme": "K-Startup 사업공고",
@@ -2308,39 +2455,6 @@
     "reviewed": false
    },
    "first_seen": "2026-12-06"
-  },
-  {
-   "id": "sub-1ad32be07e08",
-   "source": "Claude 검색",
-   "theme": "스마트제조",
-   "title": "스마트공장 구축",
-   "parent_id": "search-df417e6225f1",
-   "parent_title": "2027년 스마트 제조혁신 지원사업 통합 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
-   "list_only": false,
-   "notice_found": false,
-   "agency": "중소벤처기업부",
-   "executor": "중소기업기술정보진흥원",
-   "apply_start": null,
-   "apply_end": null,
-   "summary": "",
-   "target": "",
-   "support": "",
-   "regions": [],
-   "first_seen": "2026-12-06",
-   "ai": {
-    "score": 40,
-    "grade": "참고",
-    "track": "스마트제조",
-    "kind": "세부 사업",
-    "reason": "제조 중소기업 대상 구축. 보철 제조공정 적용 여지",
-    "matched_assets": [],
-    "company_can_apply": "unknown",
-    "eligibility": "",
-    "budget": "",
-    "reviewed": false,
-    "verified_by": "search"
-   }
   },
   {
    "id": "sub-16c1344cbddf",
