@@ -1,36 +1,36 @@
 {
- "updated_at": "2026-12-24 11:09",
+ "updated_at": "2026-12-25 11:04",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 70,
-   "Claude 검색": 6
+   "게시판 직접 확인": 79,
+   "Claude 검색": 7
   },
   "new_today": 4,
-  "total": 74,
+  "total": 78,
   "by_grade": {
    "강력추천": 1,
-   "검토": 10,
-   "참고": 63
+   "검토": 11,
+   "참고": 66
   }
  },
  "usage": {
-  "calls": 31,
-  "web_searches": 53,
-  "long_prompts": 3,
+  "calls": 30,
+  "web_searches": 51,
+  "long_prompts": 2,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 1056043,
-    "output": 73852
+    "input": 911925,
+    "output": 74139
    },
    "claude-sonnet-5-5": {
-    "input": 1828636,
-    "output": 3263
+    "input": 53766,
+    "output": 849
    }
   },
-  "est_cost_usd": 3.1622
+  "est_cost_usd": 0.7865
  },
  "boards": [
   {
@@ -66,7 +66,7 @@
   {
    "name": "정보통신산업진흥원 사업공고",
    "via": "직접",
-   "count": 1,
+   "count": 3,
    "note": ""
   },
   {
@@ -90,7 +90,7 @@
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 3,
+   "count": 10,
    "note": ""
   },
   {
@@ -317,6 +317,48 @@
     "verified_by": "none"
    },
    "first_seen": "2026-12-07",
+   "bundle_checked": true
+  },
+  {
+   "id": "board-44c95da9f00a",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "2027년 독일 디지털헬스케어 전시회(DMEA 2027) 수출컨소시엄 한국관 참가기업 모집 연장 공고",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-10",
+   "apply_end": "2027-01-04",
+   "summary": "기업마당(대구경북첨단의료산업진흥재단) / 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 65,
+    "grade": "검토",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "독일 AI 디지털헬스 전시회 한국관 참가 지원. 세부 요건 미확인",
+    "matched_assets": [
+     "치과 AI 소프트웨어",
+     "북미·해외 진출 관심"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false,
+    "eligibility": "중소기업 추정, 디지털헬스 분야 (세부 요건 미확인)",
+    "consortium": "수출컨소시엄 한국관 참가",
+    "caution": "지원 대상·비용·자부담 미확인. 마감 2027-01-04",
+    "prep": [
+     "공고문 첨부 열람, 자격·지원 내용 확인",
+     "영문 제품 소개자료 준비",
+     "중소기업 확인서 등 서류 점검"
+    ],
+    "verified_by": "search"
+   },
+   "first_seen": "2026-12-25",
    "bundle_checked": true
   },
   {
@@ -1220,6 +1262,36 @@
    "bundle_until": null
   },
   {
+   "id": "search-3fda953c1445",
+   "source": "Claude 검색",
+   "theme": "경기·판교",
+   "title": "2026년 해외지사화사업 참여기업 모집 공고 (수정)",
+   "url": "https://www.kotra.or.kr/upload/2026/03/30/BM202603300000091471_0.pdf",
+   "agency": "산업통상부",
+   "executor": "KOTRA, 중소벤처기업진흥공단(KOSME), 세계한인무역협회(OKTA)",
+   "kind_hint": "본공고",
+   "posted_at": "2026-03-25",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "공공기관의 해외 네트워크를 현지 비즈니스 거점으로 활용해 중소·중견기업의 해외진출과 수출을 돕는 사업이다. KOTRA 신청은 연중 상시 가능하다고 안내되어 있고, 차수별 신청마감일은 공고문에 나와 있다.",
+   "target": "국내 사업자등록 보유 중소·중견기업",
+   "support": "사업규모 267억원 (기업부담금 방식)",
+   "regions": [],
+   "ai": {
+    "score": 55,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "KOTRA 해외 네트워크 활용 수출 지원. 해외진출 관심과 부합",
+    "matched_assets": [
+     "해외진출 관심 분야"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "board-b93a3a2a519f",
    "source": "게시판 직접 확인",
    "theme": "중소벤처기업부 사업공고",
@@ -1396,6 +1468,37 @@
     "reviewed": false
    },
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "board-ffca88a16a22",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "[서울] 2027년 4YFN 연계 IR 참여기업 모집 공고",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-21",
+   "apply_end": "2027-01-03",
+   "summary": "기업마당(서울투자진흥재단) / 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "서울 소재 기업 대상 IR 참여. 투자연계 관심과 부합",
+    "matched_assets": [
+     "투자연계 관심 분야"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-25"
   },
   {
    "id": "board-df681644c716",
@@ -2148,6 +2251,36 @@
     "reviewed": false
    },
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "search-75291e9ce77b",
+   "source": "Claude 검색",
+   "theme": "성장·스케일업",
+   "title": "2026년 원스톱 스케일업(scale-up) 프로그램 참여기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121558",
+   "agency": "",
+   "executor": "한국조달연구원 혁신제품지원센터",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "부처 지원사업 참여에 도움이 되도록 부처 지원사업 통합정보와 매트릭스를 제공하고, 기업 수요 기반 교육·세미나, 범부처 전시회 안내 등을 한다. 온라인 접수로 신청한다.",
+   "target": "벤처나라·우수제품·혁신제품·G-Pass 중 1개 이상에 해당하는 조달기업",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "조달기업 대상 스케일업 교육·판로 프로그램. 혁신제품 연계 가능",
+    "matched_assets": [
+     "혁신제품 연계 가능성"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-25"
   },
   {
    "id": "board-1e07b3524fde",
