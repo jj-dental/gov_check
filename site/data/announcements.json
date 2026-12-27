@@ -1,42 +1,38 @@
 {
- "updated_at": "2026-12-26 11:03",
+ "updated_at": "2026-12-27 10:14",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 74,
-   "Claude 검색": 14
+   "게시판 직접 확인": 80,
+   "Claude 검색": 13
   },
-  "new_today": 9,
-  "total": 87,
+  "new_today": 3,
+  "total": 90,
   "by_grade": {
    "강력추천": 1,
    "검토": 13,
-   "참고": 73
+   "참고": 76
   }
  },
  "usage": {
   "calls": 30,
-  "web_searches": 51,
-  "long_prompts": 1,
+  "web_searches": 50,
+  "long_prompts": 3,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 990798,
-    "output": 89027
-   },
-   "claude-sonnet-5-5": {
-    "input": 121012,
-    "output": 3722
+    "input": 1080493,
+    "output": 83380
    }
   },
-  "est_cost_usd": 0.9025
+  "est_cost_usd": 0.7591
  },
  "boards": [
   {
    "name": "중소벤처기업부 사업공고",
    "via": "web_fetch",
-   "count": 10,
+   "count": 6,
    "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
   },
   {
@@ -48,13 +44,13 @@
   {
    "name": "산업통상부 사업공고",
    "via": "web_fetch",
-   "count": 4,
+   "count": 5,
    "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
   },
   {
    "name": "한국보건산업진흥원 사업공고",
    "via": "직접",
-   "count": 8,
+   "count": 7,
    "note": ""
   },
   {
@@ -77,20 +73,20 @@
   },
   {
    "name": "중소기업 기술개발사업(SMTECH) 사업공고",
-   "via": "web_fetch",
-   "count": 0,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
+   "via": "직접",
+   "count": 12,
+   "note": ""
   },
   {
    "name": "창업진흥원 사업공고",
-   "via": "web_fetch",
+   "via": "직접",
    "count": 11,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
+   "note": ""
   },
   {
    "name": "K-Startup 사업공고",
    "via": "직접",
-   "count": 16,
+   "count": 13,
    "note": ""
   },
   {
@@ -101,15 +97,15 @@
   },
   {
    "name": "서울R&D지원센터 사업공고",
-   "via": "직접",
+   "via": "사이트 검색",
    "count": 0,
-   "note": ""
+   "note": "직접: robots.txt 접속 실패 (ConnectTimeout); web_fetch: url_not_allowed"
   },
   {
    "name": "경기기업비서 지원사업",
-   "via": "web_fetch",
-   "count": 10,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout)"
+   "via": "직접",
+   "count": 11,
+   "note": ""
   },
   {
    "name": "성남산업진흥원",
@@ -1772,6 +1768,66 @@
    }
   },
   {
+   "id": "search-d7e313058767",
+   "source": "Claude 검색",
+   "theme": "치과·의료기기",
+   "title": "병원형 국산의료기기 교육·훈련 지원센터 운영기관 모집 공고(~'27.2.5)",
+   "url": "https://www.khidi.or.kr/board?menuId=MENU01108&siteId=SITE00002",
+   "agency": "한국보건산업진흥원 (소관 부처 확인 안 됨)",
+   "executor": "한국보건산업진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-23",
+   "apply_start": null,
+   "apply_end": "2027-02-05",
+   "summary": "병원 형태의 국산 의료기기 교육·훈련 지원센터를 운영할 기관을 모집하는 공고입니다. 공고 목록에 게시된 제목과 마감일만 확인했고, 세부 지원 내용은 검색 결과에 없습니다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "치과·의료기기",
+    "kind": "기타",
+    "reason": "국산 의료기기 교육·훈련센터 운영기관 모집. 의료기기 사업과 간접 관련",
+    "matched_assets": [
+     "의료기기 교육·훈련"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "search-0c42c0f26e35",
+   "source": "Claude 검색",
+   "theme": "의료 AI·디지털헬스",
+   "title": "병원형 국산의료기기 교육·훈련 지원센터 운영기관 모집 공고",
+   "url": "https://www.khidi.or.kr/board?menuId=MENU01484&siteId=SITE00039",
+   "agency": "한국보건산업진흥원(공고 기관, 소관 부처 미확인)",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-24",
+   "apply_start": null,
+   "apply_end": "2027-02-05",
+   "summary": "병원 단위로 국산 의료기기 교육·훈련 지원센터를 운영할 기관을 모집하는 공고입니다. 접수 마감은 2027년 2월 5일 18시입니다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "치과·의료기기",
+    "kind": "기타",
+    "reason": "국산 의료기기 교육·훈련센터 운영기관 모집. 병원 단위 운영 주체, 간접 관련",
+    "matched_assets": [
+     "의료기기 교육·훈련"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
    "id": "sub-fa8123df2d73",
    "source": "게시판 직접 확인",
    "theme": "산업통상부 사업공고",
@@ -3197,6 +3253,36 @@
     "reviewed": true,
     "verified_by": "fetch"
    }
+  },
+  {
+   "id": "search-1f24507fa020",
+   "source": "Claude 검색",
+   "theme": "서울시·SBA",
+   "title": "2027년 5극3특 성장엔진 사업화 지원사업 7개 권역 통합 신규과제 모집 공고",
+   "url": "https://www.tipa.or.kr/",
+   "agency": "",
+   "executor": "중소기업기술정보진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-22",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "7개 권역을 대상으로 한 성장엔진 사업화 지원사업의 신규과제를 모집한다. 권역별 참여 조건은 공고문에서 확인이 필요하다.",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "성장엔진 사업화 신규과제 7개 권역 통합. 권역별 참여 조건 확인 필요",
+    "matched_assets": [
+     "기술사업화"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-27"
   }
  ]
 }
