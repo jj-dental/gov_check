@@ -1,36 +1,36 @@
 {
- "updated_at": "2026-12-30 11:29",
+ "updated_at": "2026-12-31 11:09",
  "mode": "claude",
  "stats": {
   "collected": {
    "공식 API": 0,
    "공식 API(필터 후)": 0,
-   "게시판 직접 확인": 74,
+   "게시판 직접 확인": 102,
    "Claude 검색": 14
   },
-  "new_today": 11,
-  "total": 108,
+  "new_today": 10,
+  "total": 118,
   "by_grade": {
    "강력추천": 1,
-   "검토": 14,
-   "참고": 93
+   "검토": 18,
+   "참고": 99
   }
  },
  "usage": {
-  "calls": 35,
-  "web_searches": 55,
-  "long_prompts": 4,
+  "calls": 36,
+  "web_searches": 57,
+  "long_prompts": 3,
   "tokens": {
    "claude-haiku-5-5": {
-    "input": 1213433,
-    "output": 112191
+    "input": 960655,
+    "output": 86568
    },
    "claude-sonnet-5-5": {
-    "input": 1621958,
-    "output": 2492
+    "input": 1067667,
+    "output": 5853
    }
   },
-  "est_cost_usd": 3.0289
+  "est_cost_usd": 3.0729
  },
  "boards": [
   {
@@ -42,7 +42,7 @@
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "web_fetch",
-   "count": 8,
+   "count": 9,
    "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음)"
   },
   {
@@ -54,7 +54,7 @@
   {
    "name": "한국보건산업진흥원 사업공고",
    "via": "직접",
-   "count": 7,
+   "count": 10,
    "note": ""
   },
   {
@@ -66,37 +66,37 @@
   {
    "name": "정보통신산업진흥원 사업공고",
    "via": "직접",
-   "count": 5,
+   "count": 9,
    "note": ""
   },
   {
    "name": "정보통신기획평가원 사업공고",
-   "via": "사이트 검색",
+   "via": "실패",
    "count": 0,
-   "note": "직접: robots.txt 접속 실패 (ConnectionError); web_fetch: url_not_allowed"
+   "note": "직접: robots.txt 접속 실패 (ConnectionError); web_fetch: url_not_allowed; 사이트 검색: 결과 없음"
   },
   {
    "name": "중소기업 기술개발사업(SMTECH) 사업공고",
-   "via": "직접",
-   "count": 12,
-   "note": ""
-  },
-  {
-   "name": "창업진흥원 사업공고",
    "via": "직접",
    "count": 8,
    "note": ""
   },
   {
+   "name": "창업진흥원 사업공고",
+   "via": "직접",
+   "count": 9,
+   "note": ""
+  },
+  {
    "name": "K-Startup 사업공고",
-   "via": "실패",
-   "count": 0,
-   "note": "직접: 정리 실패; web_fetch: 정리 실패; 사이트 검색: 정리 실패"
+   "via": "직접",
+   "count": 19,
+   "note": ""
   },
   {
    "name": "서울경제진흥원 접수 중인 사업",
    "via": "직접",
-   "count": 6,
+   "count": 10,
    "note": ""
   },
   {
@@ -119,7 +119,8 @@
   }
  ],
  "errors": [
-  "게시판[K-Startup 사업공고]: 열지 못함 (직접: 정리 실패; web_fetch: 정리 실패; 사이트 검색: 정리 실패)"
+  "게시판[정보통신기획평가원 사업공고]: 열지 못함 (직접: robots.txt 접속 실패 (ConnectionError); web_fetch: url_not_allowed; 사이트 검색: 결과 없음)",
+  "일일 예산 $3.0 도달 (현재 $3.0729)"
  ],
  "items": [
   {
@@ -232,6 +233,92 @@
    "bundle_checked": true
   },
   {
+   "id": "board-3cf5419cec62",
+   "source": "게시판 직접 확인",
+   "theme": "정보통신산업진흥원 사업공고",
+   "title": "2027년 AX원스톱바우처 지원사업 공급기업 모집 공고",
+   "url": "https://www.nipa.kr/home/2-2/17072",
+   "list_only": false,
+   "agency": "과학기술정보통신부",
+   "executor": "정보통신산업진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-30",
+   "apply_start": "2026-12-30",
+   "apply_end": "2027-01-12",
+   "summary": "사업명: AX 원스톱 바우처 지원 / 작성자: 한복미",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 70,
+    "grade": "검토",
+    "track": "AI·데이터",
+    "kind": "바우처",
+    "reason": "AX 공급기업 등록 공고. 자체 AI 솔루션 보유로 자격 부합",
+    "matched_assets": [
+     "자체 개발 AI 솔루션",
+     "AI 바우처 수행 이력"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": true,
+    "eligibility": "자체 개발 AI 솔루션 보유 국내 법인 또는 클라우드 인프라 제공 기업",
+    "consortium": "단독 가능",
+    "budget": "금액 미기재, 공급기업 등록 후 수요기업 연계",
+    "caution": "마감 12일 남음, 세부 요건은 HWP 공고문 확인",
+    "prep": [
+     "신청서·제출서류 양식 내려받기",
+     "AI 솔루션 소개·검증 자료 정리",
+     "참여제한·자본잠식 여부 점검"
+    ],
+    "verified_by": "fetch"
+   },
+   "first_seen": "2026-12-31",
+   "bundle_checked": true
+  },
+  {
+   "id": "board-050304067642",
+   "source": "게시판 직접 확인",
+   "theme": "정보통신산업진흥원 사업공고",
+   "title": "2027년 AI바우처 지원사업 공급기업 모집 공고",
+   "url": "https://www.nipa.kr/home/2-2/17070",
+   "list_only": false,
+   "agency": "과학기술정보통신부",
+   "executor": "정보통신산업진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-30",
+   "apply_start": "2026-12-30",
+   "apply_end": "2027-01-12",
+   "summary": "사업명: AI바우처 지원 / 작성자: 박은지",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 70,
+    "grade": "검토",
+    "track": "AI·데이터",
+    "kind": "바우처",
+    "reason": "AI바우처 공급기업 모집. AI 솔루션 보유 기업 대상, 수행 이력과 맞음",
+    "matched_assets": [
+     "치과 AI 분석 솔루션",
+     "AI바우처 수행 이력"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false,
+    "eligibility": "자체 AI솔루션 보유 국내기업(전년도 기준), 참여제한·완전자본잠식 없을 것",
+    "consortium": "수요기업 연계 필요",
+    "budget": "수요기업 최대 2억 바우처, 공급기업은 판매대금 수령(전년도 기준)",
+    "caution": "2027년 공고 원문 미확인, 세부 요건은 HWP 공고문 확인",
+    "prep": [
+     "공급기업 POOL 등록 여부 확인",
+     "AI솔루션 설명자료 작성",
+     "수요기업(치과 등) 후보 섭외"
+    ],
+    "verified_by": "search"
+   },
+   "first_seen": "2026-12-31",
+   "bundle_checked": true
+  },
+  {
    "id": "sub-31b7aac2cbfa",
    "source": "Claude 검색",
    "theme": "해외진출",
@@ -263,6 +350,48 @@
     "reviewed": true,
     "verified_by": "fetch"
    }
+  },
+  {
+   "id": "board-c2ee8d9e8dbc",
+   "source": "게시판 직접 확인",
+   "theme": "과학기술정보통신부 사업공고",
+   "title": "2027년 데이터바우처 및 AX원스톱바우처(데이터 분야)지원사업 공급기업 모집 공고 노출내용 부서 담당자 연락처",
+   "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186939",
+   "list_only": false,
+   "agency": "과학기술정보통신부",
+   "executor": "",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-29",
+   "apply_end": "2027-01-11",
+   "summary": "",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 68,
+    "grade": "검토",
+    "track": "AI·데이터",
+    "kind": "바우처",
+    "reason": "데이터바우처·AX바우처 공급기업 풀 등록. 데이터 가공·분석 역량과 맞음",
+    "matched_assets": [
+     "데이터 가공·분석 역량",
+     "바우처 수행 이력"
+    ],
+    "company_can_apply": "yes",
+    "reviewed": true,
+    "eligibility": "데이터 수집·가공·분석 서비스 제공 국내 법인, 데이터사업자 신고 완료",
+    "consortium": "단독 가능",
+    "caution": "마감 1/11 17:00, 데이터사업자 신고 선행 필요",
+    "prep": [
+     "데이터사업자 신고 여부 확인",
+     "사업수행계획서 작성 (PMS 제출)",
+     "공급 서비스·실적 정리"
+    ],
+    "verified_by": "fetch"
+   },
+   "first_seen": "2026-12-31",
+   "bundle_checked": true
   },
   {
    "id": "search-de227f096540",
@@ -506,6 +635,38 @@
    },
    "first_seen": "2026-12-29",
    "bundle_checked": true
+  },
+  {
+   "id": "board-7d6abc48a5f2",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "2027 미국 플로리다 의료기기 전시회(WHX Miami) 한국관 모집공고",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-30",
+   "apply_end": "2027-01-20",
+   "summary": "경기도경제과학진흥원 / 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 62,
+    "grade": "검토",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "미국 플로리다 의료기기 전시회 한국관. 북미 해외진출 관심과 맞음",
+    "matched_assets": [
+     "미국 의료기기 수출",
+     "치과 보철 해외진출"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-31"
   },
   {
    "id": "sub-e943d599bd62",
@@ -1654,7 +1815,7 @@
    "agency": "경기도",
    "executor": "경기도경제과학진흥원",
    "kind_hint": "본공고",
-   "posted_at": null,
+   "posted_at": "2026-12-29",
    "apply_start": "2026-12-28",
    "apply_end": "2027-01-22",
    "summary": "기업마당(국가기술표준원) / 상태: 접수중",
@@ -1905,6 +2066,37 @@
    "bundle_until": null
   },
   {
+   "id": "board-12ea433906a7",
+   "source": "게시판 직접 확인",
+   "theme": "서울경제진흥원 접수 중인 사업",
+   "title": "[사업알리미] 창업 – 스타트업과 대·중견기업의 협업을 위한 오픈이노베이션 지원",
+   "url": "https://www.sba.seoul.kr/Pages/BusinessApply/PostingDetail.aspx?p=1&mid=a1627c22-9040-ee11-b3fa-d4f5ef4a1e31",
+   "list_only": false,
+   "agency": "서울특별시",
+   "executor": "서울경제진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-31",
+   "apply_end": null,
+   "summary": "담당부서: 서울경제진흥원, 담당자: SBA, 전화번호: 1577-7119, 유형: 기업+개인",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 50,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "스타트업·대기업 오픈이노베이션 지원. 협업 연계 가능",
+    "matched_assets": [
+     "서울 사업화 이력"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "board-38e2293b6959",
    "source": "게시판 직접 확인",
    "theme": "중소벤처기업부 사업공고",
@@ -2084,6 +2276,99 @@
     "reviewed": false
    },
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "board-7ca205d2d829",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "2027년 CIS AI시티 로드쇼(우즈베키스탄) 참가기업 모집 공고",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-28",
+   "apply_end": "2027-01-22",
+   "summary": "기업마당(대한무역투자진흥공사) / 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "우즈베키스탄 AI 도시 로드쇼. AI 해외진출로 간접 관련",
+    "matched_assets": [
+     "AI 솔루션 해외진출"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "board-8e90ca053734",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "2027년 CIS AI시티 로드쇼(카자흐스탄) 참가기업 모집 공고",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-28",
+   "apply_end": "2027-01-22",
+   "summary": "기업마당(대한무역투자진흥공사) / 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "해외진출",
+    "reason": "카자흐스탄 AI 도시 로드쇼. AI 해외진출로 간접 관련",
+    "matched_assets": [
+     "AI 솔루션 해외진출"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "board-095e85f27e0c",
+   "source": "게시판 직접 확인",
+   "theme": "창업진흥원 사업공고",
+   "title": "2027년 투자연계형 글로벌 액셀러레이팅(GMEP) 주관기관 모집 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180048",
+   "list_only": false,
+   "agency": "중소벤처기업부",
+   "executor": "창업진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-30",
+   "apply_start": "2026-12-30",
+   "apply_end": "2027-01-26",
+   "summary": "기관명: 창업진흥원 / 진행중 (D-26)",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "사업화·투자연계",
+    "kind": "사업화",
+    "reason": "글로벌 액셀러레이팅 주관기관 모집. 기업 직접 신청 대상 아님",
+    "matched_assets": [
+     "사업화 투자연계"
+    ],
+    "company_can_apply": "no",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-31"
   },
   {
    "id": "sub-e7c1ee67ce58",
@@ -3171,6 +3456,37 @@
    }
   },
   {
+   "id": "board-92c611d48563",
+   "source": "게시판 직접 확인",
+   "theme": "한국보건산업진흥원 사업공고",
+   "title": "(권역) 의료기기 국제인증지원센터 구축 및 운영 수행기관 컨소시엄 모집 공고",
+   "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=9999999997&linkId=48958666&menuId=MENU01108&maxIndex=00489585509998&minIndex=00489519469998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
+   "list_only": false,
+   "agency": "보건복지부",
+   "executor": "한국보건산업진흥원",
+   "kind_hint": "본공고",
+   "posted_at": "2026-12-30",
+   "apply_start": null,
+   "apply_end": null,
+   "summary": "작성자: 관리자",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 45,
+    "grade": "참고",
+    "track": "해외진출",
+    "kind": "인증·인허가",
+    "reason": "의료기기 국제인증센터 수행기관 컨소시엄. 기업 참여 역할 불명확",
+    "matched_assets": [
+     "의료기기 인허가"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "board-1e07b3524fde",
    "source": "게시판 직접 확인",
    "theme": "K-Startup 사업공고",
@@ -3364,6 +3680,47 @@
     "reviewed": false
    },
    "first_seen": "2026-12-29"
+  },
+  {
+   "id": "board-ad8d64ff03eb",
+   "source": "게시판 직접 확인",
+   "theme": "경기기업비서 지원사업",
+   "title": "2027년 1차 치매의료기술연구개발사업 신규과제 공모",
+   "url": "https://www.egbiz.or.kr/sp/supportPrjOutsideList.do",
+   "list_only": true,
+   "agency": "경기도",
+   "executor": "경기도경제과학진흥원",
+   "kind_hint": "본공고",
+   "posted_at": null,
+   "apply_start": "2026-12-24",
+   "apply_end": "2027-01-25",
+   "summary": "기업마당(한국연구재단) / 접수중",
+   "target": "",
+   "support": "",
+   "regions": [],
+   "ai": {
+    "score": 40,
+    "grade": "참고",
+    "track": "치과·의료기기",
+    "kind": "R&D",
+    "reason": "치매 의료기술 R&D. 치과 보철·교정과 직접 관련 낮음, 세부 요건 미확인",
+    "matched_assets": [
+     "의료 AI 분석 기술",
+     "의료기기 R&D 경험"
+    ],
+    "company_can_apply": "unknown",
+    "reviewed": false,
+    "eligibility": "세부 신청 자격 미확인(목록에는 접수 기간만 확인)",
+    "caution": "치매 분야 한정, 치과 기술과 접점 약함. 세부 요건 미확인",
+    "prep": [
+     "IRIS에서 공고문·RFP 확인",
+     "치매 연계 가능성 검토",
+     "기업부설연구소 보유 여부 확인"
+    ],
+    "verified_by": "search"
+   },
+   "first_seen": "2026-12-31",
+   "bundle_checked": true
   },
   {
    "id": "board-a58b5a6a2f8b",
