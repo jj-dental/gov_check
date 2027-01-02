@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 11:20",
+ "updated_at": "2027-01-02 11:20",
  "mode": "claude",
  "stats": {
   "collected": {
@@ -28,19 +28,19 @@
    "name": "중소벤처기업부 사업공고",
    "via": "실패",
    "count": 0,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\""
+   "note": "직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\""
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "via": "실패",
    "count": 0,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\""
+   "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\""
   },
   {
    "name": "산업통상부 사업공고",
    "via": "실패",
    "count": 0,
-   "note": "직접: robots.txt 접속 실패 (ConnectTimeout); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\""
+   "note": "직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\""
   },
   {
    "name": "한국보건산업진흥원 사업공고",
@@ -76,13 +76,13 @@
    "name": "창업진흥원 사업공고",
    "via": "실패",
    "count": 0,
-   "note": "직접: 목록이 안 보임(자바스크립트 화면일 수 있음); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\""
+   "note": "직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\""
   },
   {
    "name": "K-Startup 사업공고",
    "via": "실패",
    "count": 0,
-   "note": "직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\""
+   "note": "직접: 사이트가 자동 접속을 막아 둠 (robots.txt); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\""
   },
   {
    "name": "서울경제진흥원 접수 중인 사업",
@@ -110,31 +110,31 @@
   }
  ],
  "errors": [
-  "게시판[중소벤처기업부 사업공고]: 열지 못함 (직접: robots.txt 접속 실패 (ConnectTimeout); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
-  "게시판[과학기술정보통신부 사업공고]: 열지 못함 (직접: robots.txt 접속 실패 (ConnectTimeout); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
-  "게시판[산업통상부 사업공고]: 열지 못함 (직접: robots.txt 접속 실패 (ConnectTimeout); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
+  "게시판[중소벤처기업부 사업공고]: 열지 못함 (직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
+  "게시판[과학기술정보통신부 사업공고]: 열지 못함 (직접: 목록이 안 보임(자바스크립트 화면일 수 있음); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
+  "게시판[산업통상부 사업공고]: 열지 못함 (직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
   "게시판[한국보건산업진흥원 사업공고]: 열지 못함 (직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
   "게시판[범부처의료기기연구개발사업단 사업공고]: 열지 못함 (직접: 사이트가 자동 접속을 막아 둠 (robots.txt); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
   "게시판[정보통신산업진흥원 사업공고]: 열지 못함 (직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
   "게시판[정보통신기획평가원 사업공고]: 열지 못함 (직접: robots.txt 응답 500; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
   "게시판[중소기업 기술개발사업(SMTECH) 사업공고]: 열지 못함 (직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
-  "게시판[창업진흥원 사업공고]: 열지 못함 (직접: 목록이 안 보임(자바스크립트 화면일 수 있음); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
-  "게시판[K-Startup 사업공고]: 열지 못함 (직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
+  "게시판[창업진흥원 사업공고]: 열지 못함 (직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
+  "게시판[K-Startup 사업공고]: 열지 못함 (직접: 사이트가 자동 접속을 막아 둠 (robots.txt); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
   "게시판[서울경제진흥원 접수 중인 사업]: 열지 못함 (직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
   "게시판[서울R&D지원센터 사업공고]: 열지 못함 (직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
   "게시판[경기기업비서 지원사업]: 열지 못함 (직접: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
   "게시판[성남산업진흥원]: 열지 못함 (직접: 사이트가 자동 접속을 막아 둠 (robots.txt); web_fetch: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"; 사이트 검색: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\")",
-  "검색[치과·의료기기]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiatzgCN9rPajfGsuXR1m\"}",
-  "검색[의료 AI·디지털헬스]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiatzgfA6sZGYfPPWEBsh\"}",
-  "검색[AI·데이터]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ciatzh7Bq6mknAQQeaeCP\"}",
-  "검색[스마트제조]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiatzhYjWJC9Ums8UKWNq\"}",
-  "검색[피지컬 AI]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiatzhzXWef81JPJaNf6h\"}",
-  "검색[해외진출]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiatziQpqHNtg1VJrBYgo\"}",
-  "검색[서울시·SBA]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiatziqdHPzZMJgbbXyeU\"}",
-  "검색[경기·판교]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiatzjJeeeiMdoayf3NhP\"}",
-  "검색[사업화·투자연계]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiatzjqeFQ5NsgPDKq7ia\"}",
-  "검색[성장·스케일업]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiatzkGh4m4ZYgDE2ooAU\"}",
-  "검색[기술수요조사·공모예고]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiatzkhV8iEzYggyKSP9i\"}"
+  "검색[치과·의료기기]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cicnp3HPETxM4TYWvhw4E\"}",
+  "검색[의료 AI·디지털헬스]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cicnp3jBQ64jEnqmkcLup\"}",
+  "검색[AI·데이터]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cicnp4CxKYPhyVspT4imV\"}",
+  "검색[스마트제조]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cicnp4fEFZCBCoWMZwdcs\"}",
+  "검색[피지컬 AI]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cicnp582GmSYztrGse4S1\"}",
+  "검색[해외진출]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cicnp5aYiSdBH3m42UgsL\"}",
+  "검색[서울시·SBA]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cicnp62LFoHhsAXCsBSeu\"}",
+  "검색[경기·판교]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cicnp6Ucsum5Uu7ZQE8NP\"}",
+  "검색[사업화·투자연계]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cicnp6vQX6TQz2TWeHpaZ\"}",
+  "검색[성장·스케일업]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cicnp7NhKbMFrt4be83yv\"}",
+  "검색[기술수요조사·공모예고]: Claude API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cicnp7qj9SziQUpXMwFXn\"}"
  ],
  "items": [
   {
